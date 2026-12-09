@@ -587,7 +587,7 @@
       <p>Free, no ads, unsubscribe anytime.</p>
     </div>
     <div class="cta-buttons">
-      <a href="https://t.me/sl_news_digest_bot" class="cta-btn" target="_blank">Subscribe on Telegram →</a>
+      <a href="#" data-telegram class="cta-btn" target="_blank">Subscribe on Telegram →</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" class="cta-btn secondary" target="_blank">Help us improve →</a>
     </div>
   </div>
@@ -596,7 +596,7 @@
     <span>Lanka Lens · Independent Sri Lanka News Digest · Built by DatVicious</span>
     <div class="footer-links">
       <a href="index.html">Today's Digest</a>
-      <a href="https://t.me/sl_news_digest_bot" target="_blank">Subscribe</a>
+      <a href="#" data-telegram target="_blank">Subscribe</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" target="_blank">Submit Feedback</a>
       <a href="about.html#privacy">Privacy</a>
     </div>
@@ -626,7 +626,8 @@
 </div>
 
 <script>
-  const API_URL = 'https://worker-production-db9e.up.railway.app';
+  // Digests are static JSON files written by the GitHub Actions job
+  const DATA_URL = 'data';
 
   // Groups a flat array of {date, edition} objects into months
   // Returns an array of {monthLabel, days} where days is an array of {date, editions[]}
@@ -769,7 +770,7 @@
     return html;
   }
 
-  // Opens the modal and fetches the selected digest from server.py
+  // Opens the modal and fetches the selected digest file
   async function openDigest(date, edition) {
     const overlay = document.getElementById('modal-overlay');
     const modalTitle = document.getElementById('modal-title');
@@ -791,7 +792,7 @@
     document.body.style.overflow = 'hidden'; // prevent background scroll
 
     try {
-      const response = await fetch(`${API_URL}/digest?date=${date}&edition=${edition}`);
+      const response = await fetch(`${DATA_URL}/digests/${date}-${edition}.json`);
       if (!response.ok) throw new Error(`Server returned ${response.status}`);
       const data = await response.json();
       modalBody.innerHTML = renderDigestContent(data.content);
@@ -823,7 +824,7 @@
   async function loadArchive() {
     const container = document.getElementById('archive-list');
     try {
-      const response = await fetch(`${API_URL}/archive`);
+      const response = await fetch(`${DATA_URL}/archive.json`, { cache: 'no-cache' });
       if (!response.ok) throw new Error(`Server returned ${response.status}`);
       const entries = await response.json();
       container.innerHTML = renderArchive(entries);
@@ -835,5 +836,6 @@
 
   loadArchive();
 </script>
+<script src="config.js"></script>
 </body>
 </html>

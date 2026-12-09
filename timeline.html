@@ -522,7 +522,7 @@
   <div class="page-header">
     <div class="page-tag">// Topic Research</div>
     <h2>Topic Timeline</h2>
-    <p>Track how a story develops over time. Background from Wikipedia, recent events from the Lanka Lens archive.</p>
+    <p>Track how a story develops over time. Background from Wikipedia, events from the Lanka Lens archive. Runs entirely in your browser.</p>
   </div>
 
   <!-- Search form -->
@@ -562,7 +562,7 @@
       <p>Free, no ads, unsubscribe anytime.</p>
     </div>
     <div class="cta-buttons">
-      <a href="https://t.me/sl_news_digest_bot" class="cta-btn" target="_blank">Subscribe on Telegram →</a>
+      <a href="#" data-telegram class="cta-btn" target="_blank">Subscribe on Telegram →</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" class="cta-btn secondary" target="_blank">Help us improve →</a>
     </div>
   </div>
@@ -571,7 +571,7 @@
     <span>Lanka Lens · Independent Sri Lanka News Digest · Built by DatVicious</span>
     <div class="footer-links">
       <a href="index.html">Today's Digest</a>
-      <a href="https://t.me/sl_news_digest_bot" target="_blank">Subscribe</a>
+      <a href="#" data-telegram target="_blank">Subscribe</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" target="_blank">Submit Feedback</a>
       <a href="about.html#privacy">Privacy</a>
     </div>
@@ -580,7 +580,59 @@
 </div>
 
 <script>
-  const API_URL = 'https://worker-production-db9e.up.railway.app';
+  // Free version: no server. Stories come from the static digest archive
+  // (data/*.json, written by GitHub Actions) and background comes from
+  // Wikipedia's public API, which allows browser requests.
+  const DATA_URL = 'data';
+  const RANGE_DAYS = { '7days': 7, '14days': 14, '30days': 30, '3months': 92, '6months': 183 };
+  const MAX_FILES = 120; // safety cap on how many digest files one search loads
+
+  async function fetchJSON(url) {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(`${url} returned ${r.status}`);
+    return r.json();
+  }
+
+  // Background: find the closest Wikipedia article and take its summary
+  async function fetchWikipedia(topic, country) {
+    try {
+      for (const q of [`${topic} ${country}`, topic]) {
+        const search = await fetchJSON(`https://en.wikipedia.org/w/api.php?action=opensearch&format=json&origin=*&limit=1&search=${encodeURIComponent(q)}`);
+        const title = search[1] && search[1][0];
+        if (!title) continue;
+        const page = await fetchJSON(`https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(title)}`);
+        if (page.extract) return { title: page.title, extract: page.extract, url: page.content_urls && page.content_urls.desktop.page };
+      }
+    } catch (e) { console.warn('Wikipedia lookup failed', e); }
+    return null;
+  }
+
+  // Timeline: every archived story whose headline, summary or tags mention all the search words
+  async function searchArchive(topic, range) {
+    const archive = await fetchJSON(`${DATA_URL}/archive.json`);
+    const cutoff = new Date(Date.now() - RANGE_DAYS[range] * 86400000).toISOString().slice(0, 10);
+    const entries = archive.filter(e => e.date >= cutoff).slice(0, MAX_FILES);
+    const words = topic.toLowerCase().split(/\s+/).filter(Boolean);
+
+    const files = await Promise.all(entries.map(e =>
+      fetchJSON(`${DATA_URL}/digests/${e.date}-${e.edition}.json`).catch(() => null)));
+
+    const seen = new Set();
+    const items = [];
+    files.filter(Boolean).forEach(rec => {
+      const c = rec.content || {};
+      [...(c.local || []), ...(c.international || [])].forEach(st => {
+        const text = [st.headline, st.summary, (st.tags || []).join(' ')].join(' ').toLowerCase();
+        if (!words.every(w => text.includes(w))) return;
+        const key = (st.headline || '').toLowerCase();
+        if (seen.has(key)) return;
+        seen.add(key);
+        items.push({ date: rec.date, headline: st.headline, summary: st.summary, source: st.source, link: st.link });
+      });
+    });
+    items.sort((a, b) => b.date.localeCompare(a.date));
+    return items;
+  }
 
   // Formats a YYYY-MM-DD date string into a readable format e.g. "15 March 2026"
   function formatDate(dateStr) {
@@ -601,7 +653,7 @@
         <div class="background-label">📖 Background Context</div>
         <div class="background-title">${data.topic} — ${data.country}</div>
         <div class="background-text">${data.background}</div>
-        <div class="wiki-credit">Source: Wikipedia</div>
+        <div class="wiki-credit">Source: ${data.wiki_url ? `<a href="${data.wiki_url}" target="_blank">Wikipedia</a>` : 'Wikipedia'}</div>
       </div>
     `;
   }
@@ -677,18 +729,16 @@
     `;
 
     try {
-      // POST to server.py /timeline endpoint
-      const response = await fetch(`${API_URL}/timeline`, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ topic, country, range })
-      });
-
-      if (!response.ok) {
-        throw new Error(`Server returned ${response.status}`);
-      }
-
-      const data = await response.json();
+      const [wiki, timeline] = await Promise.all([
+        fetchWikipedia(topic, country),
+        searchArchive(topic, range)
+      ]);
+      const data = {
+        topic, country,
+        background: wiki ? wiki.extract : '',
+        wiki_url: wiki ? wiki.url : '',
+        timeline
+      };
 
       // Render background + timeline
       results.innerHTML = `
@@ -713,5 +763,6 @@
     if (e.key === 'Enter') buildTimeline();
   });
 </script>
+<script src="config.js"></script>
 </body>
 </html>

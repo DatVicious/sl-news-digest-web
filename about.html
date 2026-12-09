@@ -531,13 +531,13 @@
       </thead>
       <tbody>
         <tr><td>Google Gemini API</td><td>AI summarisation and translation</td><td>Free (1,000 req/day)</td></tr>
-        <tr><td>Railway</td><td>Bot hosting — runs 24/7</td><td>~$5 / month</td></tr>
-        <tr><td>Supabase</td><td>Subscriber database</td><td>Free tier</td></tr>
-        <tr><td>GitHub Pages</td><td>This website</td><td>Free</td></tr>
-        <tr><td>rss.app</td><td>RSS feeds for sites without native feeds (e.g. BBC Sinhala)</td><td>$9.99 / month</td></tr>
+        <tr><td>GitHub Actions</td><td>Builds the digest at 7 AM and 6 PM, saves it as JSON</td><td>Free</td></tr>
+        <tr><td>GitHub Pages</td><td>This website and the digest archive</td><td>Free</td></tr>
+        <tr><td>Telegram Bot API</td><td>Posts each edition to the Telegram channel</td><td>Free</td></tr>
+        <tr><td>Wikipedia API</td><td>Background context for the Topic Timeline</td><td>Free</td></tr>
       </tbody>
     </table>
-    <p class="cost-note">Current: <strong>~$10 USD/month</strong> · Planned: <strong>~$15-$40/month</strong></p>
+    <p class="cost-note">Current: <strong>$0/month</strong>. Rebuilt in December 2026 to run without a 24/7 server or a paid database (previously ~$15/month on Railway, Supabase and rss.app).</p>
     <div class="upgrade-box">
       <h4>Current AI Model & Planned Upgrades</h4>
       <div class="model-row">
@@ -565,14 +565,14 @@
   <div class="about-section">
     <div class="section-label">Technology</div>
     <h3>How it's built</h3>
-    <p>Built in Python. Open source on GitHub.</p>
+    <p>Built in Python. Open source on GitHub. There is no server: a scheduled GitHub Actions job fetches the feeds, asks Gemini for a structured digest, commits it as JSON, and this static site reads it.</p>
     <div class="stack-grid">
       <div class="stack-item"><div class="stack-name">Python</div><div class="stack-role">Core language for the bot and fetcher</div></div>
       <div class="stack-item"><div class="stack-name">feedparser</div><div class="stack-role">RSS feed parsing from 10 sources</div></div>
       <div class="stack-item"><div class="stack-name">Google Gemini</div><div class="stack-role">AI translation, summarisation, deduplication</div></div>
-      <div class="stack-item"><div class="stack-name">python-telegram-bot</div><div class="stack-role">Telegram bot framework</div></div>
-      <div class="stack-item"><div class="stack-name">Supabase</div><div class="stack-role">PostgreSQL subscriber database</div></div>
-      <div class="stack-item"><div class="stack-name">Railway</div><div class="stack-role">24/7 cloud hosting</div></div>
+      <div class="stack-item"><div class="stack-name">GitHub Actions</div><div class="stack-role">Scheduled runs, twice a day</div></div>
+      <div class="stack-item"><div class="stack-name">JSON in Git</div><div class="stack-role">Digest archive — every edition is a file</div></div>
+      <div class="stack-item"><div class="stack-name">Telegram Bot API</div><div class="stack-role">Channel delivery</div></div>
     </div>
   </div>
 
@@ -596,11 +596,7 @@
     <p>This site uses Google Analytics to count anonymous visitors — how many people visit, which pages they read, and roughly where in the world they are. IP addresses are anonymised before they reach Google, meaning your precise location is never stored.</p>
     <p>Google Analytics sets cookies in your browser to distinguish unique visits. No other cookies are used on this site.</p>
     <p>If you'd prefer not to be counted, you can install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" style="color: var(--accent);">Google Analytics opt-out extension</a> in your browser.</p>
-    <p>If you subscribe via the Telegram bot, Lanka Lens stores your Telegram user ID 
-and username in a secure database. This is used solely to deliver your daily digest 
-and to count subscribers. It is never sold, shared, or used for any other purpose. 
-You can delete your data at any time by sending <strong>/stop</strong> to the bot — 
-this unsubscribes you and removes your record from the database.</p>
+    <p>Digests are delivered through a public Telegram channel. Lanka Lens no longer stores any subscriber data: Telegram handles channel membership, and you can leave the channel at any time.</p>
   </div>
 
   <div class="about-section">
@@ -610,7 +606,8 @@ this unsubscribes you and removes your record from the database.</p>
       <div class="phase-label">Phase 1 — Current</div>
       <ul class="phase-items">
         <li class="done">English, Sinhala and Tamil source coverage</li>
-        <li class="done">Daily 7AM Telegram digest</li>
+        <li class="done">Daily 7AM and 6PM Telegram digest</li>
+        <li class="done">Zero-cost rebuild on GitHub Actions (Dec 2026)</li>
         <li class="done">Local and international sections</li>
         <li class="done">Web view — this site</li>
         <li class="done">Bug and feature request form</li>
@@ -646,7 +643,7 @@ this unsubscribes you and removes your record from the database.</p>
         <p>Your feedback directly shapes what gets built next.</p>
       </div>
       <div class="cta-buttons">
-        <a href="https://t.me/sl_news_digest_bot" class="cta-btn" target="_blank">Subscribe on Telegram →</a>
+        <a href="#" data-telegram class="cta-btn" target="_blank">Subscribe on Telegram →</a>
         <a href="https://forms.gle/bh9XXhY5QjifFD7EA" class="cta-btn secondary" target="_blank">Help us improve →</a>
       </div>
     </div>
@@ -655,12 +652,13 @@ this unsubscribes you and removes your record from the database.</p>
     <span>Lanka Lens · Built by DatVicious · Sri Lanka</span>
     <div class="footer-links">
       <a href="index.html">Today's Digest</a>
-      <a href="https://t.me/sl_news_digest_bot" target="_blank">Subscribe</a>
+      <a href="#" data-telegram target="_blank">Subscribe</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" target="_blank">Submit Feedback</a>
       <a href="about.html#privacy">Privacy</a>
     </div>
   </footer>
 
 </div>
+<script src="config.js"></script>
 </body>
 </html>

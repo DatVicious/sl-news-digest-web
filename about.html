@@ -533,7 +533,6 @@
         <tr><td>Google Gemini API</td><td>AI summarisation and translation</td><td>Free (1,000 req/day)</td></tr>
         <tr><td>GitHub Actions</td><td>Builds the digest at 7 AM and 6 PM, saves it as JSON</td><td>Free</td></tr>
         <tr><td>GitHub Pages</td><td>This website and the digest archive</td><td>Free</td></tr>
-        <tr><td>Telegram Bot API</td><td>Posts each edition to the Telegram channel</td><td>Free</td></tr>
         <tr><td>Wikipedia API</td><td>Background context for the Topic Timeline</td><td>Free</td></tr>
       </tbody>
     </table>
@@ -572,8 +571,16 @@
       <div class="stack-item"><div class="stack-name">Google Gemini</div><div class="stack-role">AI translation, summarisation, deduplication</div></div>
       <div class="stack-item"><div class="stack-name">GitHub Actions</div><div class="stack-role">Scheduled runs, twice a day</div></div>
       <div class="stack-item"><div class="stack-name">JSON in Git</div><div class="stack-role">Digest archive — every edition is a file</div></div>
-      <div class="stack-item"><div class="stack-name">Telegram Bot API</div><div class="stack-role">Channel delivery</div></div>
+      <div class="stack-item"><div class="stack-name">Wikipedia API</div><div class="stack-role">Timeline background, called from the browser</div></div>
     </div>
+  </div>
+
+  <div class="about-section">
+    <div class="section-label">How it evolved</div>
+    <h3>Two versions, same idea</h3>
+    <p><strong>v1 (Feb–Mar 2026): a Telegram bot.</strong> A Python bot ran 24/7 on Railway. Twice a day it pulled the RSS feeds, asked Gemini to translate, merge and summarise them, sent the digest to Telegram subscribers, and saved a copy in a Supabase database that this website read from. A small Flask API built topic timelines on demand. It worked, but it cost about $15 a month and stopped the moment the server did.</p>
+    <p><strong>v2 (Dec 2026): no server at all.</strong> The same Python fetcher and Gemini prompt now run as a scheduled GitHub Actions job. Each edition is committed to the repository as a JSON file, and this static site reads those files directly. The Timeline searches that archive in your browser and pulls background from Wikipedia's public API. Telegram delivery was dropped. The result costs nothing to run and has nothing to keep alive.</p>
+    <p><strong>The trade-off:</strong> no push notifications, and digests appear on a schedule rather than on request. For a twice-daily digest, that's the right call.</p>
   </div>
 
   <div class="about-section">
@@ -596,7 +603,7 @@
     <p>This site uses Google Analytics to count anonymous visitors — how many people visit, which pages they read, and roughly where in the world they are. IP addresses are anonymised before they reach Google, meaning your precise location is never stored.</p>
     <p>Google Analytics sets cookies in your browser to distinguish unique visits. No other cookies are used on this site.</p>
     <p>If you'd prefer not to be counted, you can install the <a href="https://tools.google.com/dlpage/gaoptout" target="_blank" style="color: var(--accent);">Google Analytics opt-out extension</a> in your browser.</p>
-    <p>Digests are delivered through a public Telegram channel. Lanka Lens no longer stores any subscriber data: Telegram handles channel membership, and you can leave the channel at any time.</p>
+    <p>Lanka Lens has no sign-up and collects no subscriber data. The earlier Telegram bot, which stored subscribers' Telegram IDs, has been retired.</p>
   </div>
 
   <div class="about-section">
@@ -606,7 +613,7 @@
       <div class="phase-label">Phase 1 — Current</div>
       <ul class="phase-items">
         <li class="done">English, Sinhala and Tamil source coverage</li>
-        <li class="done">Daily 7AM and 6PM Telegram digest</li>
+        <li class="done">Daily 7AM and 6PM digest (via Telegram bot in v1, now retired)</li>
         <li class="done">Zero-cost rebuild on GitHub Actions (Dec 2026)</li>
         <li class="done">Local and international sections</li>
         <li class="done">Web view — this site</li>
@@ -619,7 +626,6 @@
       <ul class="phase-items">
         <li class="done">Digest archive — browse past editions</li>
         <li class="done">Topic timeline — track how a story develops over time</li>
-        <li>User-configurable digest time (for diaspora; Telegram only)</li>
         <li>Model upgrade for better summarisation</li>
         <li>WhatsApp bot</li>
       </ul>
@@ -643,7 +649,6 @@
         <p>Your feedback directly shapes what gets built next.</p>
       </div>
       <div class="cta-buttons">
-        <a href="#" data-telegram class="cta-btn" target="_blank">Subscribe on Telegram →</a>
         <a href="https://forms.gle/bh9XXhY5QjifFD7EA" class="cta-btn secondary" target="_blank">Help us improve →</a>
       </div>
     </div>
@@ -652,13 +657,11 @@
     <span>Lanka Lens · Built by DatVicious · Sri Lanka</span>
     <div class="footer-links">
       <a href="index.html">Today's Digest</a>
-      <a href="#" data-telegram target="_blank">Subscribe</a>
       <a href="https://forms.gle/bh9XXhY5QjifFD7EA" target="_blank">Submit Feedback</a>
       <a href="about.html#privacy">Privacy</a>
     </div>
   </footer>
 
 </div>
-<script src="config.js"></script>
 </body>
 </html>

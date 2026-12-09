@@ -1,156 +1,189 @@
 {
   "date": "2026-12-09",
   "edition": "evening",
-  "generated_at": "2026-12-09T08:53:25.640958+00:00",
+  "generated_at": "2026-12-09T08:56:56.167198+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Kaani and Bertrand threaten Indian Ocean",
-        "source": "Daily Mirror",
-        "summary": "The Indian Ocean is experiencing two major weather systems on opposite sides of the equator. Cyclone Bertrand has intensified into a Category 4 cyclone south of the equator, while another system, Kaani, is moving closer to Sri Lanka."
-      },
-      {
-        "headline": "80 people from 49 families rescued following bridge collapse in Ududumbara",
-        "source": "NEWSWIRE",
-        "summary": "The Sri Lanka Army and Police have rescued approximately 80 people belonging to 49 families who were stranded following a bridge collapse in Ududumbara. Emergency services were deployed to ensure the safety of those affected."
-      },
-      {
-        "headline": "US grants Sri Lanka US$15 million for digital transformation",
-        "source": "Daily Mirror",
-        "summary": "The United States Government has announced a US$15 million grant to Sri Lanka to modernise its digital infrastructure. This funding aims to strengthen cybersecurity and develop sovereign artificial intelligence (AI) infrastructure."
-      }
-    ],
-    "local": [
-      {
         "headline": "Cyclonic Kaani intensifies; Sri Lanka faces heavy rain and strong winds",
         "source": "Daily Mirror",
-        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology has issued a RED-level 'TAKE ACTION' warning. This event signifies a direct threat of severe weather impacting daily life and infrastructure across coastal and interior regions of the country.",
-        "link": "https://www.dailymirror.lk/breaking-news/Cyclonic-Kaani-intensifies;-Sri-Lanka-faces-heavy-rain-and-strong-winds/108-356800",
-        "language": "en",
-        "tags": [
-          "cyclone kaani",
-          "weather warning",
-          "heavy rainfall",
-          "strong winds"
-        ],
-        "why_it_matters": "Residents in affected areas face immediate risks of flooding, landslides, and property damage due to heavy rains and strong winds, necessitating preparedness and adherence to safety advisories."
+        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology issued a RED-level “TAKE ACTION” warning for fishing and naval communities."
       },
       {
         "headline": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
         "source": "The Island",
-        "summary": "The Landslide Early Warning Center of the National Building Research Institute (NBRI) has issued Level III landslide early warnings for several districts. This is due to continuous rainfall and the potential for ground instability, posing a direct risk to communities living in hilly and vulnerable areas.",
+        "summary": "The Landslide Early Warning Center has issued LEVEL III landslide early warnings for seven districts due to heavy rainfall. Residents in these areas are advised to be vigilant and take necessary precautions."
+      },
+      {
+        "headline": "US grants Sri Lanka US$15 million for digital transformation",
+        "source": "Daily Mirror",
+        "summary": "The United States Government has announced a US$15 million grant to Sri Lanka to modernise its digital infrastructure, strengthen cybersecurity and develop sovereign artificial intelligence capabilities. This initiative aims to enhance Sri Lanka's technological advancement and security."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Kaani and Bertrand threaten Indian Ocean",
+        "source": "Daily Mirror",
+        "summary": "The Indian Ocean is experiencing two major weather systems, with Cyclone Bertrand intensifying and another system, Cyclonic Storm Kaani, moving closer to Sri Lanka. The latter threatens the country with heavy rain, strong winds, and rough seas.",
+        "link": "https://www.dailymirror.lk/breaking-news/Kaani-and-Bertrand-threaten-Indian-Ocean/108-356821",
+        "language": "en",
+        "tags": [
+          "cyclone",
+          "weather",
+          "indian ocean",
+          "disaster warning"
+        ],
+        "why_it_matters": "Residents can expect significant disruptions from heavy rainfall and strong winds, impacting daily life, transportation, and safety."
+      },
+      {
+        "headline": "Cyclonic Kaani intensifies; Sri Lanka faces heavy rain and strong winds",
+        "source": "Daily Mirror",
+        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology issued a RED-level “TAKE ACTION” warning for fishing and naval communities.",
+        "link": "https://www.dailymirror.lk/breaking-news/Cyclonic-Kaani-intensifies;-Sri-Lanka-faces-heavy-rain-and-strong-winds/108-356800",
+        "language": "en",
+        "tags": [
+          "cyclone",
+          "weather",
+          "heavy rain",
+          "storm warning"
+        ],
+        "why_it_matters": "The intensification of Cyclone Kaani brings a high risk of severe weather, including heavy rainfall and strong winds, which could lead to flooding, landslides, and disruptions to essential services."
+      },
+      {
+        "headline": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
+        "source": "The Island",
+        "summary": "The Landslide Early Warning Center of the National Building Research Institute (NBRI) has issued LEVEL III landslide early warnings to seven districts. These warnings are in effect for a 24-hour period and advise residents to be prepared for potential dangers.",
         "link": "http://island.lk/landslide-early-warnings-issued-to-the-districts-of-badulla-kandy-kegalle-kurunegala-matale-monaragala-and-nuwara-eliya/",
         "language": "en",
         "tags": [
           "landslide warning",
+          "disaster preparedness",
           "heavy rain",
-          "NBRI",
-          "disaster preparedness"
+          "geological risk"
         ],
-        "why_it_matters": "Communities in the named districts face an increased risk of landslides, which could lead to loss of life, property damage, and significant disruption to local transport and infrastructure."
+        "why_it_matters": "Residents in the affected districts are at a heightened risk of landslides due to persistent rainfall, necessitating immediate precautions for their safety and well-being."
+      },
+      {
+        "headline": "US grants Sri Lanka US$15 million for digital transformation",
+        "source": "Daily Mirror",
+        "summary": "The United States Government has announced a US$15 million grant to Sri Lanka to modernise its digital infrastructure, strengthen cybersecurity and develop sovereign artificial intelligence (AI) infrastructure. This funding is intended to bolster Sri Lanka's digital capabilities and security.",
+        "link": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864",
+        "language": "en",
+        "tags": [
+          "digital transformation",
+          "US aid",
+          "cybersecurity",
+          "AI infrastructure"
+        ],
+        "why_it_matters": "This grant aims to improve Sri Lanka's digital infrastructure and cybersecurity, which could lead to enhanced public services and more secure online transactions for citizens."
       },
       {
         "headline": "Want to report bribery? CIABOC goes online",
         "source": "Daily Mirror",
-        "summary": "The Commission to Investigate Allegations of Bribery or Corruption (CIABOC) has launched an online public complaint portal. This initiative aims to make reporting corruption more accessible for citizens, enhancing transparency and accountability in public services.",
+        "summary": "The Commission to Investigate Allegations of Bribery or Corruption (CIABOC) has launched an online public complaint portal. This initiative allows Sri Lankans to conveniently report incidents of bribery and corruption directly to the authorities.",
         "link": "https://www.dailymirror.lk/breaking-news/Want-to-report-bribery--CIABOC-goes-online/108-356866",
         "language": "en",
         "tags": [
-          "bribery",
-          "corruption",
-          "CIABOC",
+          "anti-corruption",
+          "bribery reporting",
           "online portal",
           "governance"
         ],
-        "why_it_matters": "This new platform provides an easier and more direct channel for citizens to report corrupt practices, potentially leading to greater accountability and improved public trust in institutions."
+        "why_it_matters": "The new online portal makes it easier for citizens to report corruption, potentially leading to greater accountability and transparency in public and private sectors."
       },
       {
         "headline": "303 Sri Lankans to Leave for Jobs in Israel",
         "source": "Daily Mirror",
-        "summary": "A group of 303 Sri Lankan workers are set to depart for employment in Israel this week, including the first contingent for the country's commerce and service sectors. This move highlights ongoing labor migration opportunities and provides a pathway for economic upliftment for these individuals.",
+        "summary": "A total of 303 Sri Lankan workers are scheduled to depart for employment opportunities in Israel this week. This includes the first group recruited for specific sectors within the Israeli workforce.",
         "link": "https://www.dailymirror.lk/breaking-news/303-Sri-Lankans-to-Leave-for-Jobs-in-Israel/108-356862",
         "language": "en",
         "tags": [
-          "overseas employment",
+          "foreign employment",
           "Israel",
-          "labor migration",
-          "economy"
+          "labour migration",
+          "job opportunities"
         ],
-        "why_it_matters": "This initiative offers employment opportunities for Sri Lankan citizens abroad, contributing to remittances and providing economic relief for the participating workers and their families."
-      },
-      {
-        "headline": "President revises Digital Economy Ministry’s mandate, brings GovTech under its purview",
-        "source": "NEWSWIRE",
-        "summary": "President Anura Kumara Dissanayake has revised the duties and functions of the Ministry of Digital Economy, bringing GovTech under its purview. This strategic restructuring aims to enhance digital governance and public service delivery through integrated technology solutions.",
-        "link": "https://www.newswire.lk/2026/12/09/president-revises-digital-economy-ministrys-mandate-brings-govtech-under-its-purview/",
-        "language": "en",
-        "tags": [
-          "digital economy",
-          "GovTech",
-          "government policy",
-          "digital governance"
-        ],
-        "why_it_matters": "This administrative change could lead to more streamlined digital services and improved government technology implementation, potentially benefiting citizens through enhanced public sector efficiency."
-      },
-      {
-        "headline": "BIA second passenger terminal: Contract awarded to Japanese firm, construction to resume in 2027",
-        "source": "NEWSWIRE",
-        "summary": "Construction of the second passenger terminal at the Bandaranaike International Airport (BIA) is scheduled to resume in 2027, with the contract awarded to a Japanese firm. This expansion is expected to significantly boost Sri Lanka's airport capacity and international connectivity.",
-        "link": "https://www.newswire.lk/2026/12/09/bia-second-passenger-terminal-contract-awarded-to-japanese-firm-construction-to-resume-in-2027/",
-        "language": "en",
-        "tags": [
-          "BIA",
-          "airport expansion",
-          "infrastructure",
-          "tourism",
-          "Japanese firm"
-        ],
-        "why_it_matters": "The expansion of the BIA will enhance travel experiences and potentially boost tourism and trade by increasing capacity and improving international airport services."
+        "why_it_matters": "This initiative provides new employment opportunities for Sri Lankan workers abroad, potentially contributing to remittances and easing domestic unemployment."
       }
     ],
     "international": [
       {
         "headline": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
         "source": "Daily Mirror",
-        "summary": "Afghanistan’s Ministry of Defence has announced its forces carried out air strikes in Pakistan’s Balochistan province. This action is stated as retaliation for Pakistani bombardment that occurred Monday night, escalating regional tensions.",
+        "summary": "Afghanistan’s Ministry of Defence announced that its forces conducted air strikes in Pakistan’s Balochistan province. These actions are stated to be in retaliation for Pakistani bombardment that occurred on Monday night.",
         "link": "https://www.dailymirror.lk/international/Afghanistan-claims-retaliatory-raids-in-Pakistan-after-border-strikes/107-356867",
         "tags": [
-          "Afghanistan",
-          "Pakistan",
+          "afghanistan",
+          "pakistan",
           "border conflict",
-          "air strikes",
-          "regional security"
+          "military action"
         ],
-        "why_it_matters": "Increased instability and conflict between neighboring countries can impact regional trade routes and potentially affect diplomatic relations and the security of Sri Lankan citizens traveling or residing in affected areas."
+        "why_it_matters": "Escalating tensions between Afghanistan and Pakistan could impact regional stability and potentially affect trade routes and security relevant to Sri Lankan interests."
       },
       {
         "headline": "Japan airport disruptions cause flight delays",
         "source": "Daily Mirror",
-        "summary": "System issues at Japanese and Hong Kong airports have led to significant passenger check-in and boarding delays. This disruption affects travel schedules for many, including potential transit passengers through these hubs.",
+        "summary": "Significant disruptions are occurring at airports in Japan and Hong Kong due to issues with the passenger check-in and boarding systems. This problem is leading to considerable delays for travellers.",
         "link": "https://www.dailymirror.lk/international/Japan-airport-disruptions-cause-flight-delays/107-356856",
         "tags": [
-          "Japan",
-          "Hong Kong",
+          "travel",
           "airport disruption",
           "flight delays",
-          "travel"
+          "japan"
         ],
-        "why_it_matters": "Travelers from Sri Lanka or those with onward connections through affected Japanese and Hong Kong airports may experience significant delays and disruptions to their travel plans."
+        "why_it_matters": "Disruptions at major transit hubs like those in Japan can affect Sri Lankans travelling to or from East Asia, causing significant inconvenience and potential itinerary changes."
       },
       {
-        "headline": "நிபா வைரஸால் அறுவர் உயிரிழப்பு",
+        "headline": "Nipah virus claims six lives in India's Telangana",
         "source": "Tamil Mirror",
-        "summary": "Six people have died from Nipah virus fever in the Indian state of Telangana. This outbreak highlights a significant public health concern in a neighboring country, necessitating awareness and preparedness.",
+        "summary": "Six individuals have reportedly died due to Nipah virus fever in the Indian state of Telangana. This outbreak highlights the ongoing public health concerns in the region.",
         "link": "https://www.tamilmirror.lk/செய்திகள்/நிபா-வைரஸால்-அறுவர்-உயிரிழப்பு/175-386052",
-        "language": "ta",
         "tags": [
-          "Nipah virus",
-          "India",
-          "public health",
-          "outbreak",
-          "Telangana"
+          "health",
+          "epidemic",
+          "nipah virus",
+          "india"
         ],
-        "why_it_matters": "The Nipah virus outbreak in India poses a potential health risk to Sri Lanka due to proximity, underscoring the importance of surveillance and preventative measures for citizens traveling to or from affected regions."
+        "why_it_matters": "The spread of infectious diseases like Nipah virus in neighboring India necessitates heightened vigilance and preparedness in Sri Lanka to prevent potential transmission and protect public health."
+      },
+      {
+        "headline": "Billions lost to the Treasury for want of 10,000 square feet?",
+        "source": "Daily Mirror",
+        "summary": "A digital vehicle-registration system awarded in 2018 to Metropolitan Advanced Technologies (MATL) has reportedly resulted in billions of rupees lost to the Treasury due to fraudulent registrations. The system's delay is attributed to a lack of office space.",
+        "link": "https://www.dailymirror.lk/breaking-news/Billions-lost--to-the-Treasury-for-want-of-10-000-square-feet-/108-356706",
+        "tags": [
+          "fraud",
+          "government revenue",
+          "transportation system",
+          "financial loss"
+        ],
+        "why_it_matters": "This report indicates potential financial mismanagement and fraud within a government system, which indirectly impacts the country's economic health and resource allocation affecting public services."
+      },
+      {
+        "headline": "Sri Lanka plans tighter oversight of transnational education",
+        "source": "The PIE News",
+        "summary": "Sri Lanka is set to implement stricter regulations and oversight for transnational education providers. This move aims to ensure quality standards and better regulate foreign educational institutions operating within the country.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hlYlM2ZXdua3Zmb0I2dGZBU0ZEMUotQXlaTnhvblJlVlJROU9FYk1DeEUyQ2pWOEp4QlBfR0E2QWh3UmhBREFuM3gxNVZzVFVKdFp4NDR1V1RPVWhMS1lCcXhXMC1xcy1hanUxUzUxR0lOZmVLVVdkSXh3TGd0OTFYV0NoQWVubE9hUA?oc=5",
+        "tags": [
+          "education",
+          "transnational education",
+          "regulation",
+          "quality control"
+        ],
+        "why_it_matters": "New regulations on foreign educational institutions could affect the cost and accessibility of higher education for Sri Lankans studying abroad or at foreign campuses locally."
+      },
+      {
+        "headline": "ŠKODA OFFICIALLY LAUNCHES IN SRI LANKA, MARKING A NEW CHAPTER IN THE COUNTRY’S AUTOMOTIVE INDUSTRY",
+        "source": "Newswire",
+        "summary": "ŠKODA has officially entered the Sri Lankan automotive market with a brand launch event. This marks a significant development for the country's automotive sector, introducing new vehicle options.",
+        "link": "https://www.newswire.lk/business/skoda-officially-launches-in-sri-lanka-marking-a-new-chapter-in-the-countrys-automotive-industry/",
+        "tags": [
+          "automotive industry",
+          "new business",
+          "skoda",
+          "sri lanka economy"
+        ],
+        "why_it_matters": "The introduction of new automotive brands can increase competition, potentially leading to more diverse choices and competitive pricing for vehicle consumers in Sri Lanka."
       }
     ]
   }

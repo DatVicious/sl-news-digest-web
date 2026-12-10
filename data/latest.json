@@ -1,189 +1,201 @@
 {
-  "date": "2026-12-09",
-  "edition": "evening",
-  "generated_at": "2026-12-09T08:56:56.167198+00:00",
+  "date": "2026-12-10",
+  "edition": "morning",
+  "generated_at": "2026-12-10T03:29:27.940251+00:00",
   "content": {
     "top_stories": [
       {
         "headline": "Cyclonic Kaani intensifies; Sri Lanka faces heavy rain and strong winds",
         "source": "Daily Mirror",
-        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology issued a RED-level “TAKE ACTION” warning for fishing and naval communities."
+        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology states that heavy rains are expected to decrease from today (10)."
       },
       {
-        "headline": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
-        "source": "The Island",
-        "summary": "The Landslide Early Warning Center has issued LEVEL III landslide early warnings for seven districts due to heavy rainfall. Residents in these areas are advised to be vigilant and take necessary precautions."
-      },
-      {
-        "headline": "US grants Sri Lanka US$15 million for digital transformation",
+        "headline": "President likens corruption to Hydra, says it is rooted in centres of power",
         "source": "Daily Mirror",
-        "summary": "The United States Government has announced a US$15 million grant to Sri Lanka to modernise its digital infrastructure, strengthen cybersecurity and develop sovereign artificial intelligence capabilities. This initiative aims to enhance Sri Lanka's technological advancement and security."
+        "summary": "President Anura Kumara Dissanayake today likened bribery and corruption to the mythical multi-headed Hydra, warning that the menace has become deeply entrenched in society. He stressed that it cannot be eliminated through laws and institutions alone."
+      },
+      {
+        "headline": "Haiti gang suppression mission: Sri Lanka deploys final 244 personnel",
+        "source": "Newswire",
+        "summary": "Sri Lanka has completed the deployment of its full contingent of 244 personnel to the United Nations-mandated Gang Suppression Force in Haiti. This deployment marks the final phase of the island nation's commitment to the international mission."
       }
     ],
     "local": [
       {
-        "headline": "Kaani and Bertrand threaten Indian Ocean",
-        "source": "Daily Mirror",
-        "summary": "The Indian Ocean is experiencing two major weather systems, with Cyclone Bertrand intensifying and another system, Cyclonic Storm Kaani, moving closer to Sri Lanka. The latter threatens the country with heavy rain, strong winds, and rough seas.",
-        "link": "https://www.dailymirror.lk/breaking-news/Kaani-and-Bertrand-threaten-Indian-Ocean/108-356821",
-        "language": "en",
-        "tags": [
-          "cyclone",
-          "weather",
-          "indian ocean",
-          "disaster warning"
-        ],
-        "why_it_matters": "Residents can expect significant disruptions from heavy rainfall and strong winds, impacting daily life, transportation, and safety."
-      },
-      {
         "headline": "Cyclonic Kaani intensifies; Sri Lanka faces heavy rain and strong winds",
         "source": "Daily Mirror",
-        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology issued a RED-level “TAKE ACTION” warning for fishing and naval communities.",
         "link": "https://www.dailymirror.lk/breaking-news/Cyclonic-Kaani-intensifies;-Sri-Lanka-faces-heavy-rain-and-strong-winds/108-356800",
         "language": "en",
+        "summary": "Cyclonic Storm Kaani has intensified over the southwest Bay of Bengal, south of Sri Lanka, prompting warnings of heavy rainfall and strong winds across several parts of the island. The Department of Meteorology states that heavy rains are expected to decrease from today (10).",
         "tags": [
           "cyclone",
           "weather",
           "heavy rain",
-          "storm warning"
+          "wind",
+          "Sri Lanka"
         ],
-        "why_it_matters": "The intensification of Cyclone Kaani brings a high risk of severe weather, including heavy rainfall and strong winds, which could lead to flooding, landslides, and disruptions to essential services."
+        "why_it_matters": "This storm brings immediate risks of flooding, landslides, and damage to infrastructure, directly impacting the safety and livelihoods of residents across the island."
       },
       {
-        "headline": "Landslide Early Warnings issued to the districts of Badulla, Kandy, Kegalle, Kurunegala, Matale, Monaragala and Nuwara Eliya",
-        "source": "The Island",
-        "summary": "The Landslide Early Warning Center of the National Building Research Institute (NBRI) has issued LEVEL III landslide early warnings to seven districts. These warnings are in effect for a 24-hour period and advise residents to be prepared for potential dangers.",
-        "link": "http://island.lk/landslide-early-warnings-issued-to-the-districts-of-badulla-kandy-kegalle-kurunegala-matale-monaragala-and-nuwara-eliya/",
-        "language": "en",
-        "tags": [
-          "landslide warning",
-          "disaster preparedness",
-          "heavy rain",
-          "geological risk"
-        ],
-        "why_it_matters": "Residents in the affected districts are at a heightened risk of landslides due to persistent rainfall, necessitating immediate precautions for their safety and well-being."
-      },
-      {
-        "headline": "US grants Sri Lanka US$15 million for digital transformation",
+        "headline": "Earth embankment collapse blocks Bandarawela-Badulla main road",
         "source": "Daily Mirror",
-        "summary": "The United States Government has announced a US$15 million grant to Sri Lanka to modernise its digital infrastructure, strengthen cybersecurity and develop sovereign artificial intelligence (AI) infrastructure. This funding is intended to bolster Sri Lanka's digital capabilities and security.",
-        "link": "https://www.dailymirror.lk/breaking-news/US-grants-Sri-Lanka-US-15-million-for-digital-transformation/108-356864",
+        "link": "https://www.dailymirror.lk/breaking-news/Earth-embankment-collapse-blocks-Bandarawela-Badulla-main-road/108-356901",
         "language": "en",
+        "summary": "An earth embankment collapse occurred at Thanthiriya, approximately one kilometre from Bandarawela town along the Bandarawela-Badulla main road. The collapse blocked traffic this evening, disrupting essential transport links.",
         "tags": [
-          "digital transformation",
-          "US aid",
-          "cybersecurity",
-          "AI infrastructure"
+          "landslide",
+          "road blockage",
+          "infrastructure",
+          "disaster",
+          "Bandarawela"
         ],
-        "why_it_matters": "This grant aims to improve Sri Lanka's digital infrastructure and cybersecurity, which could lead to enhanced public services and more secure online transactions for citizens."
+        "why_it_matters": "Disruptions to this major transport artery can lead to significant delays for goods and passenger movement, impacting local commerce and daily commutes."
       },
       {
-        "headline": "Want to report bribery? CIABOC goes online",
+        "headline": "Batticaloa line train services restricted due to flooding",
         "source": "Daily Mirror",
-        "summary": "The Commission to Investigate Allegations of Bribery or Corruption (CIABOC) has launched an online public complaint portal. This initiative allows Sri Lankans to conveniently report incidents of bribery and corruption directly to the authorities.",
-        "link": "https://www.dailymirror.lk/breaking-news/Want-to-report-bribery--CIABOC-goes-online/108-356866",
+        "link": "https://www.dailymirror.lk/breaking-news/Batticaloa-line-train-services-restricted-due-to-flooding/108-356928",
         "language": "en",
+        "summary": "Train services on the Batticaloa line are now restricted to the section between Colombo Fort and Polonnaruwa. This restriction is due to flooding along the railway track between Manampitiya and Polonnaruwa, according to the Railways Department.",
         "tags": [
+          "train service",
+          "flooding",
+          "transport disruption",
+          "Batticaloa line",
+          "infrastructure"
+        ],
+        "why_it_matters": "Reduced train services can cause significant inconvenience and delays for commuters and affect the timely movement of goods along this route."
+      },
+      {
+        "headline": "Haiti gang suppression mission: Sri Lanka deploys final 244 personnel",
+        "source": "Newswire",
+        "link": "https://www.newswire.lk/2026/12/10/haiti-gang-suppression-mission-sri-lanka-deploys-final-244-personnel/",
+        "language": "en",
+        "summary": "Sri Lanka has completed the deployment of its full contingent of 244 personnel to the United Nations-mandated Gang Suppression Force in Haiti. This deployment marks the final phase of the island nation's commitment to the international mission.",
+        "tags": [
+          "Haiti",
+          "UN mission",
+          "peacekeeping",
+          "deployment",
+          "law enforcement"
+        ],
+        "why_it_matters": "Sri Lankan personnel are actively involved in a critical international security mission, reflecting the country's contribution to global stability and potentially impacting diplomatic relations."
+      },
+      {
+        "headline": "President likens corruption to Hydra, says it is rooted in centres of power",
+        "source": "Daily Mirror",
+        "link": "https://www.dailymirror.lk/breaking-news/President-likens-corruption-to-Hydra--says-it-is-rooted-in-centres-of-power/108-356885",
+        "language": "en",
+        "summary": "President Anura Kumara Dissanayake today likened bribery and corruption to the mythical multi-headed Hydra, warning that the menace has become deeply entrenched in society and cannot be eliminated through laws and institutions alone. He stressed that efforts to eliminate it will not be reversed.",
+        "tags": [
+          "corruption",
+          "governance",
           "anti-corruption",
-          "bribery reporting",
-          "online portal",
-          "governance"
+          "political statement",
+          "Sri Lanka"
         ],
-        "why_it_matters": "The new online portal makes it easier for citizens to report corruption, potentially leading to greater accountability and transparency in public and private sectors."
+        "why_it_matters": "Statements from the President on corruption are crucial as they signal government priorities and can influence public trust and economic stability, impacting daily life and business."
       },
       {
-        "headline": "303 Sri Lankans to Leave for Jobs in Israel",
+        "headline": "Google ranks Sri Lanka third in India’s top travel searches",
         "source": "Daily Mirror",
-        "summary": "A total of 303 Sri Lankan workers are scheduled to depart for employment opportunities in Israel this week. This includes the first group recruited for specific sectors within the Israeli workforce.",
-        "link": "https://www.dailymirror.lk/breaking-news/303-Sri-Lankans-to-Leave-for-Jobs-in-Israel/108-356862",
+        "link": "https://www.dailymirror.lk/breaking-news/Google-ranks-Sri-Lanka-third-in-India’s-top-travel-searches/108-356929",
         "language": "en",
+        "summary": "Sri Lanka has emerged as the third most trending travel destination among Indian users in 2026, according to Google’s Year in Search. The island nation ranks behind Coorg and Darjeeling in popularity.",
         "tags": [
-          "foreign employment",
-          "Israel",
-          "labour migration",
-          "job opportunities"
+          "tourism",
+          "India",
+          "travel trends",
+          "Sri Lanka",
+          "economy"
         ],
-        "why_it_matters": "This initiative provides new employment opportunities for Sri Lankan workers abroad, potentially contributing to remittances and easing domestic unemployment."
+        "why_it_matters": "This growing interest from Indian travelers can boost Sri Lanka's tourism sector, directly benefiting local businesses and employment opportunities."
       }
     ],
     "international": [
       {
-        "headline": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+        "headline": "Deep depression south of Sri Lanka forecast to become cyclonic storm on December 9",
+        "source": "The Watchers - Watching the world evolve and transform",
+        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQZjFXSkZEb0xVTzJYei1LXy1NMnhEa2ozbHNRMnIxa3V3TF9CM0xLcExzaWh1dGdKOU93elR5cjIyN09MX0lKQzBiQjR1N1ZlSVJKV2laQnozR1M1QlBLYWNNOXNyTFk4YmgyQzBLbFlIZjljS3V6ZktCbHFJemt5UkNQaFdud2ZkaUNmQjB5VjZIMndwdjlnY3d5cXg0YzdjNTZVUkdxYnpmNWF2bGNWdWZ4TkxKMW8?oc=5",
+        "summary": "A deep depression located south of Sri Lanka is forecast to intensify into a cyclonic storm on December 9. This weather system poses a significant threat to the region, with potential for heavy rainfall and strong winds impacting coastal areas.",
+        "tags": [
+          "cyclone",
+          "weather",
+          "Indian Ocean",
+          "storm warning",
+          "meteorology"
+        ],
+        "why_it_matters": "The development of this storm directly affects Sri Lanka's weather patterns, potentially causing disruptions to daily life, agriculture, and coastal communities through heavy rains and strong winds."
+      },
+      {
+        "headline": "Infosys emerges as lowest bidder for Sri Lanka’s digital ID project",
+        "source": "Biometric Update",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNeDRTLTdJazNVZU54Qms3TURLQks2al9jWkp2dGQ1aW05ay16bzh5RTQxU1lhTTlLMWVyWXc0NHBPUWROeVFQeDN4VW9qRDkyWkR5Q2thUXVJdzV3Q1l2ZDVQSjQ1dG5nR0FBemJ3NXlzTVNqS3dSN2d2VERqcHFQYVo2TWRFbnhBbTViNkU0eEd3TmNBWEE3UGdoYnFldlQ3RDBDUHRRbWo?oc=5",
+        "summary": "IT giant Infosys has emerged as the lowest bidder for Sri Lanka's ambitious digital identification project. This move signals a significant step towards the modernization of the country's identity management systems.",
+        "tags": [
+          "digital ID",
+          "Infosys",
+          "technology",
+          "government project",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The implementation of a digital ID system can streamline access to government services and financial transactions for Sri Lankans, potentially enhancing efficiency and reducing fraud."
+      },
+      {
+        "headline": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+        "summary": "Cyclone Kaani has impacted approximately 23,000 Sri Lankans, with over 2,400 individuals being evacuated from vulnerable areas. The cyclone has brought heavy rainfall and strong winds, causing widespread disruption.",
+        "tags": [
+          "cyclone",
+          "disaster relief",
+          "evacuation",
+          "Sri Lanka",
+          "weather"
+        ],
+        "why_it_matters": "This directly impacts the safety and well-being of a significant portion of the Sri Lankan population, requiring immediate relief efforts and highlighting the need for disaster preparedness."
+      },
+      {
+        "headline": "Diana’s iconic ‘revenge dress’ sells for $5.8m at New York auction",
+        "source": "The Island",
+        "link": "http://island.lk/dianas-iconic-revenge-dress-sells-for-5-8m-at-new-york-auction/",
+        "summary": "The iconic \"revenge dress\" worn by Diana, Princess of Wales, was sold at auction for $5.8 million at Sotheby's in New York. This sale set a new world auction record for any fashion garment, highlighting its historical and cultural significance.",
+        "tags": [
+          "auction",
+          "fashion",
+          "royal family",
+          "cultural artifact",
+          "New York"
+        ],
+        "why_it_matters": "While not directly impacting Sri Lanka, such high-profile international cultural events can influence global trends in art, fashion, and collectible markets, which may indirectly affect the diaspora's interests."
+      },
+      {
+        "headline": "Nvidia cuts Jensen Huang’s salary to $1 and warns of potential fines after alleged China spy scandal",
         "source": "Daily Mirror",
-        "summary": "Afghanistan’s Ministry of Defence announced that its forces conducted air strikes in Pakistan’s Balochistan province. These actions are stated to be in retaliation for Pakistani bombardment that occurred on Monday night.",
-        "link": "https://www.dailymirror.lk/international/Afghanistan-claims-retaliatory-raids-in-Pakistan-after-border-strikes/107-356867",
+        "link": "https://www.dailymirror.lk/international/Nvidia-cuts-Jensen-Huang’s-salary-to--1-and-warns-of-potential-fines-after-alleged-China-spy-scandal/107-356930",
+        "summary": "Nvidia has reduced CEO Jensen Huang's salary to $1 and warned of potential significant fines due to alleged breaches of US export restrictions. This action follows an alleged China spy scandal, with new filings detailing the company's response.",
         "tags": [
-          "afghanistan",
-          "pakistan",
-          "border conflict",
-          "military action"
+          "Nvidia",
+          "technology",
+          "export controls",
+          "US sanctions",
+          "corporate governance"
         ],
-        "why_it_matters": "Escalating tensions between Afghanistan and Pakistan could impact regional stability and potentially affect trade routes and security relevant to Sri Lankan interests."
+        "why_it_matters": "Major shifts in global technology companies like Nvidia can affect the supply chains and pricing of crucial tech components, potentially impacting industries and consumers worldwide, including those in Sri Lanka."
       },
       {
-        "headline": "Japan airport disruptions cause flight delays",
-        "source": "Daily Mirror",
-        "summary": "Significant disruptions are occurring at airports in Japan and Hong Kong due to issues with the passenger check-in and boarding systems. This problem is leading to considerable delays for travellers.",
-        "link": "https://www.dailymirror.lk/international/Japan-airport-disruptions-cause-flight-delays/107-356856",
-        "tags": [
-          "travel",
-          "airport disruption",
-          "flight delays",
-          "japan"
-        ],
-        "why_it_matters": "Disruptions at major transit hubs like those in Japan can affect Sri Lankans travelling to or from East Asia, causing significant inconvenience and potential itinerary changes."
-      },
-      {
-        "headline": "Nipah virus claims six lives in India's Telangana",
-        "source": "Tamil Mirror",
-        "summary": "Six individuals have reportedly died due to Nipah virus fever in the Indian state of Telangana. This outbreak highlights the ongoing public health concerns in the region.",
-        "link": "https://www.tamilmirror.lk/செய்திகள்/நிபா-வைரஸால்-அறுவர்-உயிரிழப்பு/175-386052",
-        "tags": [
-          "health",
-          "epidemic",
-          "nipah virus",
-          "india"
-        ],
-        "why_it_matters": "The spread of infectious diseases like Nipah virus in neighboring India necessitates heightened vigilance and preparedness in Sri Lanka to prevent potential transmission and protect public health."
-      },
-      {
-        "headline": "Billions lost to the Treasury for want of 10,000 square feet?",
-        "source": "Daily Mirror",
-        "summary": "A digital vehicle-registration system awarded in 2018 to Metropolitan Advanced Technologies (MATL) has reportedly resulted in billions of rupees lost to the Treasury due to fraudulent registrations. The system's delay is attributed to a lack of office space.",
-        "link": "https://www.dailymirror.lk/breaking-news/Billions-lost--to-the-Treasury-for-want-of-10-000-square-feet-/108-356706",
-        "tags": [
-          "fraud",
-          "government revenue",
-          "transportation system",
-          "financial loss"
-        ],
-        "why_it_matters": "This report indicates potential financial mismanagement and fraud within a government system, which indirectly impacts the country's economic health and resource allocation affecting public services."
-      },
-      {
-        "headline": "Sri Lanka plans tighter oversight of transnational education",
-        "source": "The PIE News",
-        "summary": "Sri Lanka is set to implement stricter regulations and oversight for transnational education providers. This move aims to ensure quality standards and better regulate foreign educational institutions operating within the country.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNS0hlYlM2ZXdua3Zmb0I2dGZBU0ZEMUotQXlaTnhvblJlVlJROU9FYk1DeEUyQ2pWOEp4QlBfR0E2QWh3UmhBREFuM3gxNVZzVFVKdFp4NDR1V1RPVWhMS1lCcXhXMC1xcy1hanUxUzUxR0lOZmVLVVdkSXh3TGd0OTFYV0NoQWVubE9hUA?oc=5",
-        "tags": [
-          "education",
-          "transnational education",
-          "regulation",
-          "quality control"
-        ],
-        "why_it_matters": "New regulations on foreign educational institutions could affect the cost and accessibility of higher education for Sri Lankans studying abroad or at foreign campuses locally."
-      },
-      {
-        "headline": "ŠKODA OFFICIALLY LAUNCHES IN SRI LANKA, MARKING A NEW CHAPTER IN THE COUNTRY’S AUTOMOTIVE INDUSTRY",
+        "headline": "Michael Jackson’s iconic ‘Thriller’ jacket sells for $13.3 million, smashing auction record",
         "source": "Newswire",
-        "summary": "ŠKODA has officially entered the Sri Lankan automotive market with a brand launch event. This marks a significant development for the country's automotive sector, introducing new vehicle options.",
-        "link": "https://www.newswire.lk/business/skoda-officially-launches-in-sri-lanka-marking-a-new-chapter-in-the-countrys-automotive-industry/",
+        "link": "https://www.newswire.lk/2026/12/10/michael-jacksons-iconic-thriller-jacket-sells-for-13-3-million-smashing-auction-record/",
+        "summary": "The iconic red leather jacket worn by Michael Jackson in his \"Thriller\" music video has fetched a record-breaking $13.3 million at auction. This sale marks a new benchmark for music memorabilia at auction.",
         "tags": [
-          "automotive industry",
-          "new business",
-          "skoda",
-          "sri lanka economy"
+          "auction",
+          "music memorabilia",
+          "Michael Jackson",
+          "record sale",
+          "pop culture"
         ],
-        "why_it_matters": "The introduction of new automotive brands can increase competition, potentially leading to more diverse choices and competitive pricing for vehicle consumers in Sri Lanka."
+        "why_it_matters": "High-profile international cultural sales like this can influence collectible markets globally, which might be of interest to Sri Lankans involved in or following the art and memorabilia scene."
       }
     ]
   }

@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-11",
+  "edition": "morning",
+  "generated_at": "2026-12-11T06:04:14.320792+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
+        "source": "Reuters",
+        "summary": "Cyclone Kaani has significantly impacted Sri Lanka, affecting 23,000 individuals and necessitating the evacuation of over 2,400 people. The storm has also caused floods in the country. The situation in the Maldives is also dire, with the nation declaring a national disaster state."
+      },
+      {
+        "headline": "Public criticism rises as MP begins parliamentary career praising Prabhakaran",
+        "source": "Daily Mirror",
+        "summary": "Newly elected MP Kowsalya Narenthiran has drawn widespread criticism for her maiden parliamentary speech, where she reportedly praised Velupillai Prabhakaran and pledged allegiance to the cause of Tamil Eelam. This incident has caused considerable public outcry and debate."
+      },
+      {
+        "headline": "Sri Lanka signs Infosys deal for $100M national digital ID program",
+        "source": "Biometric Update",
+        "summary": "Sri Lanka has entered into a significant agreement with Infosys for a $100 million national digital identity program. This initiative aims to enhance digital services and streamline identification processes across the country."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Cyclone Kaani moves away from Sri Lanka; Fishing and naval activities warned against",
+        "source": "Daily Mirror",
+        "summary": "Fishing and naval operations have been suspended in sea areas from Pottuvil to Galle due to the severe cyclonic storm \"Kaani.\" Although the storm is moving away from Sri Lanka, authorities are cautioning against maritime activities.",
+        "link": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-moves-away-from-Sri-Lanka;-Fishing-and-naval-activities-warned-against/108-356931",
+        "language": "en",
+        "tags": [
+          "cyclone kaani",
+          "weather",
+          "maritime warning",
+          "disaster management"
+        ],
+        "why_it_matters": "This warning directly impacts the livelihoods of fishermen and the shipping industry, potentially causing economic disruption."
+      },
+      {
+        "headline": "Sri Lanka needs more weather radars as cyclone risks rise",
+        "source": "Daily Mirror",
+        "summary": "To enhance its ability to monitor cyclones and issue timely warnings, Sri Lanka requires at least two additional Doppler radar systems. Authorities emphasize the critical role of early warnings, public cooperation, and effective evacuations in saving lives amidst increasing extreme weather risks.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-needs-more-weather-radars-as-cyclone-risks-rise/108-356958",
+        "language": "en",
+        "tags": [
+          "weather radar",
+          "cyclone",
+          "disaster preparedness",
+          "early warning"
+        ],
+        "why_it_matters": "Improved weather monitoring capabilities can lead to more accurate warnings for extreme weather events, helping citizens protect themselves and their property."
+      },
+      {
+        "headline": "US-Sri Lanka partnership trains police to tackle online child predators",
+        "source": "Daily Mirror",
+        "summary": "Over 40 Sri Lankan police officers have received specialized training to identify and investigate online child exploitation. This initiative, backed by the United States, aims to enhance the protection of children from online predators.",
+        "link": "https://www.dailymirror.lk/breaking-news/US-Sri-Lanka-partnership-trains-police-to-tackle-online-child-predators/108-357028",
+        "language": "en",
+        "tags": [
+          "cybercrime",
+          "child protection",
+          "police training",
+          "US-Sri Lanka cooperation"
+        ],
+        "why_it_matters": "This training will equip law enforcement to better protect Sri Lankan children from online threats, ensuring a safer digital environment."
+      },
+      {
+        "headline": "Public criticism rises as MP begins parliamentary career praising Prabhakaran",
+        "source": "Daily Mirror",
+        "summary": "Public criticism is mounting after newly elected Member of Parliament Kowsalya Narenthiran opened her maiden speech in Parliament by praising terrorist leader Velupillai Prabhakaran and pledging allegiance to the cause of Tamil Eelam. The controversial remarks have sparked widespread debate and condemnation.",
+        "link": "https://www.dailymirror.lk/breaking-news/Public-criticism-rises-as-MP-begins-parliamentary-career-praising-Prabhakaran/108-356986",
+        "language": "en",
+        "tags": [
+          "parliament",
+          "politics",
+          "public criticism",
+          "Tamil Eelam"
+        ],
+        "why_it_matters": "This event highlights political tensions and could influence discussions on national reconciliation and political discourse."
+      },
+      {
+        "headline": "Sri Lanka to introduce number portability within nine months",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is planning to implement a number portability system within the next nine months. This will enable mobile phone users to switch between different service providers without having to change their existing telephone numbers.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-introduce-number-portability-within-nine-months/108-357023",
+        "language": "en",
+        "tags": [
+          "telecom",
+          "number portability",
+          "consumer rights",
+          "technology"
+        ],
+        "why_it_matters": "This change will offer consumers more choice and potentially better deals from mobile service providers."
+      },
+      {
+        "headline": "Major drug trafficking suspect arrested at BIA following deportation from Dubai",
+        "source": "Newswire",
+        "summary": "A significant suspect involved in drug trafficking, identified as Abdul Raheem Makeem, has been apprehended at Bandaranaike International Airport (BIA) upon deportation from Dubai. This arrest is a part of ongoing efforts to combat drug smuggling into the country.",
+        "link": "https://www.newswire.lk/2026/12/11/major-drug-trafficking-suspect-arrested-at-bia-following-deportation-from-dubai/",
+        "language": "en",
+        "tags": [
+          "drug trafficking",
+          "crime",
+          "BIA",
+          "law enforcement"
+        ],
+        "why_it_matters": "This action demonstrates international cooperation in tackling crime and aims to reduce the flow of illegal drugs into Sri Lanka."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
+        "source": "Reuters",
+        "summary": "Cyclone Kaani has severely impacted Sri Lanka, affecting approximately 23,000 individuals and leading to the evacuation of over 2,400 people. The storm has also triggered floods within the country, exacerbating the crisis.",
+        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
+        "tags": [
+          "cyclone kaani",
+          "natural disaster",
+          "evacuation",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This event directly impacts Sri Lankans through displacement and potential damage to property, requiring national and international aid efforts."
+      },
+      {
+        "headline": "Cyclone Kaani: Storm lashes Maldives after triggering floods in Sri Lanka - BBC",
+        "source": "BBC",
+        "summary": "Cyclone Kaani has made landfall in the Maldives, causing significant disruptions after triggering floods and adverse weather in Sri Lanka. The storm's passage through the region highlights the increasing threat of severe weather patterns.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+        "tags": [
+          "cyclone kaani",
+          "Maldives",
+          "floods",
+          "extreme weather"
+        ],
+        "why_it_matters": "The severe weather in neighboring Maldives, triggered by the same cyclone that affected Sri Lanka, underscores regional climate vulnerabilities and potential for shared disaster impacts."
+      },
+      {
+        "headline": "Sri Lanka signs Infosys deal for $100M national digital ID program - Biometric Update",
+        "source": "Biometric Update",
+        "summary": "Sri Lanka has finalized an agreement with Infosys for a substantial $100 million national digital identification program. This initiative aims to create a comprehensive digital identity system for citizens.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkVLQzZrd2pHZkpLMEg2QjZTTHlJS1VIREd6RkNaMmRRYk9tUWc2WW1MTGdhZnFkbGRVQlBnTXJqXzQydkxwX2RGLWtnVy1EQXFWVWt5TXhZZ3pmLU9DMWlWS0xuUDNZWjJEQlgwXzREeWZKQVJWSmZyaUIzTjkyMlVrbkxNMnhILXplVjRJMi1SVF9pQk5FT3g5NGZDZlFvZ0JIcGJhRQ?oc=5",
+        "tags": [
+          "digital ID",
+          "Infosys",
+          "government technology",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This program could streamline access to government services and financial transactions for Sri Lankans and the diaspora."
+      },
+      {
+        "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+        "source": "The Island",
+        "summary": "Israel's parliament has voted to approve opposition leader Gadi Eisenkot as the new prime minister, ending Benjamin Netanyahu's tenure. Eisenkot's coalition government signifies a shift in the country's political landscape.",
+        "link": "http://island.lk/gadi-eisenkot-becomes-israels-new-prime-minister-replacing-netanyahu/",
+        "tags": [
+          "Israel",
+          "politics",
+          "government change",
+          "Netanyahu"
+        ],
+        "why_it_matters": "Changes in Israeli leadership can affect geopolitical dynamics, potentially influencing international relations and regional stability that may indirectly impact Sri Lanka."
+      },
+      {
+        "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
+        "source": "The Island",
+        "summary": "Navi Pillay, chair of a UN commission, defended her report accusing Israel of genocide in Gaza while accepting her Nobel Peace Prize. She stated her work has been misrepresented and faced personal attacks.",
+        "link": "http://island.lk/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize/",
+        "tags": [
+          "Gaza",
+          "Israel",
+          "genocide",
+          "UN report",
+          "Navi Pillay"
+        ],
+        "why_it_matters": "This event relates to international human rights discourse and potential sanctions or diplomatic pressure that could indirectly affect global stability and Sri Lanka's foreign policy considerations."
+      },
+      {
+        "headline": "For the first time, the UK has banned citizens of an entire country from visiting",
+        "source": "Daily Mirror",
+        "summary": "The United Kingdom has implemented a ban on visitor visas for Eritrean nationals, marking an unprecedented move. This decision restricts entry for citizens of an entire nation into the UK.",
+        "link": "https://www.dailymirror.lk/international/For-the-first-time--the-UK-has-banned-citizens-of-an-entire-country-from-visiting/107-357027",
+        "tags": [
+          "UK immigration",
+          "Eritrea",
+          "travel ban",
+          "visa policy"
+        ],
+        "why_it_matters": "This strict immigration policy by a major country like the UK could signal broader trends in global travel restrictions that might affect Sri Lankans' ability to travel or seek opportunities abroad."
+      }
+    ]
+  }
+}

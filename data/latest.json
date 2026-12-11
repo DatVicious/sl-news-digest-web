@@ -1,190 +1,201 @@
 {
   "date": "2026-12-11",
-  "edition": "morning",
-  "generated_at": "2026-12-11T06:04:14.320792+00:00",
+  "edition": "evening",
+  "generated_at": "2026-12-11T17:03:08.434045+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated",
-        "source": "Reuters",
-        "summary": "Cyclone Kaani has significantly impacted Sri Lanka, affecting 23,000 individuals and necessitating the evacuation of over 2,400 people. The storm has also caused floods in the country. The situation in the Maldives is also dire, with the nation declaring a national disaster state."
+        "headline": "President orders swift restoration of Deegavapi Stupa after partial collapse",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has directed officials to fast-track restoration work on the historic Deegavapi Maha Stupa. This follows the collapse of part of the structure amid adverse weather conditions."
       },
       {
         "headline": "Public criticism rises as MP begins parliamentary career praising Prabhakaran",
         "source": "Daily Mirror",
-        "summary": "Newly elected MP Kowsalya Narenthiran has drawn widespread criticism for her maiden parliamentary speech, where she reportedly praised Velupillai Prabhakaran and pledged allegiance to the cause of Tamil Eelam. This incident has caused considerable public outcry and debate."
+        "summary": "Public criticism is mounting after newly elected Member of Parliament Kowsalya Narenthiran opened her maiden speech by praising terrorist leader Velupillai Prabhakaran. She also pledged allegiance to the cause of Tamil Eelam."
       },
       {
-        "headline": "Sri Lanka signs Infosys deal for $100M national digital ID program",
-        "source": "Biometric Update",
-        "summary": "Sri Lanka has entered into a significant agreement with Infosys for a $100 million national digital identity program. This initiative aims to enhance digital services and streamline identification processes across the country."
+        "headline": "Cyclone Kaani moves away from Sri Lanka; Fishing and naval activities warned against",
+        "source": "Daily Mirror",
+        "summary": "Fishing and naval activities have been suspended in sea areas from Pottuvil to Galle due to severe cyclonic storm \"Kaani\". The cyclone is now moving away from Sri Lanka."
       }
     ],
     "local": [
       {
-        "headline": "Cyclone Kaani moves away from Sri Lanka; Fishing and naval activities warned against",
+        "headline": "President orders swift restoration of Deegavapi Stupa after partial collapse",
         "source": "Daily Mirror",
-        "summary": "Fishing and naval operations have been suspended in sea areas from Pottuvil to Galle due to the severe cyclonic storm \"Kaani.\" Although the storm is moving away from Sri Lanka, authorities are cautioning against maritime activities.",
-        "link": "https://www.dailymirror.lk/breaking-news/Cyclone-Kaani-moves-away-from-Sri-Lanka;-Fishing-and-naval-activities-warned-against/108-356931",
+        "summary": "President Anura Kumara Dissanayake has directed officials to fast-track restoration work on the historic Deegavapi Maha Stupa. This follows the collapse of part of the structure amid adverse weather conditions.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-orders-swift-restoration-of-Deegavapi-Stupa-after-partial-collapse/108-357091",
         "language": "en",
         "tags": [
-          "cyclone kaani",
+          "deegavapi stupa",
+          "restoration",
+          "president",
           "weather",
-          "maritime warning",
-          "disaster management"
+          "heritage"
         ],
-        "why_it_matters": "This warning directly impacts the livelihoods of fishermen and the shipping industry, potentially causing economic disruption."
-      },
-      {
-        "headline": "Sri Lanka needs more weather radars as cyclone risks rise",
-        "source": "Daily Mirror",
-        "summary": "To enhance its ability to monitor cyclones and issue timely warnings, Sri Lanka requires at least two additional Doppler radar systems. Authorities emphasize the critical role of early warnings, public cooperation, and effective evacuations in saving lives amidst increasing extreme weather risks.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-needs-more-weather-radars-as-cyclone-risks-rise/108-356958",
-        "language": "en",
-        "tags": [
-          "weather radar",
-          "cyclone",
-          "disaster preparedness",
-          "early warning"
-        ],
-        "why_it_matters": "Improved weather monitoring capabilities can lead to more accurate warnings for extreme weather events, helping citizens protect themselves and their property."
-      },
-      {
-        "headline": "US-Sri Lanka partnership trains police to tackle online child predators",
-        "source": "Daily Mirror",
-        "summary": "Over 40 Sri Lankan police officers have received specialized training to identify and investigate online child exploitation. This initiative, backed by the United States, aims to enhance the protection of children from online predators.",
-        "link": "https://www.dailymirror.lk/breaking-news/US-Sri-Lanka-partnership-trains-police-to-tackle-online-child-predators/108-357028",
-        "language": "en",
-        "tags": [
-          "cybercrime",
-          "child protection",
-          "police training",
-          "US-Sri Lanka cooperation"
-        ],
-        "why_it_matters": "This training will equip law enforcement to better protect Sri Lankan children from online threats, ensuring a safer digital environment."
+        "why_it_matters": "Ensures the preservation of a significant religious and historical site facing damage from adverse weather."
       },
       {
         "headline": "Public criticism rises as MP begins parliamentary career praising Prabhakaran",
         "source": "Daily Mirror",
-        "summary": "Public criticism is mounting after newly elected Member of Parliament Kowsalya Narenthiran opened her maiden speech in Parliament by praising terrorist leader Velupillai Prabhakaran and pledging allegiance to the cause of Tamil Eelam. The controversial remarks have sparked widespread debate and condemnation.",
+        "summary": "Public criticism is mounting after newly elected Member of Parliament Kowsalya Narenthiran opened her maiden speech in Parliament by praising terrorist leader Velupillai Prabhakaran and pledging allegiance to the cause of Tamil Eelam.",
         "link": "https://www.dailymirror.lk/breaking-news/Public-criticism-rises-as-MP-begins-parliamentary-career-praising-Prabhakaran/108-356986",
         "language": "en",
         "tags": [
           "parliament",
-          "politics",
-          "public criticism",
-          "Tamil Eelam"
+          "prabhakaran",
+          "tamil eelam",
+          "controversy",
+          "mp"
         ],
-        "why_it_matters": "This event highlights political tensions and could influence discussions on national reconciliation and political discourse."
+        "why_it_matters": "Highlights political discourse and potential implications for national reconciliation and inter-community relations."
       },
       {
-        "headline": "Sri Lanka to introduce number portability within nine months",
+        "headline": "Sri Lanka to probe security breach that may have exposed 40,000 immigration files",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka is planning to implement a number portability system within the next nine months. This will enable mobile phone users to switch between different service providers without having to change their existing telephone numbers.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-introduce-number-portability-within-nine-months/108-357023",
+        "summary": "Sri Lankan authorities have launched an investigation into vulnerabilities in the country’s Repatriation Case Management System (RCMS). This follows reports of a potential security breach involving immigration systems in six countries that may have exposed approximately 40,000 files.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-probe-security-breach-that-may-have-exposed-40-000-immigration-files/108-357090",
         "language": "en",
         "tags": [
-          "telecom",
-          "number portability",
-          "consumer rights",
-          "technology"
+          "cybersecurity",
+          "data breach",
+          "immigration",
+          "investigation",
+          "rcms"
         ],
-        "why_it_matters": "This change will offer consumers more choice and potentially better deals from mobile service providers."
+        "why_it_matters": "Raises concerns about the security of personal data held by Sri Lankan government systems, potentially affecting many citizens."
       },
       {
-        "headline": "Major drug trafficking suspect arrested at BIA following deportation from Dubai",
+        "headline": "New TIN rules: Full list of 17 categories required to obtain a TIN",
         "source": "Newswire",
-        "summary": "A significant suspect involved in drug trafficking, identified as Abdul Raheem Makeem, has been apprehended at Bandaranaike International Airport (BIA) upon deportation from Dubai. This arrest is a part of ongoing efforts to combat drug smuggling into the country.",
-        "link": "https://www.newswire.lk/2026/12/11/major-drug-trafficking-suspect-arrested-at-bia-following-deportation-from-dubai/",
+        "summary": "The government has announced 17 categories of individuals and entities that are required to obtain a Taxpayer Identification Number (TIN) under new regulations. This comes as a previous Gazette making registration mandatory for all adults has been revoked.",
+        "link": "https://www.newswire.lk/2026/12/11/new-tin-rules-full-list-of-17-categories-required-to-obtain-a-tin/",
         "language": "en",
         "tags": [
-          "drug trafficking",
-          "crime",
-          "BIA",
-          "law enforcement"
+          "tin",
+          "tax",
+          "government policy",
+          "registration",
+          "finance"
         ],
-        "why_it_matters": "This action demonstrates international cooperation in tackling crime and aims to reduce the flow of illegal drugs into Sri Lanka."
+        "why_it_matters": "Clarifies tax obligations and identification requirements which can impact personal finance and business operations for Sri Lankans."
+      },
+      {
+        "headline": "President instructs officials to increase dry ration allowance for displaced people",
+        "source": "Newswire",
+        "summary": "President Anura Kumara Dissanayake has instructed officials to increase the allowance provided to displaced people. This is to help them purchase dry rations following adverse weather conditions.",
+        "link": "https://www.newswire.lk/2026/12/11/president-instructs-officials-to-increase-dry-ration-allowance-for-displaced-people/",
+        "language": "en",
+        "tags": [
+          "disaster relief",
+          "weather",
+          "government assistance",
+          "food security",
+          "president"
+        ],
+        "why_it_matters": "Directly addresses the immediate needs of citizens affected by natural disasters, ensuring access to essential food supplies."
+      },
+      {
+        "headline": "Prime Minister addresses the issues relating to Salary Anomalies, Allowances and Administrative Matters in the Education Sector in Parliament",
+        "source": "The Island",
+        "summary": "Prime Minister Dr. Harini Amarasuriya addressed issues concerning salary anomalies, allowances for teachers, and administrative matters in the education sector. She responded to questions raised by Members of Parliament.",
+        "link": "http://island.lk/prime-minister-addresses-the-issues-relating-to-salary-anomalies-allowances-and-administrative-matters-in-the-education-sector-in-parliament/",
+        "language": "en",
+        "tags": [
+          "education",
+          "teachers",
+          "salaries",
+          "government",
+          "parliament"
+        ],
+        "why_it_matters": "Indicates potential changes or resolutions regarding teacher welfare and working conditions, which could affect the education system."
       }
     ],
     "international": [
       {
-        "headline": "Cyclone Kaani affects 23,000 Sri Lankans, with over 2,400 evacuated - Reuters",
-        "source": "Reuters",
-        "summary": "Cyclone Kaani has severely impacted Sri Lanka, affecting approximately 23,000 individuals and leading to the evacuation of over 2,400 people. The storm has also triggered floods within the country, exacerbating the crisis.",
-        "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOOUdkTjdWOXRNeVpvcTBCVjJxa2VWejlKajZLSVhpNDFHNWlKUG1yZElYWW9SbGlOLTl1N29hX1I0Tmg3enZpMVFMdHFFRXdrbEFKZ3ZEbXhfT19KUkozRWU2Rlpmd3FSNWo1dzN0VFlhc0tybnVIUnRmRGc4WkQ3MHFJbVFlUzNUbXJfRHJad0ZFUnNaanpMbmZjYmVJOE4taGt0b1B6R0ZZSzdnV0lfU2R4N0t5T1pHU0hEX1Rn?oc=5",
-        "tags": [
-          "cyclone kaani",
-          "natural disaster",
-          "evacuation",
-          "Sri Lanka"
-        ],
-        "why_it_matters": "This event directly impacts Sri Lankans through displacement and potential damage to property, requiring national and international aid efforts."
-      },
-      {
-        "headline": "Cyclone Kaani: Storm lashes Maldives after triggering floods in Sri Lanka - BBC",
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
         "source": "BBC",
-        "summary": "Cyclone Kaani has made landfall in the Maldives, causing significant disruptions after triggering floods and adverse weather in Sri Lanka. The storm's passage through the region highlights the increasing threat of severe weather patterns.",
+        "summary": "Cyclone Kaani has lashed the Maldives after causing significant floods in Sri Lanka. The storm's path highlights the vulnerability of the region to severe weather events.",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
         "tags": [
-          "cyclone kaani",
-          "Maldives",
-          "floods",
-          "extreme weather"
+          "cyclone",
+          "maldives",
+          "sri lanka",
+          "weather",
+          "floods"
         ],
-        "why_it_matters": "The severe weather in neighboring Maldives, triggered by the same cyclone that affected Sri Lanka, underscores regional climate vulnerabilities and potential for shared disaster impacts."
+        "why_it_matters": "The shared impact of the cyclone on Sri Lanka and the Maldives underscores regional weather patterns and potential cross-border effects, including on maritime activities and trade."
       },
       {
-        "headline": "Sri Lanka signs Infosys deal for $100M national digital ID program - Biometric Update",
-        "source": "Biometric Update",
-        "summary": "Sri Lanka has finalized an agreement with Infosys for a substantial $100 million national digital identification program. This initiative aims to create a comprehensive digital identity system for citizens.",
-        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNdkVLQzZrd2pHZkpLMEg2QjZTTHlJS1VIREd6RkNaMmRRYk9tUWc2WW1MTGdhZnFkbGRVQlBnTXJqXzQydkxwX2RGLWtnVy1EQXFWVWt5TXhZZ3pmLU9DMWlWS0xuUDNZWjJEQlgwXzREeWZKQVJWSmZyaUIzTjkyMlVrbkxNMnhILXplVjRJMi1SVF9pQk5FT3g5NGZDZlFvZ0JIcGJhRQ?oc=5",
+        "headline": "US trains Sri Lankan forces in bomb disposal and drug trafficking investigations",
+        "source": "Tamil Guardian",
+        "summary": "The United States is providing training to Sri Lankan security forces in crucial areas. This includes expertise in bomb disposal and investigations into drug trafficking.",
+        "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNMWJEYzY0VTBCVkZkSjhSMnhuWmhkTEFwdl9UR1Vqd2hGQTg1Yk1USDg0cVBmcVRjaXFPbk5sTkRkV0ZhUTlPNmFpTXpjNkxvYVFHNlFEOUFkdlV1VnBRZnMya0VralNpSmswOV9yaGI4YW1qMGdnTWJ4d1Z5Yl9MSkZEUVBHTDFLSmJwM2tWTUtqSzFSdGRybGp3Zw?oc=5",
         "tags": [
-          "digital ID",
-          "Infosys",
-          "government technology",
-          "Sri Lanka"
+          "us-sri lanka relations",
+          "security cooperation",
+          "bomb disposal",
+          "drug trafficking",
+          "training"
         ],
-        "why_it_matters": "This program could streamline access to government services and financial transactions for Sri Lankans and the diaspora."
+        "why_it_matters": "Enhances Sri Lanka's capacity to combat security threats, which can contribute to regional stability and reduce the flow of illicit goods that might affect the Sri Lankan economy and public safety."
       },
       {
-        "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
-        "source": "The Island",
-        "summary": "Israel's parliament has voted to approve opposition leader Gadi Eisenkot as the new prime minister, ending Benjamin Netanyahu's tenure. Eisenkot's coalition government signifies a shift in the country's political landscape.",
-        "link": "http://island.lk/gadi-eisenkot-becomes-israels-new-prime-minister-replacing-netanyahu/",
+        "headline": "Harry and Meghan among millions whose passport data apparently hacked",
+        "source": "Daily Mirror",
+        "summary": "A hacker claims to have accessed and published passport data of millions of individuals, including public figures and world leaders. This breach reportedly affected immigration systems in six countries.",
+        "link": "https://www.dailymirror.lk/international/Harry-and-Meghan-among-millions-whose-passport-data-apparently-hacked/107-357094",
         "tags": [
-          "Israel",
-          "politics",
-          "government change",
-          "Netanyahu"
+          "cybersecurity",
+          "data breach",
+          "hacking",
+          "privacy",
+          "passports"
         ],
-        "why_it_matters": "Changes in Israeli leadership can affect geopolitical dynamics, potentially influencing international relations and regional stability that may indirectly impact Sri Lanka."
+        "why_it_matters": "While not directly about Sri Lanka, a widespread passport data breach raises global concerns about digital security and could impact international travel systems used by Sri Lankans."
       },
       {
         "headline": "Navi Pillay defends Gaza genocide report as she accepts Nobel Peace Prize",
         "source": "The Island",
-        "summary": "Navi Pillay, chair of a UN commission, defended her report accusing Israel of genocide in Gaza while accepting her Nobel Peace Prize. She stated her work has been misrepresented and faced personal attacks.",
+        "summary": "Navi Pillay, chair of a UN commission that found Israel committed genocide in Gaza, defended her report while accepting the Nobel Peace Prize. She addressed accusations of bias during her acceptance speech.",
         "link": "http://island.lk/navi-pillay-defends-gaza-genocide-report-as-she-accepts-nobel-peace-prize/",
         "tags": [
-          "Gaza",
-          "Israel",
-          "genocide",
-          "UN report",
-          "Navi Pillay"
+          "gaza",
+          "israel",
+          "un report",
+          "human rights",
+          "nobel prize"
         ],
-        "why_it_matters": "This event relates to international human rights discourse and potential sanctions or diplomatic pressure that could indirectly affect global stability and Sri Lanka's foreign policy considerations."
+        "why_it_matters": "Geopolitical events and international human rights pronouncements can influence global relations and economic sanctions, potentially impacting Sri Lanka's trade and foreign policy alignments."
       },
       {
-        "headline": "For the first time, the UK has banned citizens of an entire country from visiting",
-        "source": "Daily Mirror",
-        "summary": "The United Kingdom has implemented a ban on visitor visas for Eritrean nationals, marking an unprecedented move. This decision restricts entry for citizens of an entire nation into the UK.",
-        "link": "https://www.dailymirror.lk/international/For-the-first-time--the-UK-has-banned-citizens-of-an-entire-country-from-visiting/107-357027",
+        "headline": "MI, RCB retain top billing as IPL brand value rebounds",
+        "source": "The Island",
+        "summary": "The Indian Premier League (IPL) brand value has rebounded significantly, with Mumbai Indians and Royal Challengers Bengaluru maintaining their top positions. Other teams have also shown growth.",
+        "link": "http://island.lk/mi-rcb-retain-top-billing-as-ipl-brand-value-rebounds/",
         "tags": [
-          "UK immigration",
-          "Eritrea",
-          "travel ban",
-          "visa policy"
+          "ipl",
+          "cricket",
+          "brand value",
+          "sports business",
+          "india"
         ],
-        "why_it_matters": "This strict immigration policy by a major country like the UK could signal broader trends in global travel restrictions that might affect Sri Lankans' ability to travel or seek opportunities abroad."
+        "why_it_matters": "The strong performance of the IPL affects the global cricket market, potentially influencing player contracts and broadcast rights that might indirectly involve Sri Lankan cricketers and their earnings."
+      },
+      {
+        "headline": "One-second handshake, no words! Virat Kohli and Gautam Gambhir's quick meet-up ahead of Sri Lanka series",
+        "source": "Yahoo Sports",
+        "summary": "Cricket stars Virat Kohli and Gautam Gambhir shared a brief, wordless handshake during a recent event. The interaction occurred ahead of the upcoming series involving Sri Lanka.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNSkd3ZzNOcG1WN3JXZUhaV0ZjTkgxMktMSUduU2p4SzlKN0V0UnYtbnhSS2owOGZpMV9VVkJrMVpFejhBdUI4bUhSR01oSzJVaENXQ1FwZnAtaGdCN2N4UUVHTm9EVVVyb09HdlY0LVBsNFMyOFYwSjd5bUJhU0U4aHVndVpBMFJIWWpoRzdHMA?oc=5",
+        "tags": [
+          "cricket",
+          "virat kohli",
+          "gautam gambhir",
+          "sri lanka series",
+          "sports news"
+        ],
+        "why_it_matters": "This relates to an upcoming cricket series involving Sri Lanka, which is a significant sporting event for the nation and its diaspora, impacting national interest and potentially player morale."
       }
     ]
   }

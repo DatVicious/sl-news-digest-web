@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-12",
+  "edition": "evening",
+  "generated_at": "2026-12-12T16:00:25.040899+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Northeast monsoon reactivates; fresh rainfall expected from Dec. 18",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka’s northeast monsoon has reactivated following the withdrawal of Cyclone Kani’s influence. Fresh rainfall is expected in several parts of the country starting December 18, according to meteorologists."
+      },
+      {
+        "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
+        "source": "Daily Mirror",
+        "summary": "A new gazette notification effective December 11, 2026, has revised the requirements for Taxpayer Identification Numbers (TIN). Only specific categories, including doctors, lawyers, vehicle owners, property buyers, and credit card holders, are now mandated to register."
+      },
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "source": "BBC",
+        "summary": "A cyclone has impacted the Maldives following its influence which triggered floods across Sri Lanka. The weather system has caused significant disruption in both island nations."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Northeast monsoon reactivates; fresh rainfall expected from Dec. 18",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka’s northeast monsoon has reactivated following the withdrawal of Cyclone Kani’s influence. Fresh rainfall is expected in several parts of the country starting December 18, according to meteorologists.",
+        "link": "https://www.dailymirror.lk/breaking-news/Northeast-monsoon-reactivates;-fresh-rainfall-expected-from-Dec--18/108-357122",
+        "language": "en",
+        "tags": [
+          "weather",
+          "monsoon",
+          "rainfall",
+          "cyclone"
+        ],
+        "why_it_matters": "Residents should prepare for increased rainfall which could affect daily life, transportation, and agriculture."
+      },
+      {
+        "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
+        "source": "Daily Mirror",
+        "summary": "A new gazette notification effective December 11, 2026, has revised the requirements for Taxpayer Identification Numbers (TIN). Only specific categories, including doctors, lawyers, vehicle owners, property buyers, and credit card holders, are now mandated to register. Having a TIN does not automatically mean income tax obligations.",
+        "link": "https://www.dailymirror.lk/breaking-news/TIN-no-longer-mandatory-for-all-adults:-new-gazette-lists-who-must-register/108-357098",
+        "language": "en",
+        "tags": [
+          "tax",
+          "TIN",
+          "government policy",
+          "finance"
+        ],
+        "why_it_matters": "Many citizens may no longer need to obtain a TIN, simplifying administrative processes for those not in the newly defined mandatory categories."
+      },
+      {
+        "headline": "Bus catches fire near Kahathuduwa entrance to Southern Expressway",
+        "source": "Daily Mirror",
+        "summary": "A passenger bus caught fire near the Kahathuduwa entrance to the Southern Expressway this afternoon. The incident caused significant traffic congestion towards Kottawa.",
+        "link": "https://www.dailymirror.lk/breaking-news/Bus-catches-fire-near-Kahathuduwa-entrance-to-Southern-Expressway/108-357166",
+        "language": "en",
+        "tags": [
+          "accident",
+          "transport",
+          "fire",
+          "traffic"
+        ],
+        "why_it_matters": "This incident can cause travel delays and disruptions for commuters using the Southern Expressway and surrounding routes."
+      },
+      {
+        "headline": "India extends emergency relief to flood-hit communities in Sri Lanka",
+        "source": "NEWSWIRE",
+        "summary": "India has provided emergency humanitarian assistance to communities affected by recent floods and heavy rainfall attributed to Cyclone Kaani. This support aims to aid recovery efforts in the impacted regions.",
+        "link": "https://www.newswire.lk/2026/12/12/india-extends-emergency-relief-to-flood-hit-communities-in-sri-lanka/",
+        "language": "en",
+        "tags": [
+          "disaster relief",
+          "international aid",
+          "flooding",
+          "cyclone"
+        ],
+        "why_it_matters": "This aid from India will directly assist Sri Lankan communities recovering from recent weather-related disasters."
+      },
+      {
+        "headline": "New urban development plan for Vavuniya includes IT Park and housing",
+        "source": "Daily Mirror",
+        "summary": "Vavuniya is slated for significant development with an IT Park and new housing projects under a Rs. 5.4 billion urban development plan. The implementation is scheduled between 2026 and 2035.",
+        "link": "https://www.dailymirror.lk/breaking-news/Vavuniya-to-get-IT-Park--new-housing-projects-under-Rs--5-4-billion-urban-development-plan/108-357169",
+        "language": "en",
+        "tags": [
+          "urban development",
+          "infrastructure",
+          "IT park",
+          "housing"
+        ],
+        "why_it_matters": "This development promises improved infrastructure and economic opportunities within the Vavuniya district."
+      },
+      {
+        "headline": "Police rescue father and five-year-old daughter after alarming Facebook posts",
+        "source": "NEWSWIRE",
+        "summary": "Sri Lanka Police successfully located a 31-year-old man and took his five-year-old daughter into protective custody. This action was prompted by alarming posts made on Facebook.",
+        "link": "https://www.newswire.lk/2026/12/12/police-rescue-father-and-five-year-old-daughter-after-alarming-facebook-posts/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "child protection",
+          "police",
+          "social media"
+        ],
+        "why_it_matters": "This intervention highlights the police's role in responding to online threats and ensuring child safety."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "source": "BBC",
+        "summary": "A cyclone has impacted the Maldives following its influence which triggered floods across Sri Lanka. The weather system has caused significant disruption in both island nations.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+        "tags": [
+          "weather",
+          "cyclone",
+          "flooding",
+          "Maldives"
+        ],
+        "why_it_matters": "The ongoing weather events affecting neighbouring countries could have secondary impacts on Sri Lanka through regional weather patterns or maritime activities."
+      },
+      {
+        "headline": "Ukraine war: Russia bombards buses in Zaporizhzhia, killing 25",
+        "source": "Tamil Mirror",
+        "summary": "Russian forces have reportedly bombarded buses in the southern Ukrainian city of Zaporizhzhia, resulting in the deaths of 25 people. The attack occurred amidst the ongoing conflict in Ukraine.",
+        "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/உக்ரைனில்-பஸ்கள்-மீது-ரஷ்யா-குண்டு-தாக்குதல்-25-போ்-பலி/50-386203",
+        "tags": [
+          "war",
+          "Ukraine",
+          "Russia",
+          "conflict",
+          "casualties"
+        ],
+        "why_it_matters": "The continuation of violent conflict in Ukraine raises global instability and can affect international trade routes and resource availability, indirectly impacting Sri Lanka's economy."
+      },
+      {
+        "headline": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+        "source": "The Island",
+        "summary": "A group of 1,450 Myanmar nationals deported from Malaysia has arrived in Yangon. They returned on naval vessels and a hospital ship after sailing from Malaysia.",
+        "link": "http://island.lk/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon/",
+        "tags": [
+          "migration",
+          "deportation",
+          "Myanmar",
+          "Malaysia"
+        ],
+        "why_it_matters": "Large-scale migration and repatriation events in neighbouring countries can influence regional stability and refugee policies, which might have implications for Sri Lanka."
+      },
+      {
+        "headline": "Blasts tear through explosives factory in Serbia, at least 11 killed",
+        "source": "The Island",
+        "summary": "A major explosion at an explosives factory in Baric, Serbia, has resulted in multiple deaths and injuries, with at least 11 people confirmed dead. Houses were damaged, and residents were evacuated from the affected area.",
+        "link": "http://island.lk/blasts-tear-through-explosives-factory-at-least-11-killed/",
+        "tags": [
+          "disaster",
+          "industrial accident",
+          "explosion",
+          "Serbia"
+        ],
+        "why_it_matters": "Major industrial accidents involving explosives can impact global chemical supply chains and safety regulations, which might indirectly affect industries in Sri Lanka."
+      },
+      {
+        "headline": "India and Sri Lanka meet after two years with eye on World Cup",
+        "source": "ESPN",
+        "summary": "India and Sri Lanka are set to compete in a cricket match after a two-year gap, with both teams focusing on their World Cup preparations. This encounter marks a significant fixture in their cricketing calendar.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmRSa2xnMmlocGUwdDZXY0lRWXV2bTV4X09qVWxhT3Bsb3REc1RtV1NZMWYyVGhSWTFoQnMzcm1RMEg2ejBlcHNLenhxWVhoNDQ0eUprTzBKRGhVc2tmdDJIVVZrS192d2FEQnZaWDM2Wnp3bkxMWGYyZHJlSFMxcDJyNmdZNTk5OFdMdHhxN1VDRHNs?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "World Cup"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team, especially against strong opponents like India, is a matter of national pride and interest for Sri Lankans globally."
+      },
+      {
+        "headline": "India vs. Sri Lanka 1st ODI prediction, lineups and Visakhapatnam pitch report",
+        "source": "Yahoo Sports",
+        "summary": "A preview of the first One Day International (ODI) match between India and Sri Lanka, including predictions, team lineups, and a report on the Visakhapatnam pitch conditions. The analysis aims to predict the likely outcome of the game.",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm1BTkoyWkxEMnMzcG1DUVE4ODdnZ3NVMk5saUFNTnFjbHRKZ1ktZF82aGtiYktlRV9GNW5EVl8wMklLN3FuR3hRU283N0lSTUhrOURYZ0dJSzdXU1hEWHE5aDVKS1BMbUdsTVJXdnI2UkU2eUgzYVVwRjRMa1d5Uk5ObmNCUQ?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "ODI"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is closely followed by fans in Sri Lanka and the diaspora, impacting national morale and sports engagement."
+      }
+    ]
+  }
+}

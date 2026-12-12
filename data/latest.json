@@ -1,189 +1,192 @@
 {
   "date": "2026-12-12",
-  "edition": "morning",
-  "generated_at": "2026-12-12T06:02:37.770245+00:00",
+  "edition": "evening",
+  "generated_at": "2026-12-12T16:00:25.040899+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
-        "source": "BBC",
-        "summary": "A cyclone has hit the Maldives, following severe flooding in Sri Lanka. The tropical storm has caused significant disruption in the region."
+        "headline": "Northeast monsoon reactivates; fresh rainfall expected from Dec. 18",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka’s northeast monsoon has reactivated following the withdrawal of Cyclone Kani’s influence. Fresh rainfall is expected in several parts of the country starting December 18, according to meteorologists."
       },
       {
         "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
         "source": "Daily Mirror",
-        "summary": "A new gazette notification has been issued stating that Taxpayer Identification Numbers (TINs) are no longer mandatory for all adults in Sri Lanka. The announcement clarifies which specific individuals and entities remain required to obtain a TIN."
+        "summary": "A new gazette notification effective December 11, 2026, has revised the requirements for Taxpayer Identification Numbers (TIN). Only specific categories, including doctors, lawyers, vehicle owners, property buyers, and credit card holders, are now mandated to register."
       },
       {
-        "headline": "Lanka risks becoming ‘scam capital of world’: Harsha",
-        "source": "The Island",
-        "summary": "Opposition MP Harsha de Silva warned that Sri Lanka is at risk of becoming the 'scam capital of the world.' He cited the relocation of transnational cybercriminals to the country and the lack of regulations for the new gaming regulator."
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "source": "BBC",
+        "summary": "A cyclone has impacted the Maldives following its influence which triggered floods across Sri Lanka. The weather system has caused significant disruption in both island nations."
       }
     ],
     "local": [
       {
-        "headline": "Wild honey hunt turns into flood ordeal for seven",
+        "headline": "Northeast monsoon reactivates; fresh rainfall expected from Dec. 18",
         "source": "Daily Mirror",
-        "summary": "Seven individuals who were trapped by rising floodwaters in the Somawathiya Reserve area were safely rescued by police and lifesaving personnel. The group had been on a wild honey hunt when the floods occurred.",
-        "link": "https://www.dailymirror.lk/breaking-news/Wild-honey-hunt-turns-into-flood-ordeal-for-seven/108-357108",
+        "summary": "Sri Lanka’s northeast monsoon has reactivated following the withdrawal of Cyclone Kani’s influence. Fresh rainfall is expected in several parts of the country starting December 18, according to meteorologists.",
+        "link": "https://www.dailymirror.lk/breaking-news/Northeast-monsoon-reactivates;-fresh-rainfall-expected-from-Dec--18/108-357122",
         "language": "en",
         "tags": [
-          "rescue",
-          "flood",
-          "Somawathiya Reserve",
-          "emergency"
+          "weather",
+          "monsoon",
+          "rainfall",
+          "cyclone"
         ],
-        "why_it_matters": "This incident highlights the ongoing risks associated with severe weather events impacting communities in vulnerable areas."
-      },
-      {
-        "headline": "Six Food Act violations shut down Vavuniya Hospital canteen until December 28",
-        "source": "Daily Mirror",
-        "summary": "The canteen at Vavuniya General Hospital has been ordered to close until December 28 due to six violations of the Food Act. The Magistrate's Court heard the case, leading to the closure.",
-        "link": "https://www.dailymirror.lk/breaking-news/Six-Food-Act-violations-shut-down-Vavuniya-Hospital-canteen-until-December-28/108-357110",
-        "language": "en",
-        "tags": [
-          "food safety",
-          "hospital",
-          "Vavuniya",
-          "public health"
-        ],
-        "why_it_matters": "Ensures that public health standards are maintained in essential service facilities like hospitals, impacting the well-being of patients and staff."
-      },
-      {
-        "headline": "Sri Lanka Cricket Bill becomes law",
-        "source": "Daily Mirror",
-        "summary": "The Sri Lanka Cricket Bill has officially become law after being endorsed by Speaker Jagath Wickramaratne. This legislative change follows its approval by Parliament last week.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-Bill-becomes-law/108-357109",
-        "language": "en",
-        "tags": [
-          "sports law",
-          "cricket",
-          "governance",
-          "parliament"
-        ],
-        "why_it_matters": "This new law will govern the administration and operations of cricket in Sri Lanka, potentially impacting national team selection, funding, and regulatory frameworks."
-      },
-      {
-        "headline": "Sri Lankan rupee depreciates by 6.9% against US dollar in 2026",
-        "source": "Newswire",
-        "summary": "The Sri Lankan rupee has depreciated by 6.9% against the US dollar year-to-date in 2026. This indicates a continued trend of currency devaluation impacting the economy.",
-        "link": "https://www.newswire.lk/2026/12/12/sri-lankan-rupee-depreciates-by-6-9-against-us-dollar-in-2026/",
-        "language": "en",
-        "tags": [
-          "economy",
-          "currency",
-          "rupee",
-          "depreciation"
-        ],
-        "why_it_matters": "A depreciating rupee makes imports more expensive, potentially increasing the cost of living and impacting businesses that rely on imported goods or raw materials."
+        "why_it_matters": "Residents should prepare for increased rainfall which could affect daily life, transportation, and agriculture."
       },
       {
         "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
         "source": "Daily Mirror",
-        "summary": "A new gazette notification has been issued stating that Taxpayer Identification Numbers (TINs) are no longer mandatory for all adults in Sri Lanka. The announcement clarifies which specific individuals and entities remain required to obtain a TIN.",
+        "summary": "A new gazette notification effective December 11, 2026, has revised the requirements for Taxpayer Identification Numbers (TIN). Only specific categories, including doctors, lawyers, vehicle owners, property buyers, and credit card holders, are now mandated to register. Having a TIN does not automatically mean income tax obligations.",
         "link": "https://www.dailymirror.lk/breaking-news/TIN-no-longer-mandatory-for-all-adults:-new-gazette-lists-who-must-register/108-357098",
         "language": "en",
         "tags": [
           "tax",
-          "governance",
           "TIN",
-          "policy change"
+          "government policy",
+          "finance"
         ],
-        "why_it_matters": "This change simplifies tax compliance for many citizens, though specific groups will still need to register, impacting administrative processes."
+        "why_it_matters": "Many citizens may no longer need to obtain a TIN, simplifying administrative processes for those not in the newly defined mandatory categories."
       },
       {
-        "headline": "Lanka defends abstention on UN resolution on colonialism",
-        "source": "The Island",
-        "summary": "Sri Lanka has defended its abstention on a UN General Assembly resolution concerning contemporary forms of colonialism. The Foreign Ministry clarified that Sri Lanka consistently supports anti-colonial efforts.",
-        "link": "http://island.lk/lanka-defends-abstention-on-un-resolution-on-colonialism/",
+        "headline": "Bus catches fire near Kahathuduwa entrance to Southern Expressway",
+        "source": "Daily Mirror",
+        "summary": "A passenger bus caught fire near the Kahathuduwa entrance to the Southern Expressway this afternoon. The incident caused significant traffic congestion towards Kottawa.",
+        "link": "https://www.dailymirror.lk/breaking-news/Bus-catches-fire-near-Kahathuduwa-entrance-to-Southern-Expressway/108-357166",
         "language": "en",
         "tags": [
-          "foreign policy",
-          "UN",
-          "colonialism",
-          "diplomacy"
+          "accident",
+          "transport",
+          "fire",
+          "traffic"
         ],
-        "why_it_matters": "Sri Lanka's stance on UN resolutions affects its international relations and its positioning on global issues, potentially influencing foreign aid and trade."
+        "why_it_matters": "This incident can cause travel delays and disruptions for commuters using the Southern Expressway and surrounding routes."
+      },
+      {
+        "headline": "India extends emergency relief to flood-hit communities in Sri Lanka",
+        "source": "NEWSWIRE",
+        "summary": "India has provided emergency humanitarian assistance to communities affected by recent floods and heavy rainfall attributed to Cyclone Kaani. This support aims to aid recovery efforts in the impacted regions.",
+        "link": "https://www.newswire.lk/2026/12/12/india-extends-emergency-relief-to-flood-hit-communities-in-sri-lanka/",
+        "language": "en",
+        "tags": [
+          "disaster relief",
+          "international aid",
+          "flooding",
+          "cyclone"
+        ],
+        "why_it_matters": "This aid from India will directly assist Sri Lankan communities recovering from recent weather-related disasters."
+      },
+      {
+        "headline": "New urban development plan for Vavuniya includes IT Park and housing",
+        "source": "Daily Mirror",
+        "summary": "Vavuniya is slated for significant development with an IT Park and new housing projects under a Rs. 5.4 billion urban development plan. The implementation is scheduled between 2026 and 2035.",
+        "link": "https://www.dailymirror.lk/breaking-news/Vavuniya-to-get-IT-Park--new-housing-projects-under-Rs--5-4-billion-urban-development-plan/108-357169",
+        "language": "en",
+        "tags": [
+          "urban development",
+          "infrastructure",
+          "IT park",
+          "housing"
+        ],
+        "why_it_matters": "This development promises improved infrastructure and economic opportunities within the Vavuniya district."
+      },
+      {
+        "headline": "Police rescue father and five-year-old daughter after alarming Facebook posts",
+        "source": "NEWSWIRE",
+        "summary": "Sri Lanka Police successfully located a 31-year-old man and took his five-year-old daughter into protective custody. This action was prompted by alarming posts made on Facebook.",
+        "link": "https://www.newswire.lk/2026/12/12/police-rescue-father-and-five-year-old-daughter-after-alarming-facebook-posts/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "child protection",
+          "police",
+          "social media"
+        ],
+        "why_it_matters": "This intervention highlights the police's role in responding to online threats and ensuring child safety."
       }
     ],
     "international": [
       {
         "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
         "source": "BBC",
-        "summary": "A cyclone has hit the Maldives, following severe flooding in Sri Lanka. The tropical storm has caused significant disruption in the region.",
+        "summary": "A cyclone has impacted the Maldives following its influence which triggered floods across Sri Lanka. The weather system has caused significant disruption in both island nations.",
         "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
         "tags": [
           "weather",
           "cyclone",
-          "Maldives",
-          "Sri Lanka floods"
+          "flooding",
+          "Maldives"
         ],
-        "why_it_matters": "The severe weather impacting the region poses a direct threat to Sri Lankan citizens and the diaspora living in affected areas, and can disrupt regional travel and trade."
+        "why_it_matters": "The ongoing weather events affecting neighbouring countries could have secondary impacts on Sri Lanka through regional weather patterns or maritime activities."
       },
       {
-        "headline": "Ukraine: Russia shells buses in Zaporizhzhia, killing 25",
+        "headline": "Ukraine war: Russia bombards buses in Zaporizhzhia, killing 25",
         "source": "Tamil Mirror",
-        "summary": "Russian forces have shelled buses in the southern Ukrainian city of Zaporizhzhia, resulting in 25 fatalities. The attack occurred in a densely populated area, exacerbating the ongoing conflict.",
+        "summary": "Russian forces have reportedly bombarded buses in the southern Ukrainian city of Zaporizhzhia, resulting in the deaths of 25 people. The attack occurred amidst the ongoing conflict in Ukraine.",
         "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/உக்ரைனில்-பஸ்கள்-மீது-ரஷ்யா-குண்டு-தாக்குதல்-25-போ்-பலி/50-386203",
         "tags": [
           "war",
           "Ukraine",
           "Russia",
-          "civilian casualties"
+          "conflict",
+          "casualties"
         ],
-        "why_it_matters": "This event highlights the ongoing dangers of conflict for civilians, which could impact Sri Lankan citizens or diaspora living in or traveling through conflict zones."
+        "why_it_matters": "The continuation of violent conflict in Ukraine raises global instability and can affect international trade routes and resource availability, indirectly impacting Sri Lanka's economy."
       },
       {
-        "headline": "Sri Lanka and Brazil Sign MoU to boost agriculture, dairy sectors",
-        "source": "Newswire",
-        "summary": "Sri Lanka and Brazil have signed a Memorandum of Understanding (MoU) aimed at strengthening bilateral cooperation in agricultural production and the dairy sector. This agreement seeks to foster mutual growth and knowledge exchange between the two nations.",
-        "link": "https://www.newswire.lk/2026/12/12/sri-lanka-and-brazil-sign-mou-to-boost-agriculture-dairy-sectors/",
+        "headline": "Deported from Malaysia, 1,450 Myanmar nationals arrive in Yangon",
+        "source": "The Island",
+        "summary": "A group of 1,450 Myanmar nationals deported from Malaysia has arrived in Yangon. They returned on naval vessels and a hospital ship after sailing from Malaysia.",
+        "link": "http://island.lk/deported-from-malaysia-1450-myanmar-nationals-arrive-in-yangon/",
         "tags": [
-          "agriculture",
-          "international cooperation",
-          "Brazil",
-          "dairy"
+          "migration",
+          "deportation",
+          "Myanmar",
+          "Malaysia"
         ],
-        "why_it_matters": "This MoU could lead to new agricultural technologies, potential trade opportunities, or improved food security for Sri Lanka through collaboration with Brazil."
+        "why_it_matters": "Large-scale migration and repatriation events in neighbouring countries can influence regional stability and refugee policies, which might have implications for Sri Lanka."
       },
       {
-        "headline": "Malaysian woman’s ‘chocolate & coffee’ turn out to be Rs 280 mn in drugs at SL Airport",
-        "source": "Newswire",
-        "summary": "A Malaysian woman arriving in Sri Lanka from Germany was apprehended at the airport with what appeared to be coffee and chocolate, which were discovered to be drugs valued at Rs 280 million. The woman was intercepted during a routine inspection.",
-        "link": "https://www.newswire.lk/2026/12/12/malaysian-womans-chocolate-coffee-turn-out-to-be-rs-280-mn-in-drugs-at-sl-airport/",
+        "headline": "Blasts tear through explosives factory in Serbia, at least 11 killed",
+        "source": "The Island",
+        "summary": "A major explosion at an explosives factory in Baric, Serbia, has resulted in multiple deaths and injuries, with at least 11 people confirmed dead. Houses were damaged, and residents were evacuated from the affected area.",
+        "link": "http://island.lk/blasts-tear-through-explosives-factory-at-least-11-killed/",
         "tags": [
-          "crime",
-          "drugs",
-          "customs",
-          "airport security"
+          "disaster",
+          "industrial accident",
+          "explosion",
+          "Serbia"
         ],
-        "why_it_matters": "This incident underscores the continuous efforts by Sri Lankan authorities to combat drug trafficking, which has implications for regional security and the well-being of its citizens."
+        "why_it_matters": "Major industrial accidents involving explosives can impact global chemical supply chains and safety regulations, which might indirectly affect industries in Sri Lanka."
       },
       {
-        "headline": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
-        "source": "pv magazine Global",
-        "summary": "Sri Lanka is planning to install 1.2 GW of battery storage capacity, with bids for these projects dropping by 11%. This initiative is part of the country's efforts to enhance its energy infrastructure.",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx?oc=5",
+        "headline": "India and Sri Lanka meet after two years with eye on World Cup",
+        "source": "ESPN",
+        "summary": "India and Sri Lanka are set to compete in a cricket match after a two-year gap, with both teams focusing on their World Cup preparations. This encounter marks a significant fixture in their cricketing calendar.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQmRSa2xnMmlocGUwdDZXY0lRWXV2bTV4X09qVWxhT3Bsb3REc1RtV1NZMWYyVGhSWTFoQnMzcm1RMEg2ejBlcHNLenhxWVhoNDQ0eUprTzBKRGhVc2tmdDJIVVZrS192d2FEQnZaWDM2Wnp3bkxMWGYyZHJlSFMxcDJyNmdZNTk5OFdMdHhxN1VDRHNs?oc=5",
         "tags": [
-          "energy",
-          "storage",
-          "batteries",
-          "renewable energy"
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "World Cup"
         ],
-        "why_it_matters": "Investing in battery storage is crucial for stabilizing Sri Lanka's energy grid and integrating more renewable sources, potentially leading to more reliable and affordable electricity."
+        "why_it_matters": "The performance of the Sri Lankan cricket team, especially against strong opponents like India, is a matter of national pride and interest for Sri Lankans globally."
       },
       {
-        "headline": "JAPAN: Court orders payment of 26 million yen over death of Sri Lankan national",
-        "source": "Tamil Mirror",
-        "summary": "A court in Japan has ordered the payment of 26 million yen following the death of a Sri Lankan national at the Nagoya Immigration Detention Center. The ruling brings a legal conclusion to the incident.",
-        "link": "https://www.tamilmirror.lk/செய்திகள்/இலங்கையர்-உயிரிழந்தமை-26-மில்லியன்-யென்-செலுத்துமாறு-உத்தரவு/175-386199",
+        "headline": "India vs. Sri Lanka 1st ODI prediction, lineups and Visakhapatnam pitch report",
+        "source": "Yahoo Sports",
+        "summary": "A preview of the first One Day International (ODI) match between India and Sri Lanka, including predictions, team lineups, and a report on the Visakhapatnam pitch conditions. The analysis aims to predict the likely outcome of the game.",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNTm1BTkoyWkxEMnMzcG1DUVE4ODdnZ3NVMk5saUFNTnFjbHRKZ1ktZF82aGtiYktlRV9GNW5EVl8wMklLN3FuR3hRU283N0lSTUhrOURYZ0dJSzdXU1hEWHE5aDVKS1BMbUdsTVJXdnI2UkU2eUgzYVVwRjRMa1d5Uk5ObmNCUQ?oc=5",
         "tags": [
-          "justice",
-          "Japan",
-          "Sri Lankan diaspora",
-          "legal ruling"
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "ODI"
         ],
-        "why_it_matters": "This ruling provides a measure of justice for the family of the deceased Sri Lankan national and highlights issues concerning the treatment of foreign nationals in detention centers."
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is closely followed by fans in Sri Lanka and the diaspora, impacting national morale and sports engagement."
       }
     ]
   }

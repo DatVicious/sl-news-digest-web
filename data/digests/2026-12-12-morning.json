@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-12",
+  "edition": "morning",
+  "generated_at": "2026-12-12T06:02:37.770245+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "source": "BBC",
+        "summary": "A cyclone has hit the Maldives, following severe flooding in Sri Lanka. The tropical storm has caused significant disruption in the region."
+      },
+      {
+        "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
+        "source": "Daily Mirror",
+        "summary": "A new gazette notification has been issued stating that Taxpayer Identification Numbers (TINs) are no longer mandatory for all adults in Sri Lanka. The announcement clarifies which specific individuals and entities remain required to obtain a TIN."
+      },
+      {
+        "headline": "Lanka risks becoming ‘scam capital of world’: Harsha",
+        "source": "The Island",
+        "summary": "Opposition MP Harsha de Silva warned that Sri Lanka is at risk of becoming the 'scam capital of the world.' He cited the relocation of transnational cybercriminals to the country and the lack of regulations for the new gaming regulator."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Wild honey hunt turns into flood ordeal for seven",
+        "source": "Daily Mirror",
+        "summary": "Seven individuals who were trapped by rising floodwaters in the Somawathiya Reserve area were safely rescued by police and lifesaving personnel. The group had been on a wild honey hunt when the floods occurred.",
+        "link": "https://www.dailymirror.lk/breaking-news/Wild-honey-hunt-turns-into-flood-ordeal-for-seven/108-357108",
+        "language": "en",
+        "tags": [
+          "rescue",
+          "flood",
+          "Somawathiya Reserve",
+          "emergency"
+        ],
+        "why_it_matters": "This incident highlights the ongoing risks associated with severe weather events impacting communities in vulnerable areas."
+      },
+      {
+        "headline": "Six Food Act violations shut down Vavuniya Hospital canteen until December 28",
+        "source": "Daily Mirror",
+        "summary": "The canteen at Vavuniya General Hospital has been ordered to close until December 28 due to six violations of the Food Act. The Magistrate's Court heard the case, leading to the closure.",
+        "link": "https://www.dailymirror.lk/breaking-news/Six-Food-Act-violations-shut-down-Vavuniya-Hospital-canteen-until-December-28/108-357110",
+        "language": "en",
+        "tags": [
+          "food safety",
+          "hospital",
+          "Vavuniya",
+          "public health"
+        ],
+        "why_it_matters": "Ensures that public health standards are maintained in essential service facilities like hospitals, impacting the well-being of patients and staff."
+      },
+      {
+        "headline": "Sri Lanka Cricket Bill becomes law",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Cricket Bill has officially become law after being endorsed by Speaker Jagath Wickramaratne. This legislative change follows its approval by Parliament last week.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-Bill-becomes-law/108-357109",
+        "language": "en",
+        "tags": [
+          "sports law",
+          "cricket",
+          "governance",
+          "parliament"
+        ],
+        "why_it_matters": "This new law will govern the administration and operations of cricket in Sri Lanka, potentially impacting national team selection, funding, and regulatory frameworks."
+      },
+      {
+        "headline": "Sri Lankan rupee depreciates by 6.9% against US dollar in 2026",
+        "source": "Newswire",
+        "summary": "The Sri Lankan rupee has depreciated by 6.9% against the US dollar year-to-date in 2026. This indicates a continued trend of currency devaluation impacting the economy.",
+        "link": "https://www.newswire.lk/2026/12/12/sri-lankan-rupee-depreciates-by-6-9-against-us-dollar-in-2026/",
+        "language": "en",
+        "tags": [
+          "economy",
+          "currency",
+          "rupee",
+          "depreciation"
+        ],
+        "why_it_matters": "A depreciating rupee makes imports more expensive, potentially increasing the cost of living and impacting businesses that rely on imported goods or raw materials."
+      },
+      {
+        "headline": "TIN no longer mandatory for all adults: new gazette lists who must register",
+        "source": "Daily Mirror",
+        "summary": "A new gazette notification has been issued stating that Taxpayer Identification Numbers (TINs) are no longer mandatory for all adults in Sri Lanka. The announcement clarifies which specific individuals and entities remain required to obtain a TIN.",
+        "link": "https://www.dailymirror.lk/breaking-news/TIN-no-longer-mandatory-for-all-adults:-new-gazette-lists-who-must-register/108-357098",
+        "language": "en",
+        "tags": [
+          "tax",
+          "governance",
+          "TIN",
+          "policy change"
+        ],
+        "why_it_matters": "This change simplifies tax compliance for many citizens, though specific groups will still need to register, impacting administrative processes."
+      },
+      {
+        "headline": "Lanka defends abstention on UN resolution on colonialism",
+        "source": "The Island",
+        "summary": "Sri Lanka has defended its abstention on a UN General Assembly resolution concerning contemporary forms of colonialism. The Foreign Ministry clarified that Sri Lanka consistently supports anti-colonial efforts.",
+        "link": "http://island.lk/lanka-defends-abstention-on-un-resolution-on-colonialism/",
+        "language": "en",
+        "tags": [
+          "foreign policy",
+          "UN",
+          "colonialism",
+          "diplomacy"
+        ],
+        "why_it_matters": "Sri Lanka's stance on UN resolutions affects its international relations and its positioning on global issues, potentially influencing foreign aid and trade."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+        "source": "BBC",
+        "summary": "A cyclone has hit the Maldives, following severe flooding in Sri Lanka. The tropical storm has caused significant disruption in the region.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+        "tags": [
+          "weather",
+          "cyclone",
+          "Maldives",
+          "Sri Lanka floods"
+        ],
+        "why_it_matters": "The severe weather impacting the region poses a direct threat to Sri Lankan citizens and the diaspora living in affected areas, and can disrupt regional travel and trade."
+      },
+      {
+        "headline": "Ukraine: Russia shells buses in Zaporizhzhia, killing 25",
+        "source": "Tamil Mirror",
+        "summary": "Russian forces have shelled buses in the southern Ukrainian city of Zaporizhzhia, resulting in 25 fatalities. The attack occurred in a densely populated area, exacerbating the ongoing conflict.",
+        "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/உக்ரைனில்-பஸ்கள்-மீது-ரஷ்யா-குண்டு-தாக்குதல்-25-போ்-பலி/50-386203",
+        "tags": [
+          "war",
+          "Ukraine",
+          "Russia",
+          "civilian casualties"
+        ],
+        "why_it_matters": "This event highlights the ongoing dangers of conflict for civilians, which could impact Sri Lankan citizens or diaspora living in or traveling through conflict zones."
+      },
+      {
+        "headline": "Sri Lanka and Brazil Sign MoU to boost agriculture, dairy sectors",
+        "source": "Newswire",
+        "summary": "Sri Lanka and Brazil have signed a Memorandum of Understanding (MoU) aimed at strengthening bilateral cooperation in agricultural production and the dairy sector. This agreement seeks to foster mutual growth and knowledge exchange between the two nations.",
+        "link": "https://www.newswire.lk/2026/12/12/sri-lanka-and-brazil-sign-mou-to-boost-agriculture-dairy-sectors/",
+        "tags": [
+          "agriculture",
+          "international cooperation",
+          "Brazil",
+          "dairy"
+        ],
+        "why_it_matters": "This MoU could lead to new agricultural technologies, potential trade opportunities, or improved food security for Sri Lanka through collaboration with Brazil."
+      },
+      {
+        "headline": "Malaysian woman’s ‘chocolate & coffee’ turn out to be Rs 280 mn in drugs at SL Airport",
+        "source": "Newswire",
+        "summary": "A Malaysian woman arriving in Sri Lanka from Germany was apprehended at the airport with what appeared to be coffee and chocolate, which were discovered to be drugs valued at Rs 280 million. The woman was intercepted during a routine inspection.",
+        "link": "https://www.newswire.lk/2026/12/12/malaysian-womans-chocolate-coffee-turn-out-to-be-rs-280-mn-in-drugs-at-sl-airport/",
+        "tags": [
+          "crime",
+          "drugs",
+          "customs",
+          "airport security"
+        ],
+        "why_it_matters": "This incident underscores the continuous efforts by Sri Lankan authorities to combat drug trafficking, which has implications for regional security and the well-being of its citizens."
+      },
+      {
+        "headline": "Sri Lanka plans 1.2 GW of batteries as storage bid drops 11%",
+        "source": "pv magazine Global",
+        "summary": "Sri Lanka is planning to install 1.2 GW of battery storage capacity, with bids for these projects dropping by 11%. This initiative is part of the country's efforts to enhance its energy infrastructure.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZWRveE5ZZVVSMVROZlpsRXJSRnQzTHdLb043M1NBcXM1d0RzZ0syc0R0amt5a2dpREpadzBiYjk0VmZ5NHBpYVM4MXE4RnBpanQ4bUtpaWdLVW1leGk0clZNck1fTGZxUXpzY2JDeXdVWHQ2TWdHYkNjX3RXcDdYd2oySE85bVFZS3J6WHBvZ1hpWHc4Y3hydlA0TTlMVzIx?oc=5",
+        "tags": [
+          "energy",
+          "storage",
+          "batteries",
+          "renewable energy"
+        ],
+        "why_it_matters": "Investing in battery storage is crucial for stabilizing Sri Lanka's energy grid and integrating more renewable sources, potentially leading to more reliable and affordable electricity."
+      },
+      {
+        "headline": "JAPAN: Court orders payment of 26 million yen over death of Sri Lankan national",
+        "source": "Tamil Mirror",
+        "summary": "A court in Japan has ordered the payment of 26 million yen following the death of a Sri Lankan national at the Nagoya Immigration Detention Center. The ruling brings a legal conclusion to the incident.",
+        "link": "https://www.tamilmirror.lk/செய்திகள்/இலங்கையர்-உயிரிழந்தமை-26-மில்லியன்-யென்-செலுத்துமாறு-உத்தரவு/175-386199",
+        "tags": [
+          "justice",
+          "Japan",
+          "Sri Lankan diaspora",
+          "legal ruling"
+        ],
+        "why_it_matters": "This ruling provides a measure of justice for the family of the deceased Sri Lankan national and highlights issues concerning the treatment of foreign nationals in detention centers."
+      }
+    ]
+  }
+}

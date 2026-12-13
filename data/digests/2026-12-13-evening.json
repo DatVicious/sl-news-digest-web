@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-13",
+  "edition": "evening",
+  "generated_at": "2026-12-13T14:57:09.102899+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Over 13,400 people affected by floods in Trincomalee",
+        "source": "Daily Mirror",
+        "summary": "Adverse weather conditions and flooding have affected 13,422 people from 4,257 families in Trincomalee District since December 1. This has impacted 11 Divisional Secretariat divisions within the district."
+      },
+      {
+        "headline": "CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines",
+        "source": "Daily Mirror",
+        "summary": "The Consumer Affairs Authority (CAA) conducted 1,597 raids nationwide in a 20-day special operation during the festive season. This resulted in 993 cases filed against traders and fines totalling Rs. 8.84 million to protect consumers."
+      },
+      {
+        "headline": "President Anura Kumara Dissanayake to be chief guest at India’s Republic Day 2027",
+        "source": "Daily Mirror",
+        "summary": "Sri Lankan President Anura Kumara Dissanayake has been invited as the chief guest for India’s Republic Day celebration in 2027. The invitation was extended by New Delhi earlier this year."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Over 13,400 people affected by floods in Trincomalee",
+        "source": "Daily Mirror",
+        "summary": "Adverse weather conditions and flooding have affected 13,422 people from 4,257 families in Trincomalee District since December 1. This has impacted 11 Divisional Secretariat divisions within the district.",
+        "link": "https://www.dailymirror.lk/breaking-news/Over-13-400-people-affected-by-floods-in-Trincomalee/108-357195",
+        "language": "en",
+        "tags": [
+          "flooding",
+          "disaster",
+          "Trincomalee",
+          "weather"
+        ],
+        "why_it_matters": "This event directly impacts a significant number of Sri Lankan residents due to severe weather, necessitating emergency response and aid."
+      },
+      {
+        "headline": "CAA conducts 1,597 raids in 20 days, imposes Rs. 8.84 million in fines",
+        "source": "Daily Mirror",
+        "summary": "The Consumer Affairs Authority (CAA) conducted 1,597 raids nationwide in a 20-day special operation during the festive season. This resulted in 993 cases filed against traders and fines totalling Rs. 8.84 million to protect consumers.",
+        "link": "https://www.dailymirror.lk/breaking-news/CAA-conducts-1-597-raids-in-20-days--imposes-Rs--8-84-million-in-fines/108-357198",
+        "language": "en",
+        "tags": [
+          "consumer protection",
+          "price control",
+          "CAA",
+          "fines"
+        ],
+        "why_it_matters": "These enforcement actions by the CAA are intended to ensure fair pricing and availability of goods for consumers, particularly during the festive season."
+      },
+      {
+        "headline": "Inland Revenue Department denies extension of tax return deadline",
+        "source": "Daily Mirror",
+        "summary": "The Department of Inland Revenue has officially denied reports circulating about an extension for submitting income tax returns for the 2025/2026 assessment year. The deadline remains as originally scheduled, not December 31.",
+        "link": "https://www.dailymirror.lk/breaking-news/Inland-Revenue-Department-denies-extension-of-tax-return-deadline/108-357188",
+        "language": "en",
+        "tags": [
+          "tax",
+          "inland revenue",
+          "deadline",
+          "government finance"
+        ],
+        "why_it_matters": "This clarifies tax filing obligations for individuals and businesses, impacting financial planning and compliance."
+      },
+      {
+        "headline": "President Anura Kumara Dissanayake to be chief guest at India’s Republic Day 2027",
+        "source": "Daily Mirror",
+        "summary": "Sri Lankan President Anura Kumara Dissanayake has been invited as the chief guest for India’s Republic Day celebration in 2027. The invitation was extended by New Delhi earlier this year.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-Anura-Kumara-Dissanayake-to-be-chief-guest-at-India’s-Republic-Day-2027/108-357180",
+        "language": "en",
+        "tags": [
+          "diplomacy",
+          "India",
+          "President",
+          "international relations"
+        ],
+        "why_it_matters": "This state visit signifies an important diplomatic engagement between Sri Lanka and India, potentially influencing bilateral relations and cooperation."
+      },
+      {
+        "headline": "Lankan passport data exposed in cyber flaw",
+        "source": "The Island",
+        "summary": "Sri Lanka is among six countries whose border and immigration systems have serious security vulnerabilities, potentially exposing sensitive personal data. Cybersecurity researcher Eaton Zveare uncovered these flaws in systems operated by Sri Lanka, Nigeria, Ethiopia, Ghana, Fiji, and Zambia.",
+        "link": "http://island.lk/lankan-passport-data-exposed-in-cyber-flaw/",
+        "language": "en",
+        "tags": [
+          "cybersecurity",
+          "data breach",
+          "passports",
+          "security"
+        ],
+        "why_it_matters": "This vulnerability could compromise the personal data of Sri Lankan citizens, raising concerns about identity theft and national security."
+      },
+      {
+        "headline": "ශ්‍රී ලංකා – ඉන්දියා එක්දින සටන අද",
+        "source": "Divaina",
+        "summary": "The first One Day International cricket match between Sri Lanka and India is underway today. The Indian team, batting first, scored 74 runs for the loss of one wicket in 11 overs.",
+        "link": "https://www.divaina.lk/breaking-news/120779",
+        "language": "si",
+        "tags": [
+          "cricket",
+          "ODI",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This sporting event involves the Sri Lankan national cricket team, engaging a significant portion of the population and reflecting national pride."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Kohli, Rohit tons help India to 340 in Sri Lanka ODI",
+        "source": "France 24",
+        "summary": "Virat Kohli and Rohit Sharma scored centuries to help India post a formidable total of 340 runs in the first ODI against Sri Lanka. This strong batting performance sets a challenging target for the Sri Lankan team.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVhSVHhSRkRxQU9lXy1uWUVxSE9CaVBQSDRneUg2Vi1wZmR3TklxY1UwZnc3NC1EWlBFRGJrSGJNRjU5bDJUZF9tTUlUbk10elNFdGxrMlZmWVdFT0xsTDFHbGJvVG9JTmphNFFOUUtMTWM4Uk9LZjJXYU5NUmhpQXhTUGI4d3FfYllIbFA2TkFxU2VUZ0Faa1Z2YXNNODg?oc=5",
+        "tags": [
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "ODI"
+        ],
+        "why_it_matters": "The performance of the Indian cricket team in their match against Sri Lanka directly engages Sri Lankan sports enthusiasts and influences national sporting discourse."
+      },
+      {
+        "headline": "How to watch India vs Sri Lanka ODI Series 2026: Free Streams, TV Channels, Schedule & Preview",
+        "source": "TechRadar",
+        "summary": "This article provides a comprehensive guide on how to watch the 2026 India vs Sri Lanka ODI Series, detailing free streaming options, TV channels, the full schedule, and a match preview. It aims to help fans catch all the action.",
+        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaDJzV3BNcTVScWhMY016Qzc3ZUJsMTNIWWdKVmU0cjJyQW5VTWlxeUlaSEJqamVReDF6ajBwLU5pOUNqZ2lYMDR0cExWOGVGb2xZNmMxY2l3S0hyOGZnM0FPNFNYZ0hGa18tQzdoSlBlSmd1Sk0yc055WE05U0x6cDZtbnBKUWlzQjJrNFhfZ2lPUVo3YTFQSnFncVZLckFOVGc?oc=5",
+        "tags": [
+          "cricket",
+          "broadcasting",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This information allows Sri Lankan residents and the diaspora to follow the cricket series and access matches through available media."
+      },
+      {
+        "headline": "Sri Lanka wins toss and bowls against India in first ODI",
+        "source": "FOX Sports",
+        "summary": "Sri Lanka has won the toss and elected to bowl first in the opening One Day International match against India. This strategic decision will shape the initial stages of the game.",
+        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZWhXYlFESjU2WEJvdFU1aXRocU9NRHpuUmFOazE2akVqaFU5VlJUNFAtM1hiNzBhVlpDZHlOSGJKZ1N3a3B2OTNELUFWRS1GME5CVEEzSzRnNEgwemxFSGlDbF9FRjNIbmRSS0ZxVnA0UWYxRGNFM2RXZEJEclZ4ZVByeGpVZ1JQTTNyRkFIVk53cVU0NEpPdmdpekRBMU0?oc=5",
+        "tags": [
+          "cricket",
+          "toss",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The outcome of the toss and Sri Lanka's decision to bowl first are key tactical elements of a major sporting event watched by many in Sri Lanka."
+      },
+      {
+        "headline": "India vs Sri Lanka 1st ODI Cricket LIVE, Latest Score, Wickets and Match Updates (IND 340, 49.5 ov)",
+        "source": "VAVEL.com",
+        "summary": "Live updates and the latest score from the first One Day International cricket match between India and Sri Lanka are available. India has posted a total of 340 runs in 49.5 overs, with updates on wickets and match progress provided.",
+        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQUjFnTkF2WXpNenJwbTZOTndwa1Bhc2pQUHFYNG9ya0JOWE5MWkpTU0ZpWEhhUVRkMElGU1lTVHI1Y0NlNHFVSWgzVTFJc3BHNnVGT1RKODNObzRhVWh6ZUE4bVUzUzVGQWt4UGNrcmVicGVuTkxLUGpkU1ZKVjdOWWgyZWYzYVN4X3lWUFJ0bEFNejdIQi0tTWRFUlNTQWJnT2Z1cEh5NHdwdnAzWTRMU2J2NFVsYmlyYW1oY0Rzcjl3SE5ERFB0WQ?oc=5",
+        "tags": [
+          "cricket",
+          "live score",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This provides real-time information on a major sporting event involving the Sri Lankan national team, allowing fans to follow the match closely."
+      },
+      {
+        "headline": "The AI Brief: Can AI Run a Business? Meta’s New AI Gadget",
+        "source": "Daily Mirror",
+        "summary": "This brief covers AI news relevant to Sri Lanka, including Meta's Muse Charm AI gadget, an experiment where AI managed real businesses, and information on free AI courses. It aims to simplify AI developments for a local audience.",
+        "link": "https://www.dailymirror.lk/breaking-news/The-AI-Brief:-Can-AI-Run-a-Business--Meta’s-New-AI-Gadget/108-357196",
+        "tags": [
+          "AI",
+          "technology",
+          "business",
+          "meta"
+        ],
+        "why_it_matters": "Understanding advancements in AI, such as Meta's experiments, can inform Sri Lankan businesses and individuals about future technological trends and opportunities."
+      },
+      {
+        "headline": "Two men electrocuted in paddy field in Mahawa",
+        "source": "NEWSWIRE",
+        "summary": "Two men, aged 38 and 39, have died tragically after being electrocuted in a paddy field in the Uduweriya area of Mahawa. The incident highlights potential safety hazards in agricultural settings.",
+        "link": "https://www.newswire.lk/2026/12/13/two-men-electrocuted-in-paddy-field-in-mahawa/",
+        "tags": [
+          "accident",
+          "electrocution",
+          "Mahawa",
+          "public safety"
+        ],
+        "why_it_matters": "This incident of accidental death due to electrocution in an agricultural area raises awareness about safety protocols for farming communities."
+      }
+    ]
+  }
+}

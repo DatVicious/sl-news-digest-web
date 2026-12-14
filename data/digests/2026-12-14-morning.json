@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-14",
+  "edition": "morning",
+  "generated_at": "2026-12-14T03:56:45.805466+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Over 90,000 affected as adverse weather hits 23 districts",
+        "source": "The Island",
+        "summary": "More than 90,000 people across 23 districts have been affected by adverse weather conditions. The Disaster Management Centre has warned that the situation remains serious despite a reduction in rainfall in some areas."
+      },
+      {
+        "headline": "Atmospheric disturbance may develop into low-pressure system near Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "A low-level atmospheric disturbance is expected to form over the southern Andaman Sea, with the possibility of developing into a low-pressure area near Sri Lanka by December 19. The Department of Meteorology issued the warning."
+      },
+      {
+        "headline": "2027 Budget: Final vote in Parliament today",
+        "source": "Newswire",
+        "summary": "The third reading vote on the 2027 Budget is scheduled to be held in Parliament today. This marks the final stage of parliamentary approval for the budget."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Over 90,000 affected as adverse weather hits 23 districts",
+        "source": "The Island",
+        "summary": "More than 90,000 people across 23 districts have been affected by adverse weather conditions. The Disaster Management Centre has warned that the situation remains serious despite a reduction in rainfall in some areas.",
+        "link": "http://island.lk/over-90000-affected-as-adverse-weather-hits-23-districts/",
+        "language": "en",
+        "tags": [
+          "weather",
+          "disaster",
+          "affected population",
+          "emergency"
+        ],
+        "why_it_matters": "This highlights the immediate impact of weather on local communities, potentially affecting livelihoods and infrastructure."
+      },
+      {
+        "headline": "Atmospheric disturbance may develop into low-pressure system near Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "A low-level atmospheric disturbance is expected to form over the southern Andaman Sea, with the possibility of developing into a low-pressure area near Sri Lanka by December 19. The Department of Meteorology issued the warning.",
+        "link": "https://www.dailymirror.lk/breaking-news/Atmospheric-disturbance-may-develop-into-low-pressure-system-near-Sri-Lanka/108-357208",
+        "language": "en",
+        "tags": [
+          "weather",
+          "low pressure",
+          "Andaman Sea",
+          "meteorology"
+        ],
+        "why_it_matters": "Potential development of a low-pressure system could lead to significant weather changes, including heavy rainfall and potential disruptions for coastal and inland areas of Sri Lanka."
+      },
+      {
+        "headline": "සේරුනුවර කාංගුවේලි ආරක්‍ෂිත බැම්ම බිඳී යයි",
+        "source": "Divaina",
+        "summary": "The flood protection bund at Kangeweli in Serunuwara broke yesterday, prompting the evacuation of approximately 3,000 people from the surrounding areas. Residents allege that despite funds allocated in the past, the bund was not repaired.",
+        "link": "https://www.divaina.lk/main-news/120817",
+        "language": "si",
+        "tags": [
+          "flood",
+          "embankment breach",
+          "evacuation",
+          "infrastructure failure"
+        ],
+        "why_it_matters": "This incident directly impacts communities living near the Mahaweli Ganga basin, risking lives and property due to potential flooding."
+      },
+      {
+        "headline": "Unions turn up pressure as Budget fails to resolve pay grievances",
+        "source": "The Island",
+        "summary": "Trade unions are escalating pressure on the government as the budget has not addressed pay grievances. University employees, development officers, and other public sector workers are planning protests, with doctors awaiting a response to their demands.",
+        "link": "http://island.lk/unions-turn-up-pressure-as-budget-fails-to-resolve-pay-grievances/",
+        "language": "en",
+        "tags": [
+          "trade unions",
+          "public sector",
+          "pay grievances",
+          "protests",
+          "budget"
+        ],
+        "why_it_matters": "Potential strikes and protests by public sector workers can disrupt essential services for citizens across the country."
+      },
+      {
+        "headline": "Inland Revenue Department denies extension of tax return deadline",
+        "source": "Daily Mirror",
+        "summary": "The Department of Inland Revenue has officially denied reports suggesting an extension of the deadline for submitting income tax returns for the 2025/2026 assessment year. The deadline remains as originally set.",
+        "link": "https://www.dailymirror.lk/breaking-news/Inland-Revenue-Department-denies-extension-of-tax-return-deadline/108-357188",
+        "language": "en",
+        "tags": [
+          "tax",
+          "inland revenue",
+          "deadline",
+          "government policy"
+        ],
+        "why_it_matters": "Citizens and businesses need to be aware of the accurate tax return deadline to avoid penalties."
+      },
+      {
+        "headline": "Cardinal calls for halt to Katunayake cement factory construction",
+        "source": "Daily Mirror",
+        "summary": "Archbishop of Colombo Cardinal Malcolm Ranjith has stated the Catholic Church will continue to support residents protesting the construction of a cement manufacturing factory in Katunayake. The Church demands the project be stopped.",
+        "link": "https://www.dailymirror.lk/breaking-news/Cardinal-calls-for-halt-to-Katunayake-cement-factory-construction/108-357193",
+        "language": "en",
+        "tags": [
+          "environment",
+          "protest",
+          "construction",
+          "local community"
+        ],
+        "why_it_matters": "This local environmental and community issue highlights potential disputes over development projects and their impact on local areas."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Mendis, Rathnayake centuries power Sri Lanka to record chase against India",
+        "source": "Daily Mirror",
+        "summary": "Captain Kusal Mendis and Pavan Rathnayake scored centuries, leading Sri Lanka to a record-breaking six-wicket victory over India in the first One-Day International. The chase was completed in just 42.1 overs.",
+        "link": "https://www.dailymirror.lk/breaking-news/Mendis--Rathnayake-centuries-power-Sri-Lanka-to-record-chase-against-India/108-357200",
+        "language": "en",
+        "tags": [
+          "cricket",
+          "ODI",
+          "Sri Lanka",
+          "India",
+          "sport"
+        ],
+        "why_it_matters": "A strong performance by the Sri Lankan cricket team boosts national pride and provides entertainment for sports enthusiasts."
+      },
+      {
+        "headline": "At least 37 people killed after magnitude-5.8 earthquake strikes China",
+        "source": "Daily Mirror",
+        "summary": "A magnitude-5.8 earthquake in China's northwest has resulted in at least 37 fatalities and over 80 injuries. Rescue efforts are underway in the affected region.",
+        "link": "https://www.dailymirror.lk/breaking-news/At-least-37-people-killed-after-magnitude-5-8-earthquake-strikes-China/108-357209",
+        "language": "en",
+        "tags": [
+          "earthquake",
+          "natural disaster",
+          "China",
+          "casualties"
+        ],
+        "why_it_matters": "This event underscores the ongoing risks of natural disasters globally, reminding citizens of the importance of preparedness and international aid efforts."
+      },
+      {
+        "headline": "President Anura Kumara Dissanayake to be chief guest at India’s Republic Day 2027",
+        "source": "Daily Mirror",
+        "summary": "Sri Lankan President Anura Kumara Dissanayake has been invited by India to be the chief guest at their Republic Day celebration in 2027. The invitation was extended earlier this year.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-Anura-Kumara-Dissanayake-to-be-chief-guest-at-India’s-Republic-Day-2027/108-357180",
+        "language": "en",
+        "tags": [
+          "diplomacy",
+          "international relations",
+          "India",
+          "Sri Lanka",
+          "president"
+        ],
+        "why_it_matters": "This indicates strengthening diplomatic ties between Sri Lanka and India, potentially leading to enhanced trade and cooperation beneficial to Sri Lankan citizens."
+      },
+      {
+        "headline": "The AI Brief: Can AI Run a Business? Meta’s New AI Gadget",
+        "source": "Daily Mirror",
+        "summary": "This brief covers AI news relevant to Sri Lanka, including Meta's Muse Charm AI gadget, experiments where AI managed businesses, and information on free AI courses. It aims to simplify AI developments for a local audience.",
+        "link": "https://www.dailymirror.lk/breaking-news/The-AI-Brief:-Can-AI-Run-a-Business--Meta’s-New-AI-Gadget/108-357196",
+        "language": "en",
+        "tags": [
+          "artificial intelligence",
+          "technology",
+          "business",
+          "Meta"
+        ],
+        "why_it_matters": "Keeping abreast of AI advancements can inform local businesses and individuals about potential opportunities and the evolving technological landscape."
+      },
+      {
+        "headline": "Two Russian nationals rescued from drowning in Hikkaduwa",
+        "source": "Newswire",
+        "summary": "Two Russian nationals were rescued from drowning in separate incidents in Hikkaduwa on Sunday by officers. The timely intervention prevented potential tragedies.",
+        "link": "https://www.newswire.lk/2026/12/14/two-russian-nationals-rescued-from-drowning-in-hikkaduwa/",
+        "language": "en",
+        "tags": [
+          "rescue",
+          "drowning",
+          "Hikkaduwa",
+          "tourists",
+          "safety"
+        ],
+        "why_it_matters": "This incident highlights the importance of safety measures and lifeguard presence in popular tourist areas, impacting both local residents and foreign visitors."
+      },
+      {
+        "headline": "Rs. 25bn UDI project: Ex-MP slams govt. and Opposition, cites US action against Indian firm",
+        "source": "The Island",
+        "summary": "Former SLPP MP Madura Vithanage criticized the government and the Opposition regarding the Rs. 25 billion Unique Digital Identity (UDI) project, alleging it facilitates Indian control. He referenced US actions against an Indian firm.",
+        "link": "http://island.lk/rs-25bn-udi-project-ex-mp-slams-govt-and-opposition-cites-us-action-against-indian-firm/",
+        "language": "en",
+        "tags": [
+          "governance",
+          "digital identity",
+          "India",
+          "controversy",
+          "policy"
+        ],
+        "why_it_matters": "This pertains to national data security and the potential influence of foreign entities in critical Sri Lankan infrastructure projects."
+      }
+    ]
+  }
+}

@@ -1,168 +1,163 @@
 {
-  "date": "2026-12-15",
-  "edition": "evening",
-  "generated_at": "2026-12-15T10:15:45.697805+00:00",
+  "date": "2026-12-16",
+  "edition": "morning",
+  "generated_at": "2026-12-15T20:51:29.041708+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Army recalls Colonel over viral audio recordings of alleged abuse",
+        "headline": "Government websites to be standardised for AI-Powered information service",
         "source": "Daily Mirror",
-        "summary": "The Sri Lanka Army has decided to recall a Colonel currently overseas to face an investigation into viral audio recordings in which he is allegedly heard verbally abusing a subordinate soldier. This action follows the circulation of recordings and the military's commitment to address disciplinary matters."
+        "summary": "A discussion was held to improve the management and standardisation of government websites. This is part of efforts to introduce an Artificial Intelligence-based Government Information Centre service."
       },
       {
         "headline": "Perpetual Treasuries owner Arjun Aloysius arrested",
         "source": "Daily Mirror",
-        "summary": "Arjun Aloysius, owner of Perpetual Treasuries Limited, has been arrested by the Commission to Investigate Allegations of Bribery or Corruption. The arrest is related to an alleged Rs. 21 million bribery incident, highlighting ongoing investigations into financial misconduct."
-      },
-      {
-        "headline": "Opposition lodges complaint against Speaker to IPU, CPU",
-        "source": "Daily Mirror",
-        "summary": "Thirty-five Opposition MPs have filed a complaint against Speaker Jagath Wickramaratne with the International Parliamentary Union and the Commonwealth Parliamentary Union. They allege that he obstructed debates on a no-confidence motion against himself, violating principles of natural justice."
-      }
-    ],
-    "local": [
-      {
-        "headline": "Namal granted bail in Airbus bribery case",
-        "source": "Daily Mirror",
-        "language": "en",
-        "summary": "Parliamentarian Namal Rajapaksa has been released on bail by the Colombo Permanent Trial-at-Bar. He was previously remanded over allegations of accepting a Rs. 100 million bribe in connection with the purchase of Airbus aircraft.",
-        "link": "https://www.dailymirror.lk/breaking-news/Namal-granted-bail-in-Airbus-bribery-case/108-357331",
-        "tags": [
-          "governance",
-          "parliament",
-          "corruption",
-          "bail"
-        ],
-        "why_it_matters": "This development impacts political stability and ongoing corruption investigations within the country."
+        "summary": "Arjun Aloysius, owner of Perpetual Treasuries Limited, has been arrested by CIABOC. The arrest is over an alleged Rs. 21 million bribery incident."
       },
       {
         "headline": "Army recalls Colonel over viral audio recordings of alleged abuse",
         "source": "Daily Mirror",
-        "language": "en",
-        "summary": "The Sri Lanka Army is recalling a Colonel stationed overseas for an investigation into alleged verbal abuse of a subordinate soldier. The decision comes after viral audio recordings of the purported abuse surfaced.",
-        "link": "https://www.dailymirror.lk/breaking-news/Army-recalls-Colonel-over-viral-audio-recordings-of-alleged-abuse/108-357328",
-        "tags": [
-          "military",
-          "discipline",
-          "investigation",
-          "personnel"
-        ],
-        "why_it_matters": "This incident reflects on the internal disciplinary procedures within the Sri Lankan military and its adherence to conduct standards."
-      },
+        "summary": "The Sri Lanka Army has recalled a Colonel stationed overseas for an investigation. This follows viral audio recordings where he allegedly abuses a subordinate."
+      }
+    ],
+    "local": [
       {
-        "headline": "Retain investment or risk a deeper crisis",
+        "headline": "Aswesuma allowances for disabled, kidney patients increased to Rs. 12,500",
         "source": "Daily Mirror",
+        "summary": "Monthly Aswesuma welfare allowances for persons with disabilities and kidney patients will be increased from Rs. 10,000 to Rs. 12,500. This change will be effective from April 1, 2027, following Cabinet approval.",
+        "link": "https://www.dailymirror.lk/breaking-news/Aswesuma-allowances-for-disabled--kidney-patients-increased-to-Rs--12-500/108-357365",
         "language": "en",
-        "summary": "Sri Lanka's economy is showing severe warning signs of capital flight and eroding investor confidence, risking a deeper crisis. The government's response will be critical in determining whether the country stabilizes or faces further economic unravelling.",
-        "link": "https://www.dailymirror.lk/breaking-news/Retain-investment-or-risk-a-deeper-crisis/108-357290",
         "tags": [
-          "economy",
-          "investment",
-          "crisis",
-          "government policy"
+          "welfare",
+          "allowance increase",
+          "disability",
+          "kidney disease"
         ],
-        "why_it_matters": "This critical economic analysis directly impacts the financial well-being and future economic prospects of all Sri Lankan residents."
+        "why_it_matters": "This directly impacts the financial support for vulnerable citizens, improving their living standards."
       },
       {
-        "headline": "The tax bill has arrived; But have we understood the debt problem?",
+        "headline": "Rs. 688Mn contracts awarded to upgrade Colombo–Katunayake Expressway lighting",
         "source": "Daily Mirror",
+        "summary": "The Cabinet has approved contracts worth Rs. 688.52 million to upgrade the lighting system along the Colombo–Katunayake Expressway. This includes the Kerawalapitiya Interchange.",
+        "link": "https://www.dailymirror.lk/breaking-news/Rs--688Mn-contracts-awarded-to-upgrade-Colombo–Katunayake-Expressway-lighting/108-357364",
         "language": "en",
-        "summary": "A new Gazette introduces a more targeted approach to Taxpayer Identification Number (TIN) registration, replacing the previous broad requirement. This aims to strengthen tax administration and broaden the government's revenue base as part of addressing the debt problem.",
-        "link": "https://www.dailymirror.lk/breaking-news/The-tax-bill-has-arrived;-But-have-we-understood-the-debt-problem-/108-357225",
         "tags": [
-          "taxation",
-          "economy",
-          "debt crisis",
-          "government revenue"
+          "infrastructure",
+          "expressway",
+          "lighting upgrade",
+          "government contracts"
         ],
-        "why_it_matters": "Changes in tax registration directly affect individuals and businesses, influencing their financial obligations and the national economic strategy."
+        "why_it_matters": "Improved road lighting will enhance safety and visibility for commuters using this vital transport link."
       },
       {
-        "headline": "GMOA postpones trade union action until December 18 ahead of meeting with President",
-        "source": "Newswire",
+        "headline": "Budget vote will not shield MP Kowsalya Narenthiran from legal action: Cabinet Spokesman",
+        "source": "Daily Mirror",
+        "summary": "Cabinet Spokesman Minister Dr. Nalinda Jayatissa stated that MP Kowsalya Narenthiran's budget vote will not affect any legal or disciplinary proceedings against her. He clarified that the government did not seek her support for the budget.",
+        "link": "https://www.dailymirror.lk/breaking-news/Budget-vote-will-not-shield-MP-Kowsalya-Narenthiran-from-legal-action:-Cabinet-Spokesman/108-357349",
         "language": "en",
-        "summary": "The Government Medical Officers’ Association (GMOA) has decided to postpone any trade union action until December 18. This decision comes ahead of a scheduled meeting with the President to discuss their concerns.",
-        "link": "https://www.newswire.lk/2026/12/15/gmoa-postpones-trade-union-action-until-december-18-ahead-of-meeting-with-president/",
         "tags": [
-          "public services",
-          "healthcare",
-          "trade union",
-          "government"
+          "parliament",
+          "legal proceedings",
+          "governance",
+          "opposition politics"
         ],
-        "why_it_matters": "This postponement is significant for public services, particularly healthcare, as it indicates a potential resolution or ongoing dialogue regarding the concerns of medical officers."
+        "why_it_matters": "This clarifies the implications of political actions on individual MPs and the separation of legislative and judicial processes."
       },
       {
-        "headline": "තායිලන්ත ජාතිකයා දුම්රියේ ගැටී ජීවිතක්ෂයට",
+        "headline": "Opposition lodges complaint against Speaker to IPU, CPU",
+        "source": "Daily Mirror",
+        "summary": "Thirty-five Opposition MPs have filed a complaint against Speaker Jagath Wickramaratne with the IPU and CPU. They allege he prevented debates on a no-confidence motion against him, violating principles of justice.",
+        "link": "https://www.dailymirror.lk/breaking-news/Opposition-lodges-complaint-against-Speaker-to-IPU--CPU/108-357275",
+        "language": "en",
+        "tags": [
+          "parliament",
+          "speaker",
+          "complaint",
+          "parliamentary procedure"
+        ],
+        "why_it_matters": "This action could impact parliamentary conduct and Sri Lanka's standing in international parliamentary bodies."
+      },
+      {
+        "headline": "Sri Lanka to host the 7th Annual Meeting of the Asian Tea Alliance and the Asian International Tea Conference – 2027",
+        "source": "The Island",
+        "summary": "Sri Lanka will host the 7th Annual Meeting of the Asian Tea Alliance and the Asian International Tea Conference in 2027. The Asian Tea Alliance comprises 18 member organizations from five countries.",
+        "link": "http://island.lk/sri-lanka-to-host-the-7th-annual-meeting-of-the-asian-tea-alliance-and-the-asian-international-tea-conference-2027/",
+        "language": "en",
+        "tags": [
+          "tea industry",
+          "international conference",
+          "trade",
+          "economic diplomacy"
+        ],
+        "why_it_matters": "Hosting this event highlights Sri Lanka's role in the global tea market and can foster trade and investment opportunities."
+      },
+      {
+        "headline": "ප්‍රා. ලේකම් කාර්යාල මගින් පාස්ට්පෝට්වලට ජීවමිතික දත්ත ලබා දීමේ පහසුකම්",
         "source": "Divaina",
+        "summary": "Cabinet has approved expanding the facility to collect biometric data for passports at Divisional Secretariat offices. This will further facilitate online passport applications.",
+        "link": "https://www.divaina.lk/breaking-news/121167",
         "language": "si",
-        "summary": "A foreign national of Thai nationality has died after being hit by a train near the Wellawatte railway station. He was reportedly crossing the railway line to go to the beach for fishing when the accident occurred.",
-        "link": "https://www.divaina.lk/breaking-news/121163",
         "tags": [
-          "accident",
-          "death",
-          "foreigner",
-          "transport"
+          "passports",
+          "biometrics",
+          "government services",
+          "administrative reform"
         ],
-        "why_it_matters": "This tragic incident involving a foreign national highlights safety concerns around railway crossings and potential risks for tourists."
+        "why_it_matters": "This expansion of services makes obtaining essential travel documents more accessible to citizens across the country."
       }
     ],
     "international": [
       {
-        "headline": "False quote linked to Sri Lankan official stokes ethnic tensions over restaurant demolition",
-        "source": "Yahoo News",
-        "language": "en",
-        "summary": "A fabricated quote attributed to a Sri Lankan official has reportedly exacerbated ethnic tensions concerning the demolition of a restaurant. This misinformation is stoking communal disharmony within certain communities.",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdnAxdmw5c3h6NGhQVzFJOEZINzhIeDVaNHJ4SkIzdGlkanphYTZCTjhXTk4tTFo1WEhyVlBMdGxNc0hnOFdNVzVic2NfcTBzaFp1LXpubmJJQ3FuTW5XcmJJbHpHOG1oQVNuOGt1TEhCWl8tQVlldG96al9qTmZLenU2aGgtbTZJaVhOR2E5UQ?oc=5",
+        "headline": "Haiti - Security : Military personnel from Bangladesh and Sri Lanka have arrived in Haiti",
+        "source": "HaitiLibre.com",
+        "summary": "Military personnel from Bangladesh and Sri Lanka have arrived in Haiti as part of security assistance efforts. This deployment aims to bolster stability in the nation.",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2xmTk85SHpXQnRsTThrYmE5bVdTOVVrTlJINEIya2dmZzBybmZDeDJsVzV2ekU4VmN0bDVDSVptaDNlRUNDcW5CNjcycVFHQnRxTkY4RnBlcEVwWmx4U3RpOVZZUXNmeXhqcXRLNlFmalpaN0VEemRta0doVzhLeWJveUFrb1RPQTZuVW1US1c5cWNmeWNUY0RoWmFjcXN0TVpTbzZ6ejhTWkp5N1NrcnFZZ2V4SFNqWW5WZ1lGSXZ2OE5lanBrSmpYTQ?oc=5",
         "tags": [
-          "misinformation",
-          "ethnic tensions",
-          "Sri Lankan official",
-          "social unrest"
+          "international security",
+          "peacekeeping",
+          "haiti",
+          "military deployment"
         ],
-        "why_it_matters": "This incident of misinformation involving a Sri Lankan official can negatively influence international perceptions and potentially create diplomatic friction."
+        "why_it_matters": "Sri Lankan personnel participating in international missions contribute to global stability and enhance the nation's diplomatic standing."
+      },
+      {
+        "headline": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite",
+        "source": "Bloomberg.com",
+        "summary": "Sri Lanka's economic growth has slowed more than anticipated, significantly impacted by rising energy costs. This slowdown poses challenges to the country's economic recovery efforts.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw?oc=5",
+        "tags": [
+          "economy",
+          "economic growth",
+          "energy costs",
+          "inflation"
+        ],
+        "why_it_matters": "This indicates persistent economic pressures that could affect the cost of goods and services, impacting household budgets."
       },
       {
         "headline": "‘We have not heard the last of the 301s’: Piyush Goyal on India’s tariff edge over Pakistan, Sri Lanka",
         "source": "The Economic Times",
-        "language": "en",
-        "summary": "Indian Minister Piyush Goyal commented on India's tariff advantages over Pakistan and Sri Lanka, suggesting ongoing trade dynamics and potential future implications. His remarks indicate a strategic focus on India's trade position in the region.",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS1JYbFpNdGRQdlU2eTdpNUlraVB0M1RlVTBLNjF2Qko0SFNhSlpHS1NTSzVHNGJSWG9QSXBKVVJHY2pzWWw2Z09lSWNVeXZMeTU3VV9JSm91WHJGNlI1ZE1NUzJwOFUwS1d2bjVoWFEwVkFRLS1yZmM1bU5XdnZ4dkNPNWZQTFp1ZV9ER3VZSGU3dkNQY0J1ci1BS1BDc3FPODBkOWhSTkhjOGI0MFZmOHdtY2dHUHFjTEQwMHVmUURxVXVENTJraFMwcC1JdTMzM0ZjN1JUTW41VWVPSENkN0lxXzM5QVZQVXJERUUxYVRiVzRneHpOQ2pleXBQY1VqMC1HTzFtNXRQQdIBjwJBVV95cUxQSUZ0aFkzQXJRMGQyMEtrOE1oTUpiUF83VU82VGVEZnVFNXU3NmpXalVtQ2RSZE1aRkhTMXR5VUp4UGVEaDBwMlVwUFA0aEM2Smt0YW5ROHl3bDQ5SndvV0ZIWUtleWkzbW5DZ0RiMF9GR0Y1YUhVUWtzeWc4dFBqUG9KRUhpZVJwdFdzZ0RqcWFRc1BadTdwQjl6aUJFQ0RoZHFrVTRvdEgybnhpNzFEbTBhTl9nY3FXUjAyNXE5UUMtQmxZeERydE5fdl83cE5aU3RwdkFCeWNwVTBEbDhqM29KTktQV0VQWGZuNGZoTzJZRUFQemVDNjUtajRzb0xfWUpfa0xQUzc5ZG1LTkZ3?oc=5",
+        "summary": "Indian Minister Piyush Goyal commented on India's tariff advantage over Pakistan and Sri Lanka, suggesting ongoing trade dynamics. The statement implies potential future implications for trade relations.",
+        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS1JYbFpNdGRQdlU2eTdpNUlraVB0M1RlVTBLNjF2Qko0SFNhSlpHS1NTSzVHNGJSWG9QSXBKVVJHY2pzWWw2Z09lSWNVeXZMeTU3VV9JSm91WHJGNlI1ZE1NUzJwOFUwS1d2bjVoWFEwVkFRLS1yZmM1bU5XdnZ4dkNPNWZQTFp1ZV9ER3VZSGU3dkNQY0J1ci1BS1BDc3FPODBkOWhSTkhjOGI0MFZmOHdtY2dHUHFjTEQwMHVmUURxVXVENTJraFMwcC1JdTMzM0ZjN1JUTW41VWVPSENkN0lxXzM5QVZQVXJERUUxYVRiVzRneHpOQ2pleXBQY1VqMC1HTzFtNXRQQdIBjwJBVV95cUxQSUZ0aFkzQXJRMGQyMEtrOE1oTUpiUF83VU82VGVEZnVFNXU3NmpXalVtQ2RSZE1aRkhTMXR5VUp4UGVEaDBwMlVwVFA0aEM2Smt0YW5ROHl3bDQ5SndvV0ZIWUtleWkzbW5DZ0RiMF9GR0Y1YUhVUWtzeWc4dFBqUG9KRUhpZVJwdFdzZ0RqcWFRc1BadTdwQjl6aUJFQ0RoZHFrVTRvdEgybnhpNzFEbTBhTl9nY3FXUjAyNXE5UUMtQmxZeERydE5fdl83cE5aU3RwdkFCeWNwVTBEbDhqM29KTktQV0VQWGZuNGZoTzJZRUFQemVDNjUtajRzb0xfWUpfa0xQUzc5ZG1LTkZ3?oc=5",
         "tags": [
-          "trade",
+          "trade policy",
           "tariffs",
-          "India",
-          "regional economy"
+          "india",
+          "regional trade"
         ],
-        "why_it_matters": "India's trade policies and tariff advantages directly influence Sri Lanka's export competitiveness and its position in the regional economic landscape."
+        "why_it_matters": "This indicates potential shifts in trade policies by India that could affect Sri Lankan exports and imports, influencing local businesses and consumer prices."
       },
       {
-        "headline": "Trump says ‘it takes two to tango’ to end war in Ukraine after Putin addresses G20",
-        "source": "The Island",
-        "language": "en",
-        "summary": "US President Donald Trump stated that ending the war in Ukraine requires cooperation from both sides, using the idiom 'it takes two to tango'. This comment came after Russian President Vladimir Putin's address at the G20 summit, indicating a nuanced US approach to the conflict.",
-        "link": "http://island.lk/trump-says-it-takes-two-to-tango-to-end-war-in-ukraine-after-putin-addresses-g20/",
+        "headline": "Gary Kirsten Details Sri Lanka's ODI World Cup Strategy",
+        "source": "Rediff.com",
+        "summary": "Former coach Gary Kirsten has detailed Sri Lanka's strategic approach for the ODI World Cup. The insights focus on the team's preparation and game plan for the tournament.",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVl4SUlkckprOXZLaVBROVAtSHE0TWpsVnN2b3M4M0c5Rll3TW1ySjRqbkJEelJFek1XSFJEeHo1aFpMMzBWZTBPU1NHT2p5eFJYek9laEV6cGZteFJhVXZQbVBCUnhTbFppaUx0RG5hODhVRnZ5VVNVQ05rV0trY1kyRDdyVkN6UTZUUjc0YW50eUlZN2Qxa09wY1V4VnUwNVRCTE8tdUdhVm4wT0xwdTZHRdIBtgFBVV95cUxQYWNpMUg5LUk0bEx2NXRfTzd5Wm1Jd0NROUxBLUVkc3RtdjJYSWsycHZoQTZPakxzMWFna1ZRWDlXMGJIaHozYkd0RWoybkprZEh1VlBnUW5qNUJiM0lpZ2RaU0Y3cTRDYmpXY250MHY3U0pva2tkWlNKMWNGckNEMWZMRHB0Vlp0a2QxZDhWcG1Xd0c5SU9JWDg3d0EzTG04WEFSRTRUSmVJS2NBdGZSV1MwUE1aQQ?oc=5",
         "tags": [
-          "geopolitics",
-          "Ukraine war",
-          "international relations",
-          "USA",
-          "Russia"
+          "cricket",
+          "odi world cup",
+          "sports strategy",
+          "team performance"
         ],
-        "why_it_matters": "The US stance on the Ukraine war, particularly concerning Russia, has global economic implications, potentially affecting energy prices and international trade routes that Sri Lanka relies on."
-      },
-      {
-        "headline": "China earthquake kills 61 as rescuers search for survivors in freezing weather",
-        "source": "The Island",
-        "language": "en",
-        "summary": "A magnitude 5.8 earthquake in China's Gansu province has resulted in at least 61 deaths and over 100 injuries. Rescuers are urgently searching for survivors amidst freezing weather conditions following the devastating quake.",
-        "link": "http://island.lk/china-earthquake-kills-61-as-rescuers-search-for-survivors-in-freezing-weather/",
-        "tags": [
-          "disaster",
-          "earthquake",
-          "China",
-          "rescue efforts"
-        ],
-        "why_it_matters": "Major natural disasters in key global manufacturing hubs like China can disrupt supply chains, potentially leading to shortages and increased prices for goods imported into Sri Lanka."
+        "why_it_matters": "Success in international sports events like the World Cup can boost national morale and create positive international visibility."
       }
     ]
   }

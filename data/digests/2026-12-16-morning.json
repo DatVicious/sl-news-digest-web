@@ -1,163 +1,172 @@
 {
   "date": "2026-12-16",
   "edition": "morning",
-  "generated_at": "2026-12-15T20:51:29.041708+00:00",
+  "generated_at": "2026-12-16T06:04:08.348354+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Government websites to be standardised for AI-Powered information service",
+        "headline": "Billion-dollar profit payout from FDI ventures!",
         "source": "Daily Mirror",
-        "summary": "A discussion was held to improve the management and standardisation of government websites. This is part of efforts to introduce an Artificial Intelligence-based Government Information Centre service."
+        "summary": "Foreign-owned enterprises are set to repatriate nearly a billion dollars in profits by the end of this year, marking a significant increase. This performance indicates strong profitability for FDI ventures, especially after surpassing billion-dollar profits in the previous year."
       },
       {
-        "headline": "Perpetual Treasuries owner Arjun Aloysius arrested",
+        "headline": "89.3% back proposed tobacco ban for next generation",
         "source": "Daily Mirror",
-        "summary": "Arjun Aloysius, owner of Perpetual Treasuries Limited, has been arrested by CIABOC. The arrest is over an alleged Rs. 21 million bribery incident."
+        "summary": "An overwhelming majority of Sri Lankans support a proposed policy to prevent future generations from legally purchasing tobacco products. This widespread backing is increasing pressure on the government to implement the controversial Tobacco-Free Generation proposal."
       },
       {
-        "headline": "Army recalls Colonel over viral audio recordings of alleged abuse",
+        "headline": "Retain investment or risk a deeper crisis",
         "source": "Daily Mirror",
-        "summary": "The Sri Lanka Army has recalled a Colonel stationed overseas for an investigation. This follows viral audio recordings where he allegedly abuses a subordinate."
+        "summary": "Sri Lanka's economy faces warning signs of capital flight and declining investor confidence, moving beyond isolated reports. The government's response will be crucial in determining whether the country stabilizes or plunges into a more severe economic downturn."
       }
     ],
     "local": [
       {
-        "headline": "Aswesuma allowances for disabled, kidney patients increased to Rs. 12,500",
+        "headline": "New Colombo Dockyard vessel to undertake deep-sea cable repairs worldwide",
         "source": "Daily Mirror",
-        "summary": "Monthly Aswesuma welfare allowances for persons with disabilities and kidney patients will be increased from Rs. 10,000 to Rs. 12,500. This change will be effective from April 1, 2027, following Cabinet approval.",
-        "link": "https://www.dailymirror.lk/breaking-news/Aswesuma-allowances-for-disabled--kidney-patients-increased-to-Rs--12-500/108-357365",
         "language": "en",
+        "summary": "Colombo Dockyard PLC is building a new, high-technology vessel for France's Orange Marine, capable of deep-sea cable installation, repair, and underwater inspection. This advanced vessel will perform operations globally, even at extreme ocean depths.",
+        "link": "https://www.dailymirror.lk/breaking-news/New-Colombo-Dockyard-vessel-to-undertake-deep-sea-cable-repairs-worldwide/108-357380",
         "tags": [
-          "welfare",
-          "allowance increase",
-          "disability",
-          "kidney disease"
+          "maritime",
+          "export",
+          "technology",
+          "shipping"
         ],
-        "why_it_matters": "This directly impacts the financial support for vulnerable citizens, improving their living standards."
+        "why_it_matters": "This signifies Sri Lanka's growing capability in advanced shipbuilding and its contribution to global maritime infrastructure, potentially creating high-skilled jobs and boosting the country's export economy."
       },
       {
-        "headline": "Rs. 688Mn contracts awarded to upgrade Colombo–Katunayake Expressway lighting",
+        "headline": "Billion-dollar profit payout from FDI ventures!",
         "source": "Daily Mirror",
-        "summary": "The Cabinet has approved contracts worth Rs. 688.52 million to upgrade the lighting system along the Colombo–Katunayake Expressway. This includes the Kerawalapitiya Interchange.",
-        "link": "https://www.dailymirror.lk/breaking-news/Rs--688Mn-contracts-awarded-to-upgrade-Colombo–Katunayake-Expressway-lighting/108-357364",
         "language": "en",
+        "summary": "For the ten months up to October, foreign-owned enterprises (“FDI Ventures”) have repatriated USD 812 million profits, an increase compared to the previous year. It is projected that total profit repatriations for the year will reach a billion dollars for the first time.",
+        "link": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures-/108-357383",
         "tags": [
-          "infrastructure",
-          "expressway",
-          "lighting upgrade",
-          "government contracts"
+          "economy",
+          "fdi",
+          "investment",
+          "repatriation",
+          "finance"
         ],
-        "why_it_matters": "Improved road lighting will enhance safety and visibility for commuters using this vital transport link."
+        "why_it_matters": "This trend indicates a healthy return on investment for foreign businesses in Sri Lanka, which can encourage further foreign investment, leading to economic growth and job creation."
       },
       {
-        "headline": "Budget vote will not shield MP Kowsalya Narenthiran from legal action: Cabinet Spokesman",
+        "headline": "89.3% back proposed tobacco ban for next generation",
         "source": "Daily Mirror",
-        "summary": "Cabinet Spokesman Minister Dr. Nalinda Jayatissa stated that MP Kowsalya Narenthiran's budget vote will not affect any legal or disciplinary proceedings against her. He clarified that the government did not seek her support for the budget.",
-        "link": "https://www.dailymirror.lk/breaking-news/Budget-vote-will-not-shield-MP-Kowsalya-Narenthiran-from-legal-action:-Cabinet-Spokesman/108-357349",
         "language": "en",
+        "summary": "An overwhelming 89.3% of Sri Lankans support a proposed policy to ban future generations from legally buying tobacco products. This strong public backing puts pressure on the government to advance the controversial Tobacco-Free Generation proposal.",
+        "link": "https://www.dailymirror.lk/breaking-news/89-3%-back-proposed-tobacco-ban-for-next-generation/108-357372",
+        "tags": [
+          "public health",
+          "tobacco",
+          "policy",
+          "youth",
+          "government"
+        ],
+        "why_it_matters": "The strong public support for a tobacco ban can lead to improved public health outcomes, potentially reducing healthcare burdens and creating a healthier future generation."
+      },
+      {
+        "headline": "Dollar Rate today: Sri Lankan Rupee depreciates further against USD",
+        "source": "NEWSWIRE",
+        "language": "en",
+        "summary": "The Sri Lankan Rupee has depreciated further against the US Dollar at commercial banks across the country. This marks a continued trend of the local currency weakening against the greenback.",
+        "link": "https://www.newswire.lk/2026/12/16/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-6/",
+        "tags": [
+          "currency",
+          "exchange rate",
+          "economy",
+          "rupee",
+          "usd"
+        ],
+        "why_it_matters": "A depreciating rupee increases the cost of imported goods, affecting inflation and the purchasing power of consumers for everyday necessities and imported products."
+      },
+      {
+        "headline": "Committee on Ethics, Privileges postpones MP Kowsalya’s probe",
+        "source": "Daily Mirror",
+        "language": "en",
+        "summary": "The Parliamentary Committee on Ethics and Privileges has postponed the probe into MP Kowsalya Narenthiran's alleged violation of Standing Orders and the Constitution during her maiden speech. The postponement will allow for further review of the allegations.",
+        "link": "https://www.dailymirror.lk/breaking-news/Committee-on-Ethics--Privileges-postpones-MP-Kowsalya’s-probe/108-357374",
         "tags": [
           "parliament",
-          "legal proceedings",
           "governance",
-          "opposition politics"
+          "ethics",
+          "politics",
+          "legal"
         ],
-        "why_it_matters": "This clarifies the implications of political actions on individual MPs and the separation of legislative and judicial processes."
+        "why_it_matters": "This development impacts the political landscape and parliamentary proceedings, highlighting ongoing scrutiny of parliamentary conduct and its implications for governance."
       },
       {
-        "headline": "Opposition lodges complaint against Speaker to IPU, CPU",
-        "source": "Daily Mirror",
-        "summary": "Thirty-five Opposition MPs have filed a complaint against Speaker Jagath Wickramaratne with the IPU and CPU. They allege he prevented debates on a no-confidence motion against him, violating principles of justice.",
-        "link": "https://www.dailymirror.lk/breaking-news/Opposition-lodges-complaint-against-Speaker-to-IPU--CPU/108-357275",
+        "headline": "Vijitha Herath welcomed in Moscow ahead of bilateral talks with Russian Foreign Minister",
+        "source": "NEWSWIRE",
         "language": "en",
+        "summary": "Foreign Minister Vijitha Herath has arrived in Moscow for bilateral talks with the Russian Foreign Minister. He was welcomed by officials from the Russian Ministry of Foreign Affairs upon his arrival.",
+        "link": "https://www.newswire.lk/2026/12/16/vijitha-herath-welcomed-in-moscow-ahead-of-bilateral-talks-with-russian-foreign-minister/",
         "tags": [
-          "parliament",
-          "speaker",
-          "complaint",
-          "parliamentary procedure"
+          "foreign policy",
+          "diplomacy",
+          "russia",
+          "government",
+          "international relations"
         ],
-        "why_it_matters": "This action could impact parliamentary conduct and Sri Lanka's standing in international parliamentary bodies."
-      },
-      {
-        "headline": "Sri Lanka to host the 7th Annual Meeting of the Asian Tea Alliance and the Asian International Tea Conference – 2027",
-        "source": "The Island",
-        "summary": "Sri Lanka will host the 7th Annual Meeting of the Asian Tea Alliance and the Asian International Tea Conference in 2027. The Asian Tea Alliance comprises 18 member organizations from five countries.",
-        "link": "http://island.lk/sri-lanka-to-host-the-7th-annual-meeting-of-the-asian-tea-alliance-and-the-asian-international-tea-conference-2027/",
-        "language": "en",
-        "tags": [
-          "tea industry",
-          "international conference",
-          "trade",
-          "economic diplomacy"
-        ],
-        "why_it_matters": "Hosting this event highlights Sri Lanka's role in the global tea market and can foster trade and investment opportunities."
-      },
-      {
-        "headline": "ප්‍රා. ලේකම් කාර්යාල මගින් පාස්ට්පෝට්වලට ජීවමිතික දත්ත ලබා දීමේ පහසුකම්",
-        "source": "Divaina",
-        "summary": "Cabinet has approved expanding the facility to collect biometric data for passports at Divisional Secretariat offices. This will further facilitate online passport applications.",
-        "link": "https://www.divaina.lk/breaking-news/121167",
-        "language": "si",
-        "tags": [
-          "passports",
-          "biometrics",
-          "government services",
-          "administrative reform"
-        ],
-        "why_it_matters": "This expansion of services makes obtaining essential travel documents more accessible to citizens across the country."
+        "why_it_matters": "Discussions with Russia are crucial for Sri Lanka's foreign relations, potentially impacting trade agreements, geopolitical alignments, and access to essential resources or markets."
       }
     ],
     "international": [
       {
-        "headline": "Haiti - Security : Military personnel from Bangladesh and Sri Lanka have arrived in Haiti",
-        "source": "HaitiLibre.com",
-        "summary": "Military personnel from Bangladesh and Sri Lanka have arrived in Haiti as part of security assistance efforts. This deployment aims to bolster stability in the nation.",
-        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS2xmTk85SHpXQnRsTThrYmE5bVdTOVVrTlJINEIya2dmZzBybmZDeDJsVzV2ekU4VmN0bDVDSVptaDNlRUNDcW5CNjcycVFHQnRxTkY4RnBlcEVwWmx4U3RpOVZZUXNmeXhqcXRLNlFmalpaN0VEemRta0doVzhLeWJveUFrb1RPQTZuVW1US1c5cWNmeWNUY0RoWmFjcXN0TVpTbzZ6ejhTWkp5N1NrcnFZZ2V4SFNqWW5WZ1lGSXZ2OE5lanBrSmpYTQ?oc=5",
-        "tags": [
-          "international security",
-          "peacekeeping",
-          "haiti",
-          "military deployment"
-        ],
-        "why_it_matters": "Sri Lankan personnel participating in international missions contribute to global stability and enhance the nation's diplomatic standing."
-      },
-      {
         "headline": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite",
-        "source": "Bloomberg.com",
-        "summary": "Sri Lanka's economic growth has slowed more than anticipated, significantly impacted by rising energy costs. This slowdown poses challenges to the country's economic recovery efforts.",
+        "source": "Bloomberg",
+        "summary": "Sri Lanka's economic growth has decelerated more than anticipated, largely due to the impact of rising energy costs. This slowdown highlights the vulnerability of the nation's economy to global energy price fluctuations.",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw?oc=5",
         "tags": [
           "economy",
-          "economic growth",
+          "growth",
           "energy costs",
-          "inflation"
+          "inflation",
+          "sri lanka"
         ],
-        "why_it_matters": "This indicates persistent economic pressures that could affect the cost of goods and services, impacting household budgets."
+        "why_it_matters": "Higher energy costs in Sri Lanka translate to increased prices for fuel and electricity, directly impacting the cost of living, transportation, and business operations for all residents."
+      },
+      {
+        "headline": "Where to watch India vs. Sri Lanka free live stream, TV channel, start time for 2nd ODI match",
+        "source": "Yahoo Sports",
+        "summary": "Information on how to watch the second One Day International (ODI) match between India and Sri Lanka is available, including details on free live streams, TV channels, and the start time. This match is part of a significant bilateral cricket series.",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWN1S3JrcEQtbWpwdzJWenNaQjRnVzNQQk9ETzBSeTQ3Y2FvVnlPakNmU01xUzFOaUNCYlFUdDFUSTRzRzl2d0tReTlTOUU2dFVGb002emJPYnFYRmxDNjg4SDQzbGtQYWVSMjlfQUE4aWE0ZUtSdE5DMUMtTHdranBSSjFFeDl6?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "india",
+          "sri lanka",
+          "odi"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is a source of national pride and entertainment, with significant interest from the diaspora and local fans."
       },
       {
         "headline": "‘We have not heard the last of the 301s’: Piyush Goyal on India’s tariff edge over Pakistan, Sri Lanka",
         "source": "The Economic Times",
-        "summary": "Indian Minister Piyush Goyal commented on India's tariff advantage over Pakistan and Sri Lanka, suggesting ongoing trade dynamics. The statement implies potential future implications for trade relations.",
+        "summary": "Indian Minister Piyush Goyal commented on India's tariff advantages over Pakistan and Sri Lanka, suggesting that trade dynamics are still evolving. His remarks highlight ongoing trade relations and potential future adjustments.",
         "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS1JYbFpNdGRQdlU2eTdpNUlraVB0M1RlVTBLNjF2Qko0SFNhSlpHS1NTSzVHNGJSWG9QSXBKVVJHY2pzWWw2Z09lSWNVeXZMeTU3VV9JSm91WHJGNlI1ZE1NUzJwOFUwS1d2bjVoWFEwVkFRLS1yZmM1bU5XdnZ4dkNPNWZQTFp1ZV9ER3VZSGU3dkNQY0J1ci1BS1BDc3FPODBkOWhSTkhjOGI0MFZmOHdtY2dHUHFjTEQwMHVmUURxVXVENTJraFMwcC1JdTMzM0ZjN1JUTW41VWVPSENkN0lxXzM5QVZQVXJERUUxYVRiVzRneHpOQ2pleXBQY1VqMC1HTzFtNXRQQdIBjwJBVV95cUxQSUZ0aFkzQXJRMGQyMEtrOE1oTUpiUF83VU82VGVEZnVFNXU3NmpXalVtQ2RSZE1aRkhTMXR5VUp4UGVEaDBwMlVwVFA0aEM2Smt0YW5ROHl3bDQ5SndvV0ZIWUtleWkzbW5DZ0RiMF9GR0Y1YUhVUWtzeWc4dFBqUG9KRUhpZVJwdFdzZ0RqcWFRc1BadTdwQjl6aUJFQ0RoZHFrVTRvdEgybnhpNzFEbTBhTl9nY3FXUjAyNXE5UUMtQmxZeERydE5fdl83cE5aU3RwdkFCeWNwVTBEbDhqM29KTktQV0VQWGZuNGZoTzJZRUFQemVDNjUtajRzb0xfWUpfa0xQUzc5ZG1LTkZ3?oc=5",
         "tags": [
-          "trade policy",
+          "trade",
           "tariffs",
           "india",
-          "regional trade"
+          "sri lanka",
+          "economics"
         ],
-        "why_it_matters": "This indicates potential shifts in trade policies by India that could affect Sri Lankan exports and imports, influencing local businesses and consumer prices."
+        "why_it_matters": "Changes in India's tariff policies can affect the competitiveness of Sri Lankan exports to India, influencing trade balances and the availability of certain Indian goods in the Sri Lankan market."
       },
       {
-        "headline": "Gary Kirsten Details Sri Lanka's ODI World Cup Strategy",
-        "source": "Rediff.com",
-        "summary": "Former coach Gary Kirsten has detailed Sri Lanka's strategic approach for the ODI World Cup. The insights focus on the team's preparation and game plan for the tournament.",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPRVl4SUlkckprOXZLaVBROVAtSHE0TWpsVnN2b3M4M0c5Rll3TW1ySjRqbkJEelJFek1XSFJEeHo1aFpMMzBWZTBPU1NHT2p5eFJYek9laEV6cGZteFJhVXZQbVBCUnhTbFppaUx0RG5hODhVRnZ5VVNVQ05rV0trY1kyRDdyVkN6UTZUUjc0YW50eUlZN2Qxa09wY1V4VnUwNVRCTE8tdUdhVm4wT0xwdTZHRdIBtgFBVV95cUxQYWNpMUg5LUk0bEx2NXRfTzd5Wm1Jd0NROUxBLUVkc3RtdjJYSWsycHZoQTZPakxzMWFna1ZRWDlXMGJIaHozYkd0RWoybkprZEh1VlBnUW5qNUJiM0lpZ2RaU0Y3cTRDYmpXY250MHY3U0pva2tkWlNKMWNGckNEMWZMRHB0Vlp0a2QxZDhWcG1Xd0c5SU9JWDg3d0EzTG04WEFSRTRUSmVJS2NBdGZSV1MwUE1aQQ?oc=5",
+        "headline": "Noted poet R. Cheran chronicled the ravages of Sri Lanka’s civil war",
+        "source": "The Globe and Mail",
+        "summary": "Renowned poet R. Cheran's work has documented the devastating impact of Sri Lanka's civil war. His poetry offers a critical perspective on the conflict and its lasting consequences.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rekhCMkdrTGp0d0UzSmlkWGVROEdYWXhoamkycmFrdVAzTVQtWGhSczdTLXBHSm1LZWI0RnRIN0ZPd0hqZTZ6QU9ZWjlnb1dJYnIySjJ5RVh6MXBoZXM5ZGNjR1VZWXdhbFlYeTJ4alI1elVoUl9SZHQ2ZDA3dHB6MVNOb3lsM0FWZ2RrNDR0NzNOVzlZRlRJRkpVSy1fd0lqYWtxenF4MFd5bmVFX1Nua0Y?oc=5",
         "tags": [
-          "cricket",
-          "odi world cup",
-          "sports strategy",
-          "team performance"
+          "arts",
+          "literature",
+          "civil war",
+          "sri lanka",
+          "culture"
         ],
-        "why_it_matters": "Success in international sports events like the World Cup can boost national morale and create positive international visibility."
+        "why_it_matters": "Art and literature reflecting Sri Lanka's history, including the civil war, are important for cultural understanding and provide diaspora communities with connections to their heritage and national experiences."
       }
     ]
   }

@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-17",
+  "edition": "morning",
+  "generated_at": "2026-12-16T21:19:27.211834+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Wind turbine collapses during repair work in Norochcholai",
+        "source": "Daily Mirror",
+        "summary": "A wind turbine collapsed in Norochcholai, Kalpitiya, while three people were carrying out repair work. Fortunately, no serious injuries were reported in the incident."
+      },
+      {
+        "headline": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "source": "Bloomberg",
+        "summary": "A US federal court has ruled against Sri Lanka in a lawsuit filed by a bondholder seeking repayment of debt from the 2022 default. The ruling highlights the ongoing financial challenges the country faces."
+      },
+      {
+        "headline": "Rohit's 179 helps India thrash Sri Lanka to level ODI series",
+        "source": "France 24",
+        "summary": "Rohit Sharma's exceptional 179 runs led India to a dominant victory over Sri Lanka in the second ODI, leveling the three-match series. Sri Lanka's batting struggled to chase a massive total set by the hosts."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Two minor tremors recorded in Hali-Ela",
+        "source": "Daily Mirror",
+        "summary": "Two minor tremors, measuring 2.7 and 2.3 on the Richter scale, were recorded in the Hali-Ela area of the Badulla District. The Geological Survey and Mines Bureau confirmed the seismic activity.",
+        "link": "https://www.dailymirror.lk/breaking-news/Two-minor-tremors-recorded-in-Hali-Ela/108-357449",
+        "language": "en",
+        "tags": [
+          "earthquake",
+          "seismic activity",
+          "badulla",
+          "natural disaster"
+        ],
+        "why_it_matters": "Minor seismic events can cause unease and potential damage if they escalate, impacting residents' safety and infrastructure."
+      },
+      {
+        "headline": "Wind turbine collapses during repair work in Norochcholai",
+        "source": "Daily Mirror",
+        "summary": "A wind turbine collapsed while three people were carrying out repair work on the structure in the Norochcholai area of Kalpitiya, Puttalam. Fortunately, no serious injuries were reported in the incident.",
+        "link": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447",
+        "language": "en",
+        "tags": [
+          "industrial accident",
+          "energy infrastructure",
+          "norochcholai",
+          "safety"
+        ],
+        "why_it_matters": "Failures in critical infrastructure like wind turbines can disrupt power supply and pose safety risks to workers and nearby communities."
+      },
+      {
+        "headline": "Government to seek legal advice on Hamilton Reserve Bank case",
+        "source": "Daily Mirror",
+        "summary": "The government will seek legal advice regarding its next steps in the case where Hamilton Reserve Bank secured a judgment against Sri Lanka in a US court. This follows the country's 2022 sovereign debt default.",
+        "link": "https://www.dailymirror.lk/breaking-news/Government-to-seek-legal-advice-on-Hamilton-Reserve-Bank-case/108-357441",
+        "language": "en",
+        "tags": [
+          "debt restructuring",
+          "international law",
+          "US court",
+          "government policy"
+        ],
+        "why_it_matters": "Legal outcomes in international debt cases directly affect Sri Lanka's ability to negotiate its financial future and can influence national economic policy."
+      },
+      {
+        "headline": "Hamilton Reserve Bank wins US$370 Million case against Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "A US federal court has issued a judgment favouring Hamilton Reserve Bank in its lawsuit against Sri Lanka concerning the 2022 sovereign debt default. The bank is claiming approximately US$370 million.",
+        "link": "https://www.dailymirror.lk/breaking-news/Hamilton-Reserve-Bank-wins-US-370-Million-case-against-Sri-Lanka/108-357412",
+        "language": "en",
+        "tags": [
+          "debt recovery",
+          "sovereign debt",
+          "US court",
+          "financial crisis"
+        ],
+        "why_it_matters": "A significant financial judgment against Sri Lanka in a US court could further strain the nation's foreign reserves and complicate debt repayment negotiations."
+      },
+      {
+        "headline": "Billion-dollar profit payout from FDI ventures!",
+        "source": "Daily Mirror",
+        "summary": "Foreign-owned enterprises have repatriated USD 812 million in profits in the first ten months of the year, a nearly 12% increase compared to the previous year. This trend suggests that FDI ventures are performing strongly, potentially reaching a billion-dollar profit payout for the first time.",
+        "link": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures-/108-357383",
+        "language": "en",
+        "tags": [
+          "foreign direct investment",
+          "economy",
+          "profit repatriation",
+          "FDI"
+        ],
+        "why_it_matters": "Strong performance of FDI ventures and profit repatriation impacts the inflow and outflow of foreign currency, influencing Sri Lanka's balance of payments and economic stability."
+      },
+      {
+        "headline": "Sri Lanka’s late resistance falls short in Bengaluru",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka suffered a 96-run defeat against India in the second ODI in Bengaluru, with India levelling the three-match series 1-1. Despite some late resistance, Sri Lanka's chase of India's imposing total fell short.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka’s-late-resistance-falls-short-in-Bengaluru/108-357451",
+        "language": "en",
+        "tags": [
+          "cricket",
+          "ODI series",
+          "India vs Sri Lanka",
+          "sports"
+        ],
+        "why_it_matters": "The performance of Sri Lankan athletes in international sports events can boost national morale and influence global perceptions of the country."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "source": "Bloomberg",
+        "summary": "Sri Lanka has lost a lawsuit filed by a bondholder in a US court concerning its 2022 debt default. The ruling highlights ongoing legal and financial challenges stemming from the country's economic crisis.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "tags": [
+          "debt default",
+          "international court",
+          "bondholder lawsuit",
+          "economic crisis"
+        ],
+        "why_it_matters": "A US court ruling against Sri Lanka in a debt case can impact its credit rating and access to international financial markets, potentially affecting exchange rates and the cost of imported goods."
+      },
+      {
+        "headline": "Rohit's 179 helps India thrash Sri Lanka to level ODI series",
+        "source": "France 24",
+        "summary": "Rohit Sharma's outstanding innings of 179 runs propelled India to a comprehensive victory over Sri Lanka in the second ODI match. This win allows India to level the ongoing series.",
+        "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVUljYzh4aFZkUzR6M0FYcFVHTnFLRktCekFISXJyNzluMXMxTVNvQzJtcUs1S2UzeGo2MmlEWDROOFl4NW45T0ZSZE9FeHR2akdLZjNwSEVBMVpWVjNBbl9rcjlPMm9VUUNUbXQzU2R4bXRpSnBWRkNBUkZGYzRfYzZCVUxmYkpraWt0VmhjR2p0eUJZZndHdkFhcE5nVlZsWmhMS3dmYw?oc=5",
+        "tags": [
+          "cricket",
+          "ODI series",
+          "India",
+          "sports"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches impacts national pride and can influence diaspora engagement with the country."
+      },
+      {
+        "headline": "Sri Lanka's Pathirana breaks IPL auction record, Kolkata sign Stokes - Reuters",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lankan bowler Matheesha Pathirana has set a new record at the IPL auction, indicating strong interest from international cricket franchises. This highlights the global recognition of Sri Lankan cricketing talent.",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWJ6Z2I4Y3VVcS10Z3FXZElzS2pxWkdUR3gwX2tKUVdHVUtLMFNkcG5kU2t4MktWcVgtY2lOM1BSekFPN0hHWUVEVXpIWVM2RUZkbU10bjFjYV9GaUx5MEZUdmh0a3FsNmN4Z3FBSHIyQk56ZXAwRGVzT1RDQ2tYeTZtV2tDM2w2Z2UybkYyb0xuMDdycXN6VHE0ZmZsVFJfSk1XQkVhOTJxcEZ0Vm5RTmVpOW1COGtsclE?oc=5",
+        "tags": [
+          "IPL auction",
+          "cricket",
+          "Matheesha Pathirana",
+          "sports"
+        ],
+        "why_it_matters": "Successes of Sri Lankan athletes in major international sporting events like the IPL can provide positive global visibility and inspire young talent."
+      },
+      {
+        "headline": "Sri Lanka wins the toss and decides to bowl against India in the second ODI cricket match",
+        "source": "Yahoo Sports",
+        "summary": "Sri Lanka won the toss and elected to bowl first against India in the second One Day International (ODI) match. This decision sets the stage for the crucial encounter as Sri Lanka aims to win the series.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTlOTA?oc=5",
+        "tags": [
+          "cricket",
+          "ODI",
+          "toss decision",
+          "sports"
+        ],
+        "why_it_matters": "The outcomes of international sporting events involving Sri Lanka can influence national sentiment and connect the diaspora to home country events."
+      },
+      {
+        "headline": "Sri Lanka loses US$370 million debt battle in US court",
+        "source": "Tamil Guardian",
+        "summary": "Sri Lanka has lost a significant debt battle in a US court, facing a judgment for US$370 million in favour of Hamilton Reserve Bank. This ruling stems from the country's 2022 sovereign debt default.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDVrT2tTeE9US21VczJGWjgwcE9Rc1VjaFJlSXdHMWtxOHFfWjZsV1RpaEFVZzdxVHAtanhSaFlhcl9DLXREV3FVeVBNRDBuNDhKbVpBbW1fZG9WdWhsV2Y1Q2NfOGYyc3Z6M1FuR2RQOVMwVEJiSUQ3SUlxODhTR1BlaFFhX0k5dDNmMHBGMU1FQQ?oc=5",
+        "tags": [
+          "debt litigation",
+          "US court",
+          "sovereign debt",
+          "financial judgment"
+        ],
+        "why_it_matters": "Adverse court rulings in international debt cases can impact Sri Lanka's foreign exchange reserves and economic recovery efforts, potentially affecting import costs and local currency stability."
+      },
+      {
+        "headline": "AI needs legal safeguards; Microsoft",
+        "source": "Tamil Mirror",
+        "summary": "Microsoft has stated that the rapidly advancing field of Artificial Intelligence (AI) requires legal safeguards. This call highlights the growing international concern over the ethical and societal implications of AI technology.",
+        "link": "https://www.tamilmirror.lk/science-tech/ஏஐக்கு-சட்டக்-கட்டுப்பாடுகள்-தேவை-மைக்ரோசாப்ட்/57-386363",
+        "language": "ta",
+        "tags": [
+          "artificial intelligence",
+          "AI regulation",
+          "technology policy",
+          "Microsoft"
+        ],
+        "why_it_matters": "Global discussions and regulations on AI development can influence the adoption and ethical use of AI technologies in Sri Lanka, impacting businesses and the job market."
+      }
+    ]
+  }
+}

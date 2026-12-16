@@ -1,172 +1,189 @@
 {
   "date": "2026-12-16",
-  "edition": "morning",
-  "generated_at": "2026-12-16T06:04:08.348354+00:00",
+  "edition": "evening",
+  "generated_at": "2026-12-16T12:50:15.135682+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Billion-dollar profit payout from FDI ventures!",
+        "headline": "Hamilton Reserve Bank wins US$370 Million case against Sri Lanka",
         "source": "Daily Mirror",
-        "summary": "Foreign-owned enterprises are set to repatriate nearly a billion dollars in profits by the end of this year, marking a significant increase. This performance indicates strong profitability for FDI ventures, especially after surpassing billion-dollar profits in the previous year."
+        "summary": "A US federal court has issued a summary judgment in favour of Hamilton Reserve Bank in its lawsuit against Sri Lanka over the country’s sovereign debt default in 2022. The bank claims approximately US$370 million in outstanding principal, interest and costs."
       },
       {
-        "headline": "89.3% back proposed tobacco ban for next generation",
+        "headline": "Government to seek legal advice on Hamilton Reserve Bank case",
         "source": "Daily Mirror",
-        "summary": "An overwhelming majority of Sri Lankans support a proposed policy to prevent future generations from legally purchasing tobacco products. This widespread backing is increasing pressure on the government to implement the controversial Tobacco-Free Generation proposal."
+        "summary": "The government has decided to seek legal advice regarding its next course of action in the case involving Hamilton Reserve Bank. This follows the bank securing a judgment against Sri Lanka in a US District Court following the country’s 2022 sovereign debt default."
       },
       {
-        "headline": "Retain investment or risk a deeper crisis",
+        "headline": "MAS rejects claims of shifting manufacturing operations to India",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka's economy faces warning signs of capital flight and declining investor confidence, moving beyond isolated reports. The government's response will be crucial in determining whether the country stabilizes or plunges into a more severe economic downturn."
+        "summary": "MAS Holdings has strongly refuted media reports suggesting a shift of its manufacturing operations from Sri Lanka to Tamil Nadu, India. The company reaffirmed its commitment to Sri Lanka and announced plans for a significant local investment."
       }
     ],
     "local": [
       {
-        "headline": "New Colombo Dockyard vessel to undertake deep-sea cable repairs worldwide",
+        "headline": "Government to seek legal advice on Hamilton Reserve Bank case",
         "source": "Daily Mirror",
+        "summary": "The government has decided to seek legal advice regarding its next course of action in the case involving Hamilton Reserve Bank, which secured a judgment against Sri Lanka in the U.S. District Court for the Southern District of New York (SDNY) following the country’s 2022 sovereign debt default.",
+        "link": "https://www.dailymirror.lk/breaking-news/Government-to-seek-legal-advice-on-Hamilton-Reserve-Bank-case/108-357441",
         "language": "en",
-        "summary": "Colombo Dockyard PLC is building a new, high-technology vessel for France's Orange Marine, capable of deep-sea cable installation, repair, and underwater inspection. This advanced vessel will perform operations globally, even at extreme ocean depths.",
-        "link": "https://www.dailymirror.lk/breaking-news/New-Colombo-Dockyard-vessel-to-undertake-deep-sea-cable-repairs-worldwide/108-357380",
         "tags": [
-          "maritime",
-          "export",
-          "technology",
-          "shipping"
+          "debt default",
+          "legal action",
+          "Hamilton Reserve Bank",
+          "government policy"
         ],
-        "why_it_matters": "This signifies Sri Lanka's growing capability in advanced shipbuilding and its contribution to global maritime infrastructure, potentially creating high-skilled jobs and boosting the country's export economy."
+        "why_it_matters": "This case directly impacts Sri Lanka's financial standing and its ongoing efforts to manage its sovereign debt."
       },
       {
-        "headline": "Billion-dollar profit payout from FDI ventures!",
+        "headline": "Hamilton Reserve Bank wins US$370 Million case against Sri Lanka",
         "source": "Daily Mirror",
+        "summary": "A US federal court has issued a summary judgment in favour of Hamilton Reserve Bank in its lawsuit against Sri Lanka over the country’s sovereign debt default in 2022, with the bank claiming approximately US$370 million in outstanding principal, interest and costs.",
+        "link": "https://www.dailymirror.lk/breaking-news/Hamilton-Reserve-Bank-wins-US-370-Million-case-against-Sri-Lanka/108-357412",
         "language": "en",
-        "summary": "For the ten months up to October, foreign-owned enterprises (“FDI Ventures”) have repatriated USD 812 million profits, an increase compared to the previous year. It is projected that total profit repatriations for the year will reach a billion dollars for the first time.",
-        "link": "https://www.dailymirror.lk/breaking-news/Billion-dollar-profit-payout-from-FDI-ventures-/108-357383",
         "tags": [
-          "economy",
-          "fdi",
+          "debt default",
+          "court judgment",
+          "Hamilton Reserve Bank",
+          "international finance"
+        ],
+        "why_it_matters": "The outcome of this lawsuit could have significant repercussions for Sri Lanka's foreign reserves and its ability to secure future financing."
+      },
+      {
+        "headline": "MAS rejects claims of shifting manufacturing operations to India",
+        "source": "Daily Mirror",
+        "summary": "MAS Holdings has rejected media reports claiming that it is shifting its manufacturing operations from Sri Lanka to Tamil Nadu, India, reaffirming its commitment to the country and announcing plans to invest a further US$30 million locally in 2027.",
+        "link": "https://www.dailymirror.lk/breaking-news/MAS-rejects-claims-of-shifting-manufacturing-operations-to-India/108-357439",
+        "language": "en",
+        "tags": [
+          "manufacturing",
           "investment",
-          "repatriation",
-          "finance"
+          "MAS Holdings",
+          "employment"
         ],
-        "why_it_matters": "This trend indicates a healthy return on investment for foreign businesses in Sri Lanka, which can encourage further foreign investment, leading to economic growth and job creation."
+        "why_it_matters": "This assurance from a major employer helps maintain confidence in Sri Lanka's industrial sector and its potential for job creation."
       },
       {
-        "headline": "89.3% back proposed tobacco ban for next generation",
+        "headline": "President calls for dedicated export processing zone to boost coconut industry",
         "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has emphasized the need to transform Sri Lanka’s coconut industry into a robust, export-oriented sector capable of generating vital foreign exchange by fully harnessing the island’s agricultural potential.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-calls-for-dedicated-export-processing-zone-to-boost-coconut-industry/108-357443",
         "language": "en",
-        "summary": "An overwhelming 89.3% of Sri Lankans support a proposed policy to ban future generations from legally buying tobacco products. This strong public backing puts pressure on the government to advance the controversial Tobacco-Free Generation proposal.",
-        "link": "https://www.dailymirror.lk/breaking-news/89-3%-back-proposed-tobacco-ban-for-next-generation/108-357372",
         "tags": [
-          "public health",
-          "tobacco",
-          "policy",
-          "youth",
-          "government"
+          "coconut industry",
+          "exports",
+          "economic development",
+          "government policy"
         ],
-        "why_it_matters": "The strong public support for a tobacco ban can lead to improved public health outcomes, potentially reducing healthcare burdens and creating a healthier future generation."
+        "why_it_matters": "Increased focus on export-oriented sectors like coconuts could lead to greater foreign exchange earnings, benefiting the national economy."
       },
       {
-        "headline": "Dollar Rate today: Sri Lankan Rupee depreciates further against USD",
-        "source": "NEWSWIRE",
+        "headline": "Chemmani mass grave: Court directs preliminary steps for DNA testing",
+        "source": "Newswire",
+        "summary": "The Office on Missing Persons (OMP) has issued an update on the ongoing investigations into the suspected mass grave at Chemmani. The court has directed preliminary steps for DNA testing.",
+        "link": "https://www.newswire.lk/2026/12/16/chemmani-mass-grave-court-directs-preliminary-steps-for-dna-testing/",
         "language": "en",
-        "summary": "The Sri Lankan Rupee has depreciated further against the US Dollar at commercial banks across the country. This marks a continued trend of the local currency weakening against the greenback.",
-        "link": "https://www.newswire.lk/2026/12/16/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-6/",
         "tags": [
-          "currency",
-          "exchange rate",
-          "economy",
-          "rupee",
-          "usd"
+          "human rights",
+          "investigation",
+          "mass grave",
+          "justice"
         ],
-        "why_it_matters": "A depreciating rupee increases the cost of imported goods, affecting inflation and the purchasing power of consumers for everyday necessities and imported products."
+        "why_it_matters": "Progress in such investigations is crucial for accountability and reconciliation for past events affecting many Sri Lankans."
       },
       {
-        "headline": "Committee on Ethics, Privileges postpones MP Kowsalya’s probe",
+        "headline": "Army recalls Colonel over viral audio recordings of alleged abuse",
         "source": "Daily Mirror",
+        "summary": "The Sri Lanka Army has decided to recall a Colonel currently overseas to face an investigation into viral audio recordings in which he is allegedly heard verbally abusing a subordinate soldier.",
+        "link": "https://www.dailymirror.lk/breaking-news/Army-recalls-Colonel-over-viral-audio-recordings-of-alleged-abuse/108-357328",
         "language": "en",
-        "summary": "The Parliamentary Committee on Ethics and Privileges has postponed the probe into MP Kowsalya Narenthiran's alleged violation of Standing Orders and the Constitution during her maiden speech. The postponement will allow for further review of the allegations.",
-        "link": "https://www.dailymirror.lk/breaking-news/Committee-on-Ethics--Privileges-postpones-MP-Kowsalya’s-probe/108-357374",
         "tags": [
-          "parliament",
-          "governance",
-          "ethics",
-          "politics",
-          "legal"
+          "military",
+          "discipline",
+          "investigation",
+          "abuse"
         ],
-        "why_it_matters": "This development impacts the political landscape and parliamentary proceedings, highlighting ongoing scrutiny of parliamentary conduct and its implications for governance."
-      },
-      {
-        "headline": "Vijitha Herath welcomed in Moscow ahead of bilateral talks with Russian Foreign Minister",
-        "source": "NEWSWIRE",
-        "language": "en",
-        "summary": "Foreign Minister Vijitha Herath has arrived in Moscow for bilateral talks with the Russian Foreign Minister. He was welcomed by officials from the Russian Ministry of Foreign Affairs upon his arrival.",
-        "link": "https://www.newswire.lk/2026/12/16/vijitha-herath-welcomed-in-moscow-ahead-of-bilateral-talks-with-russian-foreign-minister/",
-        "tags": [
-          "foreign policy",
-          "diplomacy",
-          "russia",
-          "government",
-          "international relations"
-        ],
-        "why_it_matters": "Discussions with Russia are crucial for Sri Lanka's foreign relations, potentially impacting trade agreements, geopolitical alignments, and access to essential resources or markets."
+        "why_it_matters": "Ensuring accountability within the military is important for maintaining public trust and upholding ethical standards."
       }
     ],
     "international": [
       {
+        "headline": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "source": "Bloomberg",
+        "summary": "Sri Lanka has lost a lawsuit filed by a bondholder concerning the country's 2022 debt default. This legal outcome adds further complexity to Sri Lanka's ongoing economic challenges.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "tags": [
+          "debt default",
+          "international finance",
+          "lawsuit",
+          "economic crisis"
+        ],
+        "why_it_matters": "This ruling could lead to further financial strain on Sri Lanka's foreign reserves and impact its creditworthiness on the international market."
+      },
+      {
         "headline": "Sri Lanka’s Growth Slows More Than Expected as Energy Costs Bite",
         "source": "Bloomberg",
-        "summary": "Sri Lanka's economic growth has decelerated more than anticipated, largely due to the impact of rising energy costs. This slowdown highlights the vulnerability of the nation's economy to global energy price fluctuations.",
+        "summary": "Sri Lanka's economic growth has decelerated more than anticipated, largely due to rising energy costs. This slowdown presents challenges for the nation's recovery efforts.",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdmowUTZFWUJzN1A0OUlzbDVCY0Q5Y2FWZ3M2aWZrajIxQ1pETTBYOXZtQlZwRUdqSkhXd2xYRjY2RmNZUzk1T2hWU2VVRXdDdkF4WlY1WU5lemR6SktFam5UdzFFYmhMb0llQmtSdnpUa0ZKbDg3WkRlMTF4TWpkWjUtS05SV3NmUmxxNGNQRkctSDVZT21CRnBCN0MtakRoc3pUYkVRNTRNb3lES2pTN0owazdtdw?oc=5",
         "tags": [
-          "economy",
-          "growth",
+          "economic growth",
           "energy costs",
           "inflation",
-          "sri lanka"
+          "economic recovery"
         ],
-        "why_it_matters": "Higher energy costs in Sri Lanka translate to increased prices for fuel and electricity, directly impacting the cost of living, transportation, and business operations for all residents."
+        "why_it_matters": "Slower economic growth and high energy costs directly affect the cost of living and business operations for Sri Lankans."
       },
       {
-        "headline": "Where to watch India vs. Sri Lanka free live stream, TV channel, start time for 2nd ODI match",
-        "source": "Yahoo Sports",
-        "summary": "Information on how to watch the second One Day International (ODI) match between India and Sri Lanka is available, including details on free live streams, TV channels, and the start time. This match is part of a significant bilateral cricket series.",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTWN1S3JrcEQtbWpwdzJWenNaQjRnVzNQQk9ETzBSeTQ3Y2FvVnlPakNmU01xUzFOaUNCYlFUdDFUSTRzRzl2d0tReTlTOUU2dFVGb002emJPYnFYRmxDNjg4SDQzbGtQYWVSMjlfQUE4aWE0ZUtSdE5DMUMtTHdranBSSjFFeDl6?oc=5",
+        "headline": "Nahid Rana becomes most expensive Bangladeshi player in IPL auction history",
+        "source": "Newswire",
+        "summary": "Bangladesh fast bowler Nahid Rana has made history at the IPL 2027 auction, becoming the most expensive Bangladeshi cricketer ever. This signifies a growing recognition of talent from the subcontinent in global cricket leagues.",
+        "link": "https://www.newswire.lk/2026/12/16/nahid-rana-becomes-most-expensive-bangladeshi-player-in-ipl-auction-history/",
         "tags": [
-          "sports",
           "cricket",
-          "india",
-          "sri lanka",
-          "odi"
+          "IPL auction",
+          "sports",
+          "Bangladesh"
         ],
-        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is a source of national pride and entertainment, with significant interest from the diaspora and local fans."
+        "why_it_matters": "While not directly about Sri Lanka, significant player acquisitions in leagues like the IPL influence player values and opportunities for cricketers from neighboring countries."
       },
       {
-        "headline": "‘We have not heard the last of the 301s’: Piyush Goyal on India’s tariff edge over Pakistan, Sri Lanka",
-        "source": "The Economic Times",
-        "summary": "Indian Minister Piyush Goyal commented on India's tariff advantages over Pakistan and Sri Lanka, suggesting that trade dynamics are still evolving. His remarks highlight ongoing trade relations and potential future adjustments.",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQS1JYbFpNdGRQdlU2eTdpNUlraVB0M1RlVTBLNjF2Qko0SFNhSlpHS1NTSzVHNGJSWG9QSXBKVVJHY2pzWWw2Z09lSWNVeXZMeTU3VV9JSm91WHJGNlI1ZE1NUzJwOFUwS1d2bjVoWFEwVkFRLS1yZmM1bU5XdnZ4dkNPNWZQTFp1ZV9ER3VZSGU3dkNQY0J1ci1BS1BDc3FPODBkOWhSTkhjOGI0MFZmOHdtY2dHUHFjTEQwMHVmUURxVXVENTJraFMwcC1JdTMzM0ZjN1JUTW41VWVPSENkN0lxXzM5QVZQVXJERUUxYVRiVzRneHpOQ2pleXBQY1VqMC1HTzFtNXRQQdIBjwJBVV95cUxQSUZ0aFkzQXJRMGQyMEtrOE1oTUpiUF83VU82VGVEZnVFNXU3NmpXalVtQ2RSZE1aRkhTMXR5VUp4UGVEaDBwMlVwVFA0aEM2Smt0YW5ROHl3bDQ5SndvV0ZIWUtleWkzbW5DZ0RiMF9GR0Y1YUhVUWtzeWc4dFBqUG9KRUhpZVJwdFdzZ0RqcWFRc1BadTdwQjl6aUJFQ0RoZHFrVTRvdEgybnhpNzFEbTBhTl9nY3FXUjAyNXE5UUMtQmxZeERydE5fdl83cE5aU3RwdkFCeWNwVTBEbDhqM29KTktQV0VQWGZuNGZoTzJZRUFQemVDNjUtajRzb0xfWUpfa0xQUzc5ZG1LTkZ3?oc=5",
+        "headline": "Kohli, Rathnayake and Kusal progress in ODI rankings for batters",
+        "source": "The Island",
+        "summary": "Vitat Kohli and Pavan Rathnayake, two of the century-makers in the opening India vs Sri Lanka ODI, have made significant gains in the ICC rankings for men’s ODI batters. Rathnayake's performance is a notable achievement for Sri Lankan cricket.",
+        "link": "http://island.lk/kohli-rathnayake-and-kusal-progress-in-odi-rankings-for-batters/",
+        "tags": [
+          "cricket",
+          "ODI rankings",
+          "sports",
+          "Sri Lanka team"
+        ],
+        "why_it_matters": "The performance and ranking of Sri Lankan cricketers in international matches directly impacts national pride and the development of the sport within the country."
+      },
+      {
+        "headline": "Sri Lanka bowl in bid to clinch series; India include Siraj and Washington",
+        "source": "The Island",
+        "summary": "Sri Lanka won the toss and elected to bowl first in the second ODI against India in Bengaluru, aiming for their first bilateral series win in India. The match features key players from both sides as they compete for series victory.",
+        "link": "http://island.lk/sri-lanka-bowl-in-bid-to-clinch-series-india-include-siraj-and-washington/",
+        "tags": [
+          "cricket",
+          "ODI series",
+          "sports",
+          "India vs Sri Lanka"
+        ],
+        "why_it_matters": "The success of the Sri Lankan cricket team in international tournaments has a significant impact on national morale and the country's sporting reputation."
+      },
+      {
+        "headline": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+        "source": "The Island",
+        "summary": "Canada and Brazil have announced they are entering into negotiations on a bilateral free trade agreement, aiming to diversify trade away from the United States. This move signals shifts in global trade dynamics.",
+        "link": "http://island.lk/canada-brazil-announce-launch-of-bilateral-free-trade-deal-negotiations/",
         "tags": [
           "trade",
-          "tariffs",
-          "india",
-          "sri lanka",
-          "economics"
+          "free trade agreement",
+          "international relations",
+          "economy"
         ],
-        "why_it_matters": "Changes in India's tariff policies can affect the competitiveness of Sri Lankan exports to India, influencing trade balances and the availability of certain Indian goods in the Sri Lankan market."
-      },
-      {
-        "headline": "Noted poet R. Cheran chronicled the ravages of Sri Lanka’s civil war",
-        "source": "The Globe and Mail",
-        "summary": "Renowned poet R. Cheran's work has documented the devastating impact of Sri Lanka's civil war. His poetry offers a critical perspective on the conflict and its lasting consequences.",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRF9rekhCMkdrTGp0d0UzSmlkWGVROEdYWXhoamkycmFrdVAzTVQtWGhSczdTLXBHSm1LZWI0RnRIN0ZPd0hqZTZ6QU9ZWjlnb1dJYnIySjJ5RVh6MXBoZXM5ZGNjR1VZWXdhbFlYeTJ4alI1elVoUl9SZHQ2ZDA3dHB6MVNOb3lsM0FWZ2RrNDR0NzNOVzlZRlRJRkpVSy1fd0lqYWtxenF4MFd5bmVFX1Nua0Y?oc=5",
-        "tags": [
-          "arts",
-          "literature",
-          "civil war",
-          "sri lanka",
-          "culture"
-        ],
-        "why_it_matters": "Art and literature reflecting Sri Lanka's history, including the civil war, are important for cultural understanding and provide diaspora communities with connections to their heritage and national experiences."
+        "why_it_matters": "Global trade agreements between major economies can indirectly influence import/export prices and market access for Sri Lankan businesses."
       }
     ]
   }

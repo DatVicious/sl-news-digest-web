@@ -1,199 +1,201 @@
 {
   "date": "2026-12-17",
   "edition": "evening",
-  "generated_at": "2026-12-17T07:42:53.913008+00:00",
+  "generated_at": "2026-12-17T18:00:12.875589+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "India and EU sign historic free trade agreement covering two billion people",
-        "source": "Newswire",
-        "summary": "India and the European Union signed a landmark free trade agreement on Wednesday (16), marking a significant step in their economic relations. This deal is expected to significantly boost trade and investment between the two economic blocs."
-      },
-      {
-        "headline": "Minor earth tremors no cause for public alarm, Geological Survey chief",
+        "headline": "Development Officer arrested over Rs. 50,000 bribe for Cyclone Ditwah compensation",
         "source": "Daily Mirror",
-        "summary": "The public should not entertain undue fears over the minor earth tremors recorded in Sri Lanka yesterday (16). The tremors measured between 2.3 and 2.7 on the Richter scale, and the Geological Survey and Mines Bureau chief has assured there is no cause for alarm."
+        "summary": "A Development Officer was arrested for allegedly soliciting and accepting a Rs. 50,000 bribe to facilitate compensation for a house damaged by Cyclone Ditwah. This incident highlights ongoing corruption issues within public service delivery."
       },
       {
-        "headline": "Has Sri Lanka really repaired its national balance sheet?",
+        "headline": "Sri Lanka confirms willingness to buy Russian oil",
         "source": "Daily Mirror",
-        "summary": "Hamilton Reserve Bank’s US$370 million judgment against the Government of Sri Lanka brings an uncomfortable reality that cannot be diluted by soft default terminology. Sri Lanka’s suspension of external debt payments in April 2022 was a hard sovereign default."
-      }
-    ],
-    "local": [
-      {
-        "headline": "Wind turbine collapses during repair work in Norochcholai",
-        "source": "Daily Mirror",
-        "summary": "A wind turbine collapsed while three people were carrying out repair work on the structure in the Norochcholai area of Kalpitiya, Puttalam. The incident occurred on December 16.",
-        "link": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447",
-        "language": "en",
-        "tags": [
-          "energy",
-          "infrastructure",
-          "accident",
-          "norochcholai"
-        ],
-        "why_it_matters": "This incident raises concerns about the safety and maintenance of critical energy infrastructure, potentially impacting electricity generation capacity."
-      },
-      {
-        "headline": "Minor earth tremors no cause for public alarm, Geological Survey chief",
-        "source": "Daily Mirror",
-        "summary": "The public should not entertain undue fears over the minor earth tremors recorded in Sri Lanka yesterday (16). The tremors measured between 2.3 and 2.7 on the Richter scale, and the Geological Survey and Mines Bureau chief has assured there is no cause for alarm.",
-        "link": "https://www.dailymirror.lk/breaking-news/Minor-earth-tremors-no-cause-for-public-alarm--Geological-Survey-chief/108-357507",
-        "language": "en",
-        "tags": [
-          "disaster",
-          "geology",
-          "earthquake",
-          "public safety"
-        ],
-        "why_it_matters": "This addresses public concerns regarding seismic activity and its potential impact on safety and infrastructure across the island."
-      },
-      {
-        "headline": "Former ‘Siriliya Saviya’ treasurer arrested",
-        "source": "Daily Mirror",
-        "summary": "The former female treasurer of the ‘Siriliya Saviya’ social welfare organization has been arrested by the Commission to Investigate Allegations of Bribery or Corruption (CIABOC). The organization was founded by former First Lady Shiranthi Rajapaksa.",
-        "link": "https://www.dailymirror.lk/breaking-news/Former-‘Siriliya-Saviya’-treasurer-arrested/108-357512",
-        "language": "en",
-        "tags": [
-          "governance",
-          "corruption",
-          "bribery",
-          "investigation",
-          "social welfare"
-        ],
-        "why_it_matters": "This arrest highlights ongoing investigations into alleged corruption involving prominent institutions, which could impact public trust in governance."
-      },
-      {
-        "headline": "Court orders Harak Kata to give evidence in disciplinary inquiry against Police officer",
-        "source": "Newswire",
-        "summary": "The Colombo High Court has ordered Nadun Chinthaka Wickramaratne, alias ‘Harak Kata’, and two other individuals to appear in the Criminal Investigation Department (CID). This is to provide evidence in a disciplinary inquiry against a police officer.",
-        "link": "https://www.newswire.lk/2026/12/17/court-orders-harak-kata-to-give-evidence-in-disciplinary-inquiry-against-police-officer/",
-        "language": "en",
-        "tags": [
-          "crime",
-          "legal",
-          "police",
-          "investigation",
-          "court order"
-        ],
-        "why_it_matters": "This legal proceeding could shed light on the conduct of law enforcement officials and potentially lead to reforms in police disciplinary processes."
-      },
-      {
-        "headline": "Yoshitha Rajapaksa’s Rs. 59 million money laundering trial to begin in March",
-        "source": "Newswire",
-        "summary": "The Colombo High Court has fixed March 29, 2027, for the commencement of the trial in a money laundering case against Yoshitha Rajapaksa. The case involves allegations of financial misconduct amounting to Rs. 59 million.",
-        "link": "https://www.newswire.lk/2026/12/17/yoshitha-rajapaksas-rs-59-million-money-laundering-trial-to-begin-in-march/",
-        "language": "en",
-        "tags": [
-          "governance",
-          "corruption",
-          "money laundering",
-          "legal",
-          "court"
-        ],
-        "why_it_matters": "This trial concerning alleged financial irregularities involving a prominent political figure could have implications for the perception of accountability and justice in Sri Lanka."
+        "summary": "Sri Lanka has formally expressed its intent to purchase oil from Russia, though the deal faces delays due to internal procurement processes. This move is significant amid global energy price volatility and Sri Lanka's ongoing economic challenges."
       },
       {
         "headline": "500 Sri Lankans to get jobs in Russia by 2027",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka is set to secure 500 new employment opportunities for its workers in Russia’s Republic of Tatarstan by 2027. This agreement was reached during an official visit by Foreign Affairs, Foreign Employment and Tourism Minister Vijitha Herath to Moscow.",
+        "summary": "An agreement has been reached to secure 500 new employment opportunities for Sri Lankan workers in Russia's Republic of Tatarstan by 2027. This offers potential relief for unemployment and provides an avenue for remittances."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Development Officer arrested over Rs. 50,000 bribe for Cyclone Ditwah compensation",
+        "source": "Daily Mirror",
+        "summary": "A Development Officer has been arrested by the Commission to Investigate Allegations of Bribery or Corruption (CIABOC) for allegedly soliciting and accepting a Rs. 50,000 bribe to facilitate the release of government compensation granted for a house damaged by Cyclone Ditwah. The arrest underscores ongoing efforts to combat corruption in public service delivery.",
+        "link": "https://www.dailymirror.lk/breaking-news/Development-Officer-arrested-over-Rs--50-000-bribe-for-Cyclone-Ditwah-compensation/108-357542",
+        "language": "en",
+        "tags": [
+          "corruption",
+          "bribery",
+          "public service",
+          "Cyclone Ditwah",
+          "compensation"
+        ],
+        "why_it_matters": "This incident directly impacts citizens seeking fair compensation for damages and highlights the need for accountability within government relief efforts."
+      },
+      {
+        "headline": "Sri Lanka confirms willingness to buy Russian oil",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has formally conveyed its willingness to purchase oil from Russia, but the proposed deal has been delayed due to domestic procurement procedures, Foreign Minister Vijitha Herath said. This is a crucial step in securing energy resources amidst global supply challenges.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-confirms-willingness-to-buy-Russian-oil/108-357537",
+        "language": "en",
+        "tags": [
+          "energy",
+          "Russia",
+          "oil purchase",
+          "government policy",
+          "procurement"
+        ],
+        "why_it_matters": "Securing affordable fuel supplies is critical for Sri Lanka's economy, influencing transportation costs, industrial production, and the daily lives of its citizens."
+      },
+      {
+        "headline": "500 Sri Lankans to get jobs in Russia by 2027",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is set to secure 500 new employment opportunities for its workers in Russia’s Republic of Tatarstan by 2027, following an agreement reached during an official visit by Foreign Affairs, Foreign Employment and Tourism Minister Vijitha Herath to Moscow. This initiative aims to boost foreign employment and remittances.",
         "link": "https://www.dailymirror.lk/breaking-news/500-Sri-Lankans-to-get-jobs-in-Russia-by-2027/108-357455",
         "language": "en",
         "tags": [
           "employment",
-          "labor",
-          "international relations",
-          "russia",
-          "opportunity"
+          "Russia",
+          "foreign labor",
+          "agreement",
+          "economy"
         ],
-        "why_it_matters": "This development offers new employment prospects for Sri Lankans, potentially easing economic pressures and providing valuable overseas work experience."
+        "why_it_matters": "This provides new job prospects for Sri Lankans, potentially alleviating unemployment and boosting the country's foreign exchange earnings through remittances."
+      },
+      {
+        "headline": "Special Metro bus service for festive season in Colombo",
+        "source": "Daily Mirror",
+        "summary": "A special Metro bus service will operate between Makumbura, BMICH, and Pettah from December 16 to 31 to facilitate public transport during the festive season. This initiative aims to ease travel congestion during the busy holiday period.",
+        "link": "https://www.dailymirror.lk/breaking-news/Special-Metro-bus-service-for-festive-season-in-Colombo/108-357540",
+        "language": "en",
+        "tags": [
+          "transport",
+          "public service",
+          "Colombo",
+          "festive season",
+          "bus service"
+        ],
+        "why_it_matters": "Enhanced public transport options during the festive season will improve accessibility and reduce travel stress for commuters in and around Colombo."
+      },
+      {
+        "headline": "Kumana National Park to reopen on December 21",
+        "source": "Daily Mirror",
+        "summary": "Kumana National Park, which was temporarily closed to visitors due to adverse weather conditions and damage to its road network, will reopen for tourism activities on December 21. This reopening is expected to boost tourism following the disruption.",
+        "link": "https://www.dailymirror.lk/breaking-news/Kumana-National-Park-to-reopen-on-December-21/108-357539",
+        "language": "en",
+        "tags": [
+          "tourism",
+          "national park",
+          "reopening",
+          "weather impact",
+          "wildlife"
+        ],
+        "why_it_matters": "The reopening of Kumana National Park will allow for the resumption of tourism activities, benefiting local communities and the national economy."
+      },
+      {
+        "headline": "Sri Lanka to address rising mental health issues among university students",
+        "source": "Daily Mirror",
+        "summary": "The Ministry of Health plans to strengthen mental health counselling services at universities amid concerns over rising mental health problems and suicides among university students. This proactive measure seeks to provide better support for student well-being.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-to-address-rising-mental-health-issues-among-university-students/108-357538",
+        "language": "en",
+        "tags": [
+          "mental health",
+          "university students",
+          "counselling",
+          "public health",
+          "education"
+        ],
+        "why_it_matters": "Prioritizing mental health support for students is crucial for their academic success and overall well-being, impacting future generations."
       }
     ],
     "international": [
       {
-        "headline": "India and EU sign historic free trade agreement covering two billion people",
-        "source": "Newswire",
-        "summary": "India and the European Union signed a landmark free trade agreement on Wednesday (16), marking a significant step in their economic relations. This deal is expected to significantly boost trade and investment between the two economic blocs.",
-        "link": "https://www.newswire.lk/2026/12/17/india-and-eu-sign-historic-free-trade-agreement-covering-two-billion-people/",
-        "tags": [
-          "economy",
-          "trade",
-          "international relations",
-          "india",
-          "european union"
-        ],
-        "why_it_matters": "This agreement could create new trade and investment opportunities for Sri Lankan businesses, impacting supply chains and export markets."
-      },
-      {
-        "headline": "India, EU sign historic ’mother of all deals’ in Brussels",
+        "headline": "Rare Sri Lankan leopard cubs born at wildlife park in Kent",
         "source": "Daily Mirror",
-        "summary": "India and the European Union signed a historic free trade agreement in Brussels in the presence of Prime Minister Narendra Modi and European Commission President Ursula von der Leyen. This accord is described as the 'mother of all deals'.",
-        "link": "https://www.dailymirror.lk/international/India--EU-sign-historic-’mother-of-all-deals’-in-Brussels/107-357513",
+        "summary": "Two rare Sri Lankan leopard cubs have been born at a wildlife park in Kent. The new arrivals, born to parents Yagoda and Nuwara at Port Lympne Reserve, are expected to make their first appearance outdoors in the new year. This is a significant conservation success for the critically endangered species.",
+        "link": "https://www.dailymirror.lk/international/Rare-Sri-Lankan-leopard-cubs-born-at-wildlife-park-in-Kent/107-357510",
         "tags": [
-          "trade",
-          "economy",
-          "fta",
-          "india",
-          "eu"
-        ],
-        "why_it_matters": "The strengthening of economic ties between India and the EU could indirectly influence Sri Lanka's trade relationships and regional economic dynamics."
-      },
-      {
-        "headline": "Rare Sri Lankan leopard cubs born at Port Lympne Reserve in Kent",
-        "source": "BBC",
-        "summary": "Two rare Sri Lankan leopard cubs have been born at a wildlife park in Kent. The cubs, born to parents Yagoda and Nuwara at Port Lympne Reserve, are expected to make their first appearance outdoors in the new year.",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOGVxSXRPZVhRc2NmRmJ6M19heDhURXRseW8wSnpvamRKNXpUMkZ5S0sySG5xblBpVDgySk81ZjVqc1JGR2dGNk12czMtOHJ4aHBBeXdLU1FyV0U?oc=5",
-        "tags": [
-          "wildlife",
           "conservation",
-          "leopard",
-          "sri lanka",
-          "uk"
+          "leopards",
+          "Sri Lankan species",
+          "wildlife",
+          "endangered"
         ],
-        "why_it_matters": "The birth of these cubs highlights conservation efforts for a species linked to Sri Lanka, potentially boosting international awareness and support for wildlife preservation."
+        "why_it_matters": "The successful breeding of Sri Lankan leopards abroad contributes to global conservation efforts and preserves a unique aspect of Sri Lanka's natural heritage."
       },
       {
-        "headline": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
-        "source": "Bloomberg",
-        "summary": "Sri Lanka has lost a lawsuit filed by a bondholder concerning the country's 2022 debt default. This legal outcome could have implications for the ongoing restructuring of Sri Lanka's sovereign debt.",
-        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "headline": "Has Sri Lanka really repaired its national balance sheet?",
+        "source": "Daily Mirror",
+        "summary": "Hamilton Reserve Bank’s US$370 million judgment against the Government of Sri Lanka brings us back to an uncomfortable reality that cannot be diluted by the “soft default” terminology. Sri Lanka’s suspension of external debt payments in April 2022 was a hard sovereign default. This legal challenge underscores the ongoing financial fragility.",
+        "link": "https://www.dailymirror.lk/breaking-news/Has-Sri-Lanka-really-repaired-its-national-balance-sheet-/108-357502",
         "tags": [
           "economy",
-          "debt",
+          "debt default",
           "finance",
-          "legal",
-          "default"
+          "legal judgment",
+          "sovereign debt"
         ],
-        "why_it_matters": "This legal setback could impact the terms and progress of Sri Lanka's debt restructuring, potentially affecting the country's economic recovery and stability."
+        "why_it_matters": "This international legal ruling directly affects Sri Lanka's ability to secure future financing and its ongoing economic recovery efforts, potentially impacting the cost of borrowing for the nation."
       },
       {
-        "headline": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
-        "source": "Yahoo Sports",
-        "summary": "Rohit Sharma's innings of 179 runs was instrumental in India's victory over Sri Lanka by 96 runs, successfully leveling the ODI series. This marks a significant win for the Indian cricket team.",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTl năng?oc=5",
-        "tags": [
-          "sports",
-          "cricket",
-          "odi series",
-          "india",
-          "sri lanka"
-        ],
-        "why_it_matters": "While primarily a sporting event, the outcome of this series impacts the morale and national pride associated with Sri Lankan athletes and their performance on the international stage."
-      },
-      {
-        "headline": "UK sentences British man to 20 years in prison for plotting jihadist-inspired attacks",
+        "headline": "Britain’s prime minister unveils plan to replace centuries-old House of Lords with elected senate",
         "source": "Daily Mirror",
-        "summary": "A British man driven by extreme Islamist ideology has been jailed for 20 years for plotting mass-casualty attacks and carrying out a series of arsons. The sentencing was confirmed by prosecutors on Wednesday.",
-        "link": "https://www.dailymirror.lk/international/UK-sentences-British-man-to-20-years-in-prison-for-plotting-jihadist-inspired-attacks/107-357508",
+        "summary": "British Prime Minister Andy Burnham announced plans on Thursday to replace the House of Lords, the centuries-old upper chamber of the United Kingdom’s parliament, with an elected senate. This proposed reform aims to modernize the legislative process.",
+        "link": "https://www.dailymirror.lk/international/Britain’s-prime-minister-unveils-plan-to-replace-centuries-old-House-of-Lords-with-elected-senate/107-357541",
         "tags": [
-          "crime",
-          "terrorism",
-          "security",
-          "uk",
-          "justice"
+          "UK politics",
+          "parliamentary reform",
+          "governance",
+          "legislative change",
+          "democracy"
         ],
-        "why_it_matters": "This news highlights global security concerns and the ongoing fight against terrorism, which can indirectly affect international travel and security protocols relevant to Sri Lankans abroad."
+        "why_it_matters": "Significant political reforms in major economies like the UK can influence global economic trends and international relations, indirectly affecting Sri Lankan trade and investment."
+      },
+      {
+        "headline": "Nigeria hit by nationwide blackout after power grid collapse",
+        "source": "The Island",
+        "summary": "Nigeria has been hit by a nationwide blackout after the country’s national electricity grid collapsed, the Nigerian Independent System Operator (Niso) says. The outage began at 13:05 local time on Wednesday after four transmission lines tripped simultaneously, cutting more than 838MW of electricity generation from the grid and affecting the nation’s entire population of over 200 million people. This highlights the vulnerability of national power infrastructure.",
+        "link": "http://island.lk/nigeria-hit-by-nationwide-blackout-after-power-grid-collapse/",
+        "tags": [
+          "energy crisis",
+          "power grid",
+          "Nigeria",
+          "blackout",
+          "infrastructure"
+        ],
+        "why_it_matters": "Widespread power outages in large economies can disrupt global supply chains and commodity markets, potentially impacting the prices of goods and services relevant to Sri Lanka."
+      },
+      {
+        "headline": "TikTok fined €1.9bn and told to stop ‘addictive features’",
+        "source": "The Island",
+        "summary": "TikTok has been fined €1.91bn (£1.6bn) and told to remove “addictive features” such as infinite scroll on its platform in the European Union (EU). In handing down its biggest fine to date under its laws regulating tech companies, European Commission said the Chinese-owned company had failed to address risks relating to the harm of users. This decision sets a precedent for digital platform regulation.",
+        "link": "http://island.lk/tiktok-fined-e1-9bn-and-told-to-stop-addictive-features/",
+        "tags": [
+          "technology",
+          "social media",
+          "regulation",
+          "EU",
+          "data privacy"
+        ],
+        "why_it_matters": "Increased regulation of major tech platforms in the EU could influence how similar platforms operate globally, potentially affecting Sri Lankan users' online experiences and data usage."
+      },
+      {
+        "headline": "Security Council fails to break deadlock over next UN secretary-general",
+        "source": "The Island",
+        "summary": "The United Nations Security Council has failed yet again to agree on a candidate to succeed Antonio Guterres as secretary-general of the UN before his term ends on December 31. The council’s last day of business before the Christmas and New Year’s break was due on Friday. On Wednesday, the Security Council’s 15 members failed to reach a consensus. This ongoing stalemate delays crucial leadership decisions at the global body.",
+        "link": "http://island.lk/security-council-fails-to-break-deadlock-over-next-un-secretary-general/",
+        "tags": [
+          "United Nations",
+          "diplomacy",
+          "leadership",
+          "geopolitics",
+          "international relations"
+        ],
+        "why_it_matters": "The effectiveness of the UN in addressing global issues, including those relevant to Sri Lanka, can be influenced by the leadership and decisions made within its Security Council."
       }
     ]
   }

@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-17",
+  "edition": "evening",
+  "generated_at": "2026-12-17T07:42:53.913008+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "India and EU sign historic free trade agreement covering two billion people",
+        "source": "Newswire",
+        "summary": "India and the European Union signed a landmark free trade agreement on Wednesday (16), marking a significant step in their economic relations. This deal is expected to significantly boost trade and investment between the two economic blocs."
+      },
+      {
+        "headline": "Minor earth tremors no cause for public alarm, Geological Survey chief",
+        "source": "Daily Mirror",
+        "summary": "The public should not entertain undue fears over the minor earth tremors recorded in Sri Lanka yesterday (16). The tremors measured between 2.3 and 2.7 on the Richter scale, and the Geological Survey and Mines Bureau chief has assured there is no cause for alarm."
+      },
+      {
+        "headline": "Has Sri Lanka really repaired its national balance sheet?",
+        "source": "Daily Mirror",
+        "summary": "Hamilton Reserve Bank’s US$370 million judgment against the Government of Sri Lanka brings an uncomfortable reality that cannot be diluted by soft default terminology. Sri Lanka’s suspension of external debt payments in April 2022 was a hard sovereign default."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Wind turbine collapses during repair work in Norochcholai",
+        "source": "Daily Mirror",
+        "summary": "A wind turbine collapsed while three people were carrying out repair work on the structure in the Norochcholai area of Kalpitiya, Puttalam. The incident occurred on December 16.",
+        "link": "https://www.dailymirror.lk/breaking-news/Wind-turbine-collapses-during-repair-work-in-Norochcholai/108-357447",
+        "language": "en",
+        "tags": [
+          "energy",
+          "infrastructure",
+          "accident",
+          "norochcholai"
+        ],
+        "why_it_matters": "This incident raises concerns about the safety and maintenance of critical energy infrastructure, potentially impacting electricity generation capacity."
+      },
+      {
+        "headline": "Minor earth tremors no cause for public alarm, Geological Survey chief",
+        "source": "Daily Mirror",
+        "summary": "The public should not entertain undue fears over the minor earth tremors recorded in Sri Lanka yesterday (16). The tremors measured between 2.3 and 2.7 on the Richter scale, and the Geological Survey and Mines Bureau chief has assured there is no cause for alarm.",
+        "link": "https://www.dailymirror.lk/breaking-news/Minor-earth-tremors-no-cause-for-public-alarm--Geological-Survey-chief/108-357507",
+        "language": "en",
+        "tags": [
+          "disaster",
+          "geology",
+          "earthquake",
+          "public safety"
+        ],
+        "why_it_matters": "This addresses public concerns regarding seismic activity and its potential impact on safety and infrastructure across the island."
+      },
+      {
+        "headline": "Former ‘Siriliya Saviya’ treasurer arrested",
+        "source": "Daily Mirror",
+        "summary": "The former female treasurer of the ‘Siriliya Saviya’ social welfare organization has been arrested by the Commission to Investigate Allegations of Bribery or Corruption (CIABOC). The organization was founded by former First Lady Shiranthi Rajapaksa.",
+        "link": "https://www.dailymirror.lk/breaking-news/Former-‘Siriliya-Saviya’-treasurer-arrested/108-357512",
+        "language": "en",
+        "tags": [
+          "governance",
+          "corruption",
+          "bribery",
+          "investigation",
+          "social welfare"
+        ],
+        "why_it_matters": "This arrest highlights ongoing investigations into alleged corruption involving prominent institutions, which could impact public trust in governance."
+      },
+      {
+        "headline": "Court orders Harak Kata to give evidence in disciplinary inquiry against Police officer",
+        "source": "Newswire",
+        "summary": "The Colombo High Court has ordered Nadun Chinthaka Wickramaratne, alias ‘Harak Kata’, and two other individuals to appear in the Criminal Investigation Department (CID). This is to provide evidence in a disciplinary inquiry against a police officer.",
+        "link": "https://www.newswire.lk/2026/12/17/court-orders-harak-kata-to-give-evidence-in-disciplinary-inquiry-against-police-officer/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "legal",
+          "police",
+          "investigation",
+          "court order"
+        ],
+        "why_it_matters": "This legal proceeding could shed light on the conduct of law enforcement officials and potentially lead to reforms in police disciplinary processes."
+      },
+      {
+        "headline": "Yoshitha Rajapaksa’s Rs. 59 million money laundering trial to begin in March",
+        "source": "Newswire",
+        "summary": "The Colombo High Court has fixed March 29, 2027, for the commencement of the trial in a money laundering case against Yoshitha Rajapaksa. The case involves allegations of financial misconduct amounting to Rs. 59 million.",
+        "link": "https://www.newswire.lk/2026/12/17/yoshitha-rajapaksas-rs-59-million-money-laundering-trial-to-begin-in-march/",
+        "language": "en",
+        "tags": [
+          "governance",
+          "corruption",
+          "money laundering",
+          "legal",
+          "court"
+        ],
+        "why_it_matters": "This trial concerning alleged financial irregularities involving a prominent political figure could have implications for the perception of accountability and justice in Sri Lanka."
+      },
+      {
+        "headline": "500 Sri Lankans to get jobs in Russia by 2027",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is set to secure 500 new employment opportunities for its workers in Russia’s Republic of Tatarstan by 2027. This agreement was reached during an official visit by Foreign Affairs, Foreign Employment and Tourism Minister Vijitha Herath to Moscow.",
+        "link": "https://www.dailymirror.lk/breaking-news/500-Sri-Lankans-to-get-jobs-in-Russia-by-2027/108-357455",
+        "language": "en",
+        "tags": [
+          "employment",
+          "labor",
+          "international relations",
+          "russia",
+          "opportunity"
+        ],
+        "why_it_matters": "This development offers new employment prospects for Sri Lankans, potentially easing economic pressures and providing valuable overseas work experience."
+      }
+    ],
+    "international": [
+      {
+        "headline": "India and EU sign historic free trade agreement covering two billion people",
+        "source": "Newswire",
+        "summary": "India and the European Union signed a landmark free trade agreement on Wednesday (16), marking a significant step in their economic relations. This deal is expected to significantly boost trade and investment between the two economic blocs.",
+        "link": "https://www.newswire.lk/2026/12/17/india-and-eu-sign-historic-free-trade-agreement-covering-two-billion-people/",
+        "tags": [
+          "economy",
+          "trade",
+          "international relations",
+          "india",
+          "european union"
+        ],
+        "why_it_matters": "This agreement could create new trade and investment opportunities for Sri Lankan businesses, impacting supply chains and export markets."
+      },
+      {
+        "headline": "India, EU sign historic ’mother of all deals’ in Brussels",
+        "source": "Daily Mirror",
+        "summary": "India and the European Union signed a historic free trade agreement in Brussels in the presence of Prime Minister Narendra Modi and European Commission President Ursula von der Leyen. This accord is described as the 'mother of all deals'.",
+        "link": "https://www.dailymirror.lk/international/India--EU-sign-historic-’mother-of-all-deals’-in-Brussels/107-357513",
+        "tags": [
+          "trade",
+          "economy",
+          "fta",
+          "india",
+          "eu"
+        ],
+        "why_it_matters": "The strengthening of economic ties between India and the EU could indirectly influence Sri Lanka's trade relationships and regional economic dynamics."
+      },
+      {
+        "headline": "Rare Sri Lankan leopard cubs born at Port Lympne Reserve in Kent",
+        "source": "BBC",
+        "summary": "Two rare Sri Lankan leopard cubs have been born at a wildlife park in Kent. The cubs, born to parents Yagoda and Nuwara at Port Lympne Reserve, are expected to make their first appearance outdoors in the new year.",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBzOGVxSXRPZVhRc2NmRmJ6M19heDhURXRseW8wSnpvamRKNXpUMkZ5S0sySG5xblBpVDgySk81ZjVqc1JGR2dGNk12czMtOHJ4aHBBeXdLU1FyV0U?oc=5",
+        "tags": [
+          "wildlife",
+          "conservation",
+          "leopard",
+          "sri lanka",
+          "uk"
+        ],
+        "why_it_matters": "The birth of these cubs highlights conservation efforts for a species linked to Sri Lanka, potentially boosting international awareness and support for wildlife preservation."
+      },
+      {
+        "headline": "Sri Lanka Loses Lawsuit Bondholder Filed Over 2022 Debt Default",
+        "source": "Bloomberg",
+        "summary": "Sri Lanka has lost a lawsuit filed by a bondholder concerning the country's 2022 debt default. This legal outcome could have implications for the ongoing restructuring of Sri Lanka's sovereign debt.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPcnhuSWVZV0VLMHZfcEFjNWhnOUE2WVNjTXBtVmR5NkJPd3pjeXBGYld6MVZiOXVGVWNiM2JCOThtejdBZlZCanFYdVRLNDZKdnh3M25fQlRTdjBpSnhveHlNVGVjZmQtcDhzblIyNXZjWVg0emJoQmxwYWZ1SF96SV9td3hfVEZJOVhUdVlTS1NibUppOTlzOHpqRTBxM2JTREo5ZHBnUnNjRnhxZWhNdloyNXY?oc=5",
+        "tags": [
+          "economy",
+          "debt",
+          "finance",
+          "legal",
+          "default"
+        ],
+        "why_it_matters": "This legal setback could impact the terms and progress of Sri Lanka's debt restructuring, potentially affecting the country's economic recovery and stability."
+      },
+      {
+        "headline": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series",
+        "source": "Yahoo Sports",
+        "summary": "Rohit Sharma's innings of 179 runs was instrumental in India's victory over Sri Lanka by 96 runs, successfully leveling the ODI series. This marks a significant win for the Indian cricket team.",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeWNNR1dJdkEyNXV5YWxzVmxkQ0lGcVdSOFY4V1d3UUh2VFBSVmh5WnpndFlqTXBIWmJNTUE3Tlo1cXhsdEVZUlRYT1l4cnkzWmoxVnpBUEhleUxzVGRZR1ZTcDU5NHpjYXlOdVRqa2NiNFhxY3Q2aTJwMWpXb3h5QmtPMjhoQ1JJVTl năng?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "odi series",
+          "india",
+          "sri lanka"
+        ],
+        "why_it_matters": "While primarily a sporting event, the outcome of this series impacts the morale and national pride associated with Sri Lankan athletes and their performance on the international stage."
+      },
+      {
+        "headline": "UK sentences British man to 20 years in prison for plotting jihadist-inspired attacks",
+        "source": "Daily Mirror",
+        "summary": "A British man driven by extreme Islamist ideology has been jailed for 20 years for plotting mass-casualty attacks and carrying out a series of arsons. The sentencing was confirmed by prosecutors on Wednesday.",
+        "link": "https://www.dailymirror.lk/international/UK-sentences-British-man-to-20-years-in-prison-for-plotting-jihadist-inspired-attacks/107-357508",
+        "tags": [
+          "crime",
+          "terrorism",
+          "security",
+          "uk",
+          "justice"
+        ],
+        "why_it_matters": "This news highlights global security concerns and the ongoing fight against terrorism, which can indirectly affect international travel and security protocols relevant to Sri Lankans abroad."
+      }
+    ]
+  }
+}

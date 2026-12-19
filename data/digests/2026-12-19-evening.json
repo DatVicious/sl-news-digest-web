@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-19",
+  "edition": "evening",
+  "generated_at": "2026-12-19T06:52:19.305942+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "President holds talks with GMOA on doctors’ allowances, salaries and professional concerns",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake met with the Government Medical Officers’ Association (GMOA) to discuss critical issues affecting doctors and the medical sector. The discussions focused on allowances, salaries, and other professional concerns."
+      },
+      {
+        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Navy has apprehended a local fishing trawler suspected of involvement in drug smuggling during an operation in the southern seas. The vessel was seized near Dondra following a search."
+      },
+      {
+        "headline": "Heavy rain warning: Low-pressure area remains southeast of Sri Lanka",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued a Yellow advisory for heavy rainfall as a low-pressure area persists southeast of Sri Lanka. Several parts of the island are expected to experience significant rainfall."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Heavy rain warning: Low-pressure area remains southeast of Sri Lanka",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued a Yellow advisory for heavy rainfall in several parts of the country due to a low-pressure area located southeast of Sri Lanka. Residents are advised to be cautious.",
+        "link": "https://www.newswire.lk/2026/12/19/heavy-rain-warning-low-pressure-area-remains-southeast-of-sri-lanka/",
+        "language": "en",
+        "tags": [
+          "weather",
+          "heavy rain",
+          "low pressure area",
+          "warning"
+        ],
+        "why_it_matters": "Residents should prepare for potential disruptions due to heavy rainfall, including flash floods and travel difficulties."
+      },
+      {
+        "headline": "Filled reservoirs set off tremors in upcountry - Geologist",
+        "source": "Daily Mirror",
+        "summary": "A geologist from the University of Peradeniya has linked recent tremors in Hali-Ela to the water levels in major reservoirs like Victoria. The filling of these reservoirs is suggested to be the cause of the seismic activity.",
+        "link": "https://www.dailymirror.lk/breaking-news/Filled-reservoirs-set-off-tremors-in-upcountry---Geologist/108-357633",
+        "language": "en",
+        "tags": [
+          "geology",
+          "tremors",
+          "reservoirs",
+          "upcountry"
+        ],
+        "why_it_matters": "Increased seismic activity, even minor, can raise concerns about dam safety and infrastructure integrity for communities living near large reservoirs."
+      },
+      {
+        "headline": "President holds talks with GMOA on doctors’ allowances, salaries and professional concerns",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake met with the Government Medical Officers’ Association (GMOA) to discuss critical issues affecting doctors and the medical sector. The discussions focused on allowances, salaries, and other professional concerns.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-holds-talks-with-GMOA-on-doctors’-allowances--salaries-and-professional-concerns/108-357647",
+        "language": "en",
+        "tags": [
+          "government",
+          "doctors",
+          "GMOA",
+          "salaries",
+          "allowances"
+        ],
+        "why_it_matters": "Discussions regarding doctors' allowances and salaries directly impact healthcare professionals, potentially affecting the quality and availability of medical services for the public."
+      },
+      {
+        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Navy has apprehended a local multi-day fishing trawler suspected of drug smuggling during a search operation in the southern seas off Dondra. The seizure is part of ongoing efforts to combat narcotics trafficking.",
+        "link": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
+        "language": "en",
+        "tags": [
+          "crime",
+          "drugs",
+          "navy",
+          "smuggling",
+          "southern seas"
+        ],
+        "why_it_matters": "Successful interdiction of drug smuggling operations can help reduce the availability of illicit substances within the country, contributing to public safety."
+      },
+      {
+        "headline": "Ganemulla Sanjeewa’s close associate ’SF Jagath’ brought to Sri Lanka from Dubai",
+        "source": "Daily Mirror",
+        "summary": "Maligaspe Koralage Jagath Dushyantha, known as 'SF Jagath' and a close associate of underworld figure Ganemulla Sanjeewa, has been extradited to Sri Lanka from Dubai. He was arrested in Dubai prior to his repatriation.",
+        "link": "https://www.dailymirror.lk/breaking-news/Ganemulla-Sanjeewa’s-close-associate-’SF-Jagath’-brought-to-Sri-Lanka-from-Dubai/108-357646",
+        "language": "en",
+        "tags": [
+          "crime",
+          "underworld",
+          "extradition",
+          "Dubai",
+          "arrest"
+        ],
+        "why_it_matters": "The return of individuals linked to organized crime can aid law enforcement in dismantling criminal networks and improving national security."
+      },
+      {
+        "headline": "Diana Gamage gets one-year rigorous imprisonment",
+        "source": "Daily Mirror",
+        "summary": "Former State Minister Diana Gamage has been sentenced to one year of rigorous imprisonment by the Colombo High Court after admitting guilt to charges related to overstaying in Sri Lanka without a valid visa. The court found her guilty of using forged documents to obtain a National Identity Card.",
+        "link": "https://www.dailymirror.lk/breaking-news/Diana-Gamage-gets-one-year-rigorous-imprisonment/108-357563",
+        "language": "en",
+        "tags": [
+          "crime",
+          "sentencing",
+          "forgery",
+          "visa violations",
+          "former minister"
+        ],
+        "why_it_matters": "Legal proceedings and sentencing for individuals, regardless of their former status, reinforce the rule of law and can deter similar offenses."
+      }
+    ],
+    "international": [
+      {
+        "headline": "China, Sri Lanka agree to strengthen maritime ties",
+        "source": "Reuters",
+        "summary": "China and Sri Lanka have agreed to enhance their cooperation in maritime affairs. This agreement aims to bolster the strategic partnership between the two nations in the Indian Ocean region.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5",
+        "tags": [
+          "maritime",
+          "china",
+          "sri lanka",
+          "ties",
+          "cooperation"
+        ],
+        "why_it_matters": "Strengthened maritime ties with China can influence regional security dynamics and trade routes crucial for Sri Lanka's economic interests and strategic positioning."
+      },
+      {
+        "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
+        "source": "Daily Mirror",
+        "summary": "The United States has imposed new sanctions on Iran, focusing on its petroleum and petrochemical products trade. The State Department announced the measures on Friday, indicating a continued effort to pressure Tehran's economy.",
+        "link": "https://www.dailymirror.lk/breaking-news/US-issues-Iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade/108-357648",
+        "tags": [
+          "sanctions",
+          "iran",
+          "us",
+          "oil trade",
+          "petrochemicals"
+        ],
+        "why_it_matters": "Global oil and petrochemical market fluctuations influenced by such sanctions can affect fuel prices and energy security for Sri Lanka, a net energy importer."
+      },
+      {
+        "headline": "In Sri Lanka, humans and elephants are locked in a deadly stand-off",
+        "source": "South China Morning Post",
+        "summary": "A report highlights the escalating conflict between humans and elephants in Sri Lanka, leading to a deadly stand-off. This situation underscores the challenges of wildlife conservation amidst human encroachment and development.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWRpaS1zLXZneDUyOTBYRlZKRWJIZXQydGw1OV9NN2JEbTQ5YU53Y0tUTUxCc3p1Q2k2b2Jkc3BqNHhTTzUtZEVFX1lYdm1DNDEzMGpkT2hpU3BWa2VnazhQRFdPNG5XTzBGYldTTDNSOEZzQU9DT09acXoxVG41UnNMLU5zNEs4d25pTlZtSWNvSU5qX2pSQlVR?oc=5",
+        "tags": [
+          "wildlife",
+          "elephants",
+          "human-wildlife conflict",
+          "conservation",
+          "sri lanka"
+        ],
+        "why_it_matters": "The ongoing human-elephant conflict in Sri Lanka impacts local communities through crop damage and safety concerns, and international attention can foster support for conservation efforts."
+      },
+      {
+        "headline": "Ukraine attacks bridge connecting Crimea",
+        "source": "Tamil Mirror",
+        "summary": "Ukraine has reportedly launched an attack on the bridge connecting Russia to occupied Crimea. This action escalates the ongoing conflict and targets a key strategic link.",
+        "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/கிரிமியாவை-இணைக்கின்ற-பாலம்-மீது-உக்ரைன்-தாக்குதல்/50-386457",
+        "tags": [
+          "ukraine",
+          "russia",
+          "crimea",
+          "bridge attack",
+          "conflict"
+        ],
+        "why_it_matters": "Geopolitical events in major global conflicts can lead to indirect economic impacts, such as fluctuations in commodity prices and global supply chain disruptions, affecting Sri Lanka."
+      },
+      {
+        "headline": "Red Notice suspect linked to multiple shootings brought back from Dubai",
+        "source": "Newswire",
+        "summary": "An individual sought under a Red Notice for involvement in multiple shootings has been repatriated to Sri Lanka from Dubai. This return is part of international law enforcement cooperation against organized crime.",
+        "link": "https://www.newswire.lk/2026/12/19/red-notice-suspect-linked-to-multiple-shootings-brought-back-from-dubai/",
+        "tags": [
+          "crime",
+          "red notice",
+          "extradition",
+          "dubai",
+          "shootings"
+        ],
+        "why_it_matters": "International cooperation in apprehending and repatriating criminals can contribute to a safer Sri Lankan society by removing individuals involved in serious offenses."
+      },
+      {
+        "headline": "Rain spoils Australia’s party after Litchfield, Voll cash in",
+        "source": "The Island",
+        "summary": "A cricket match between Australia and Sri Lanka in Dambulla was disrupted by rain, preventing Australia from securing an early series victory. Rain curtailed Australia's innings and the subsequent chase by Sri Lanka.",
+        "link": "http://island.lk/rain-spoils-australias-party-after-litchfield-voll-cash-in/",
+        "tags": [
+          "sports",
+          "cricket",
+          "australia",
+          "sri lanka",
+          "rain delay"
+        ],
+        "why_it_matters": "International sporting events involving Sri Lankan athletes garner national interest and can affect the country's international sports standing and potential tourism revenue."
+      }
+    ]
+  }
+}

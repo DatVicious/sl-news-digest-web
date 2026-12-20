@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-20",
+  "edition": "evening",
+  "generated_at": "2026-12-20T06:59:33.812023+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Heavy rainfall expected in several areas as low-pressure system nears Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "Heavy rainfall exceeding 100mm is expected in several parts of Sri Lanka as a low-pressure area in the southwest Bay of Bengal moves westward, parallel to the island’s southern coast. The Department of Meteorology has issued an amber warning for heavy rain affecting 14 districts and a red alert over the low-pressure area, warning it is expected to intensify within 24 hours."
+      },
+      {
+        "headline": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Coast Guard has seized an Indian fishing vessel carrying more than two metric tonnes of beedi leaves during a patrol off the Chilaw coast. In a separate incident, the Navy seized a local multi-day fishing trawler suspected of smuggling narcotics off Dondra."
+      },
+      {
+        "headline": "Violent protests erupt in Tel Aviv against Israel’s new government",
+        "source": "Newswire",
+        "summary": "Thousands of right-wing protesters took to the streets of Tel Aviv, clashing with police and setting fires in opposition to Israel’s new Prime Minister Gadi Eisenkot. Police officers were injured during the violent demonstrations."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Heavy rainfall expected in several areas as low-pressure system nears Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "Heavy rainfall exceeding 100mm is expected in several parts of Sri Lanka as a low-pressure area in the southwest Bay of Bengal moves westward, parallel to the island’s southern coast. The Department of Meteorology has issued an amber warning for heavy rain affecting 14 districts and a red alert over the low-pressure area, warning it is expected to intensify within 24 hours.",
+        "link": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-expected-in-several-areas-as-low-pressure-system-nears-Sri-Lanka/108-357717",
+        "language": "en",
+        "tags": [
+          "weather",
+          "low pressure",
+          "heavy rain",
+          "meteorology"
+        ],
+        "why_it_matters": "Residents in affected districts should prepare for potential flooding and take necessary precautions due to anticipated heavy rainfall."
+      },
+      {
+        "headline": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Coast Guard has seized an Indian fishing vessel carrying more than two metric tonnes of beedi leaves during a patrol off the Chilaw coast. In a separate incident, the Navy seized a local multi-day fishing trawler suspected of smuggling narcotics off Dondra.",
+        "link": "https://www.dailymirror.lk/breaking-news/Indian-fishing-boat-seized-with-over-two-tonnes-of-beedi-leaves-off-Chilaw/108-357716",
+        "language": "en",
+        "tags": [
+          "coast guard",
+          "seizure",
+          "beedi leaves",
+          "smuggling"
+        ],
+        "why_it_matters": "This incident highlights ongoing efforts to curb illegal smuggling activities that could impact local communities and revenue."
+      },
+      {
+        "headline": "Police identify parking lots to ease Colombo traffic",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka Police have identified several major parking facilities in Colombo and urged motorists visiting the city to use them to ease traffic congestion. This initiative aims to manage the increasing number of vehicles entering Colombo daily.",
+        "link": "https://www.dailymirror.lk/breaking-news/Police-identify-parking-lots-to-ease-Colombo-traffic/108-357720",
+        "language": "en",
+        "tags": [
+          "traffic",
+          "colombo",
+          "parking",
+          "congestion management"
+        ],
+        "why_it_matters": "The identified parking facilities may offer drivers a more convenient and structured way to park in Colombo, potentially reducing travel time and frustration."
+      },
+      {
+        "headline": "Minister Herath meets Sri Lankan community in the Russian Federation",
+        "source": "The Island",
+        "summary": "Minister of Foreign Affairs, Foreign Employment and Tourism, Vijitha Herath, met with Sri Lankans in Russia, including students, professionals, businesspeople, and workers. The event was organized by the Sri Lankan Embassy in Russia to engage with the expatriate community.",
+        "link": "http://island.lk/minister-herath-meets-sri-lankan-community-in-the-russian-federation/",
+        "language": "en",
+        "tags": [
+          "foreign affairs",
+          "diaspora",
+          "minister",
+          "community engagement"
+        ],
+        "why_it_matters": "This engagement underscores the government's efforts to maintain ties and address the needs of Sri Lankan citizens living and working abroad."
+      },
+      {
+        "headline": "Rice prices drop below control levels amid bumper harvests",
+        "source": "The Island",
+        "summary": "Rice prices in Sri Lanka have fallen below official controlled levels due to bumper domestic harvests and previous import relaxations. This situation is impacting millers and buyers who hold onto expensive stock.",
+        "link": "http://island.lk/rice-prices-drop-below-control-levels-amid-bumper-harvests/",
+        "language": "en",
+        "tags": [
+          "economy",
+          "rice prices",
+          "agriculture",
+          "harvest"
+        ],
+        "why_it_matters": "Lower rice prices could lead to more affordable food for consumers, though it may present challenges for rice millers and farmers."
+      },
+      {
+        "headline": "Security beefed up for Christmas, New Year celebrations",
+        "source": "Daily Mirror",
+        "summary": "The Police have introduced a special security programme to ensure public safety during the upcoming Christmas and New Year celebrations. Increased security arrangements are planned around churches and other religious places.",
+        "link": "https://www.dailymirror.lk/breaking-news/Security-beefed-up-for-Christmas--New-Year-celebrations/108-357701",
+        "language": "en",
+        "tags": [
+          "security",
+          "holidays",
+          "christmas",
+          "new year"
+        ],
+        "why_it_matters": "Enhanced security measures are in place to ensure the safety of citizens during upcoming religious and festive gatherings."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Violent protests erupt in Tel Aviv against Israel’s new government",
+        "source": "Newswire",
+        "summary": "Thousands of right-wing protesters took to the streets of Tel Aviv, clashing with police and setting fires in opposition to Israel’s new Prime Minister Gadi Eisenkot. Police officers were injured during the violent demonstrations.",
+        "link": "https://www.newswire.lk/2026/12/20/violent-protests-erupt-in-tel-aviv-against-israels-new-government/",
+        "tags": [
+          "israel",
+          "protests",
+          "government",
+          "violence"
+        ],
+        "why_it_matters": "While primarily an internal Israeli affair, significant political instability in any nation can have broader geopolitical ripple effects that might indirectly influence international relations and economic conditions."
+      },
+      {
+        "headline": "India proposes social media curbs, not a ban, for children",
+        "source": "Newswire",
+        "summary": "India’s child rights watchdog has proposed new restrictions on social media platforms and online services used by children. These proposed curbs aim to enhance child protection online without enacting a complete ban.",
+        "link": "https://www.newswire.lk/2026/12/20/india-proposes-social-media-curbs-not-a-ban-for-children/",
+        "tags": [
+          "india",
+          "social media",
+          "child protection",
+          "regulation"
+        ],
+        "why_it_matters": "Any significant changes in internet regulation in a major neighbouring country like India could potentially influence Sri Lanka's approach to online child safety and social media policy."
+      },
+      {
+        "headline": "IND vs SL 3rd ODI: King Kohli, Prince Gill And A Record Chase For The Ages",
+        "source": "Google News - Sri Lanka",
+        "summary": "India secured a victory against Sri Lanka in the 3rd ODI, successfully chasing a record target. Key performances from Virat Kohli and Shubman Gill were instrumental in India's win.",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14b0doakJhVGxoM0hjM2xwYVAtRjR1VGhMS3M0N1MydTRPU3ozcmVJUktJcDBYYnd3UW5pc3ZTV3IyS3l3TE1oekNpSUlMT1lCbFNocVNVZWZDYWh2NUFsT2NsejN1QWJ6MFNLZTRLZ2ljZlRENnNwWFd4NXVhejQ?oc=5",
+        "tags": [
+          "cricket",
+          "odi",
+          "india",
+          "sri lanka",
+          "sports"
+        ],
+        "why_it_matters": "This result impacts the ongoing bilateral cricket series, which is of significant interest to sports fans and the diaspora in Sri Lanka."
+      },
+      {
+        "headline": "Chandra Schaffter: 'As a poor orphan boy, cricket gave me entry into places'",
+        "source": "Google News - Sri Lanka",
+        "summary": "Cricinfo features Chandra Schaffter, reflecting on how cricket provided him opportunities and access throughout his life. The article highlights his journey and the role cricket played.",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEhtQnczNkxVWUFaeE9rX0I5TFV1OGIzT2JRRTF1djlOOXZYazIwRTdpaER4WmFDazYxSnZBNkZTNFFNQzBLc0dqWWkyaHF0ZkYwb1Y1bXEyUjRBSmQ4alNEYUVsU2lpc1gyaDA0Wm90ZjgyQVdrc1dUZ3BEMy1TQjdDc2hXZ092NUxtUWVPekV6OWF6aGhxeDFuektFUWJvdzUtakltVGlBWmlYUjN0WWdXMkU3SlViQnl1aWVEOVF6Y0loeEVXY285NGRmRUhxM09PbC1zRTFwelnSAewBQVVfeXFMUFY1clc2TlFRWDZ4aDhIcHlTRGRJdmlVUWlEZU1id3F6aWZyZ2NVYTJpVXJGTEdtbjdNNWhhMWx5b3FCQnFHV3M0LWtNLUxQSkd1WkI4emYyekpBMWJwWXNLYmt2akFCbkRDWWFoV2tqZ0FHd0xEOFNxOUhsTkkxVm5KbWVZZEs1dndSQjBjN0RnMklPSGtBbTRMN2lCS3RWckJyYjJjZmNOZXhzb3FnR0dxTmFKNF9WY19iVnpzdXVrZmdyWGY5RTlCU2tCd0dsOHhTSmRYTHdRN044VGFkUlF2LVRHeWJxVmFKZ00?oc=5",
+        "tags": [
+          "cricket",
+          "personal story",
+          "cricinfo",
+          "human interest"
+        ],
+        "why_it_matters": "Stories about influential figures in cricket, even if not directly involving Sri Lankan current events, often resonate with Sri Lankan cricket enthusiasts and highlight the sport's global impact."
+      },
+      {
+        "headline": "What a rare parade invite reveals about India-Sri Lanka ties",
+        "source": "Google News - Sri Lanka",
+        "summary": "An article in the South China Morning Post analyzes the significance of a recent parade invitation extended to Sri Lanka by India. It explores what this gesture signifies about the current state of bilateral relations.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmt3dlluOFFHeHd6VTdEeWFUNklUWTh4dmtXeWM0bkhLTGMyMFpCRVlUcGFCNDE0aUlwZnBLZ3YyX0hHSC10WVhLNDJXUlhITzhrdm9uZ2pVT2xYYnVvZnRhRlFicnpBS2p5eUNKVThPZTFyckQyd1lMbjhTWVBUaFU5TVYxaTBuZU1mR2V6cnFfbmNNRzh4bWlraUlKR1pDRWRYOGtzQVhlMWtoUjNwdEJUS0LSAbQBQVVfeXFMTWZBbHFsTWFCblV0N3Vob0V3Q0Q3YXVXN1F2cEVQLVhxMTMyTWlMRXd6X3NfOUdxOUpNQXNlbGhTdDZ2Y0RMWHFNd096Sy1yTndhY0QtUFpCVzA3NlNIek51UkJoWU9CdHZkdDhiSU9nNVhkRWhqekFiT3R0bWFsVVlVVEIyeno0SjJpOGpvN0FYUHZMbTNnc0pOUFhIN1B1NkdMb2t4RlJxRzZPWFczWnBtaklI?oc=5",
+        "tags": [
+          "india",
+          "sri lanka",
+          "bilateral relations",
+          "diplomacy",
+          "geopolitics"
+        ],
+        "why_it_matters": "Understanding the nuances of India-Sri Lanka relations is crucial for Sri Lankans as India is a major regional power and key economic partner."
+      }
+    ]
+  }
+}

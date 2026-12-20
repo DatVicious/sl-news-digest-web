@@ -1,199 +1,178 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "edition": "evening",
-  "generated_at": "2026-12-19T06:52:19.305942+00:00",
+  "generated_at": "2026-12-20T06:59:33.812023+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "President holds talks with GMOA on doctors’ allowances, salaries and professional concerns",
+        "headline": "Heavy rainfall expected in several areas as low-pressure system nears Sri Lanka",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake met with the Government Medical Officers’ Association (GMOA) to discuss critical issues affecting doctors and the medical sector. The discussions focused on allowances, salaries, and other professional concerns."
+        "summary": "Heavy rainfall exceeding 100mm is expected in several parts of Sri Lanka as a low-pressure area in the southwest Bay of Bengal moves westward, parallel to the island’s southern coast. The Department of Meteorology has issued an amber warning for heavy rain affecting 14 districts and a red alert over the low-pressure area, warning it is expected to intensify within 24 hours."
       },
       {
-        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+        "headline": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
         "source": "Daily Mirror",
-        "summary": "The Sri Lanka Navy has apprehended a local fishing trawler suspected of involvement in drug smuggling during an operation in the southern seas. The vessel was seized near Dondra following a search."
+        "summary": "The Sri Lanka Coast Guard has seized an Indian fishing vessel carrying more than two metric tonnes of beedi leaves during a patrol off the Chilaw coast. In a separate incident, the Navy seized a local multi-day fishing trawler suspected of smuggling narcotics off Dondra."
       },
       {
-        "headline": "Heavy rain warning: Low-pressure area remains southeast of Sri Lanka",
+        "headline": "Violent protests erupt in Tel Aviv against Israel’s new government",
         "source": "Newswire",
-        "summary": "The Department of Meteorology has issued a Yellow advisory for heavy rainfall as a low-pressure area persists southeast of Sri Lanka. Several parts of the island are expected to experience significant rainfall."
+        "summary": "Thousands of right-wing protesters took to the streets of Tel Aviv, clashing with police and setting fires in opposition to Israel’s new Prime Minister Gadi Eisenkot. Police officers were injured during the violent demonstrations."
       }
     ],
     "local": [
       {
-        "headline": "Heavy rain warning: Low-pressure area remains southeast of Sri Lanka",
-        "source": "Newswire",
-        "summary": "The Department of Meteorology has issued a Yellow advisory for heavy rainfall in several parts of the country due to a low-pressure area located southeast of Sri Lanka. Residents are advised to be cautious.",
-        "link": "https://www.newswire.lk/2026/12/19/heavy-rain-warning-low-pressure-area-remains-southeast-of-sri-lanka/",
+        "headline": "Heavy rainfall expected in several areas as low-pressure system nears Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "Heavy rainfall exceeding 100mm is expected in several parts of Sri Lanka as a low-pressure area in the southwest Bay of Bengal moves westward, parallel to the island’s southern coast. The Department of Meteorology has issued an amber warning for heavy rain affecting 14 districts and a red alert over the low-pressure area, warning it is expected to intensify within 24 hours.",
+        "link": "https://www.dailymirror.lk/breaking-news/Heavy-rainfall-expected-in-several-areas-as-low-pressure-system-nears-Sri-Lanka/108-357717",
         "language": "en",
         "tags": [
           "weather",
+          "low pressure",
           "heavy rain",
-          "low pressure area",
-          "warning"
+          "meteorology"
         ],
-        "why_it_matters": "Residents should prepare for potential disruptions due to heavy rainfall, including flash floods and travel difficulties."
+        "why_it_matters": "Residents in affected districts should prepare for potential flooding and take necessary precautions due to anticipated heavy rainfall."
       },
       {
-        "headline": "Filled reservoirs set off tremors in upcountry - Geologist",
+        "headline": "Indian fishing boat seized with over two tonnes of beedi leaves off Chilaw",
         "source": "Daily Mirror",
-        "summary": "A geologist from the University of Peradeniya has linked recent tremors in Hali-Ela to the water levels in major reservoirs like Victoria. The filling of these reservoirs is suggested to be the cause of the seismic activity.",
-        "link": "https://www.dailymirror.lk/breaking-news/Filled-reservoirs-set-off-tremors-in-upcountry---Geologist/108-357633",
+        "summary": "The Sri Lanka Coast Guard has seized an Indian fishing vessel carrying more than two metric tonnes of beedi leaves during a patrol off the Chilaw coast. In a separate incident, the Navy seized a local multi-day fishing trawler suspected of smuggling narcotics off Dondra.",
+        "link": "https://www.dailymirror.lk/breaking-news/Indian-fishing-boat-seized-with-over-two-tonnes-of-beedi-leaves-off-Chilaw/108-357716",
         "language": "en",
         "tags": [
-          "geology",
-          "tremors",
-          "reservoirs",
-          "upcountry"
+          "coast guard",
+          "seizure",
+          "beedi leaves",
+          "smuggling"
         ],
-        "why_it_matters": "Increased seismic activity, even minor, can raise concerns about dam safety and infrastructure integrity for communities living near large reservoirs."
+        "why_it_matters": "This incident highlights ongoing efforts to curb illegal smuggling activities that could impact local communities and revenue."
       },
       {
-        "headline": "President holds talks with GMOA on doctors’ allowances, salaries and professional concerns",
+        "headline": "Police identify parking lots to ease Colombo traffic",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake met with the Government Medical Officers’ Association (GMOA) to discuss critical issues affecting doctors and the medical sector. The discussions focused on allowances, salaries, and other professional concerns.",
-        "link": "https://www.dailymirror.lk/breaking-news/President-holds-talks-with-GMOA-on-doctors’-allowances--salaries-and-professional-concerns/108-357647",
+        "summary": "Sri Lanka Police have identified several major parking facilities in Colombo and urged motorists visiting the city to use them to ease traffic congestion. This initiative aims to manage the increasing number of vehicles entering Colombo daily.",
+        "link": "https://www.dailymirror.lk/breaking-news/Police-identify-parking-lots-to-ease-Colombo-traffic/108-357720",
         "language": "en",
         "tags": [
-          "government",
-          "doctors",
-          "GMOA",
-          "salaries",
-          "allowances"
+          "traffic",
+          "colombo",
+          "parking",
+          "congestion management"
         ],
-        "why_it_matters": "Discussions regarding doctors' allowances and salaries directly impact healthcare professionals, potentially affecting the quality and availability of medical services for the public."
+        "why_it_matters": "The identified parking facilities may offer drivers a more convenient and structured way to park in Colombo, potentially reducing travel time and frustration."
       },
       {
-        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
-        "source": "Daily Mirror",
-        "summary": "The Sri Lanka Navy has apprehended a local multi-day fishing trawler suspected of drug smuggling during a search operation in the southern seas off Dondra. The seizure is part of ongoing efforts to combat narcotics trafficking.",
-        "link": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
+        "headline": "Minister Herath meets Sri Lankan community in the Russian Federation",
+        "source": "The Island",
+        "summary": "Minister of Foreign Affairs, Foreign Employment and Tourism, Vijitha Herath, met with Sri Lankans in Russia, including students, professionals, businesspeople, and workers. The event was organized by the Sri Lankan Embassy in Russia to engage with the expatriate community.",
+        "link": "http://island.lk/minister-herath-meets-sri-lankan-community-in-the-russian-federation/",
         "language": "en",
         "tags": [
-          "crime",
-          "drugs",
-          "navy",
-          "smuggling",
-          "southern seas"
+          "foreign affairs",
+          "diaspora",
+          "minister",
+          "community engagement"
         ],
-        "why_it_matters": "Successful interdiction of drug smuggling operations can help reduce the availability of illicit substances within the country, contributing to public safety."
+        "why_it_matters": "This engagement underscores the government's efforts to maintain ties and address the needs of Sri Lankan citizens living and working abroad."
       },
       {
-        "headline": "Ganemulla Sanjeewa’s close associate ’SF Jagath’ brought to Sri Lanka from Dubai",
-        "source": "Daily Mirror",
-        "summary": "Maligaspe Koralage Jagath Dushyantha, known as 'SF Jagath' and a close associate of underworld figure Ganemulla Sanjeewa, has been extradited to Sri Lanka from Dubai. He was arrested in Dubai prior to his repatriation.",
-        "link": "https://www.dailymirror.lk/breaking-news/Ganemulla-Sanjeewa’s-close-associate-’SF-Jagath’-brought-to-Sri-Lanka-from-Dubai/108-357646",
+        "headline": "Rice prices drop below control levels amid bumper harvests",
+        "source": "The Island",
+        "summary": "Rice prices in Sri Lanka have fallen below official controlled levels due to bumper domestic harvests and previous import relaxations. This situation is impacting millers and buyers who hold onto expensive stock.",
+        "link": "http://island.lk/rice-prices-drop-below-control-levels-amid-bumper-harvests/",
         "language": "en",
         "tags": [
-          "crime",
-          "underworld",
-          "extradition",
-          "Dubai",
-          "arrest"
+          "economy",
+          "rice prices",
+          "agriculture",
+          "harvest"
         ],
-        "why_it_matters": "The return of individuals linked to organized crime can aid law enforcement in dismantling criminal networks and improving national security."
+        "why_it_matters": "Lower rice prices could lead to more affordable food for consumers, though it may present challenges for rice millers and farmers."
       },
       {
-        "headline": "Diana Gamage gets one-year rigorous imprisonment",
+        "headline": "Security beefed up for Christmas, New Year celebrations",
         "source": "Daily Mirror",
-        "summary": "Former State Minister Diana Gamage has been sentenced to one year of rigorous imprisonment by the Colombo High Court after admitting guilt to charges related to overstaying in Sri Lanka without a valid visa. The court found her guilty of using forged documents to obtain a National Identity Card.",
-        "link": "https://www.dailymirror.lk/breaking-news/Diana-Gamage-gets-one-year-rigorous-imprisonment/108-357563",
+        "summary": "The Police have introduced a special security programme to ensure public safety during the upcoming Christmas and New Year celebrations. Increased security arrangements are planned around churches and other religious places.",
+        "link": "https://www.dailymirror.lk/breaking-news/Security-beefed-up-for-Christmas--New-Year-celebrations/108-357701",
         "language": "en",
         "tags": [
-          "crime",
-          "sentencing",
-          "forgery",
-          "visa violations",
-          "former minister"
+          "security",
+          "holidays",
+          "christmas",
+          "new year"
         ],
-        "why_it_matters": "Legal proceedings and sentencing for individuals, regardless of their former status, reinforce the rule of law and can deter similar offenses."
+        "why_it_matters": "Enhanced security measures are in place to ensure the safety of citizens during upcoming religious and festive gatherings."
       }
     ],
     "international": [
       {
-        "headline": "China, Sri Lanka agree to strengthen maritime ties",
-        "source": "Reuters",
-        "summary": "China and Sri Lanka have agreed to enhance their cooperation in maritime affairs. This agreement aims to bolster the strategic partnership between the two nations in the Indian Ocean region.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5",
-        "tags": [
-          "maritime",
-          "china",
-          "sri lanka",
-          "ties",
-          "cooperation"
-        ],
-        "why_it_matters": "Strengthened maritime ties with China can influence regional security dynamics and trade routes crucial for Sri Lanka's economic interests and strategic positioning."
-      },
-      {
-        "headline": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade",
-        "source": "Daily Mirror",
-        "summary": "The United States has imposed new sanctions on Iran, focusing on its petroleum and petrochemical products trade. The State Department announced the measures on Friday, indicating a continued effort to pressure Tehran's economy.",
-        "link": "https://www.dailymirror.lk/breaking-news/US-issues-Iran-related-sanctions-targeting-petroleum-and-petrochemical-products-trade/108-357648",
-        "tags": [
-          "sanctions",
-          "iran",
-          "us",
-          "oil trade",
-          "petrochemicals"
-        ],
-        "why_it_matters": "Global oil and petrochemical market fluctuations influenced by such sanctions can affect fuel prices and energy security for Sri Lanka, a net energy importer."
-      },
-      {
-        "headline": "In Sri Lanka, humans and elephants are locked in a deadly stand-off",
-        "source": "South China Morning Post",
-        "summary": "A report highlights the escalating conflict between humans and elephants in Sri Lanka, leading to a deadly stand-off. This situation underscores the challenges of wildlife conservation amidst human encroachment and development.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQWRpaS1zLXZneDUyOTBYRlZKRWJIZXQydGw1OV9NN2JEbTQ5YU53Y0tUTUxCc3p1Q2k2b2Jkc3BqNHhTTzUtZEVFX1lYdm1DNDEzMGpkT2hpU3BWa2VnazhQRFdPNG5XTzBGYldTTDNSOEZzQU9DT09acXoxVG41UnNMLU5zNEs4d25pTlZtSWNvSU5qX2pSQlVR?oc=5",
-        "tags": [
-          "wildlife",
-          "elephants",
-          "human-wildlife conflict",
-          "conservation",
-          "sri lanka"
-        ],
-        "why_it_matters": "The ongoing human-elephant conflict in Sri Lanka impacts local communities through crop damage and safety concerns, and international attention can foster support for conservation efforts."
-      },
-      {
-        "headline": "Ukraine attacks bridge connecting Crimea",
-        "source": "Tamil Mirror",
-        "summary": "Ukraine has reportedly launched an attack on the bridge connecting Russia to occupied Crimea. This action escalates the ongoing conflict and targets a key strategic link.",
-        "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/கிரிமியாவை-இணைக்கின்ற-பாலம்-மீது-உக்ரைன்-தாக்குதல்/50-386457",
-        "tags": [
-          "ukraine",
-          "russia",
-          "crimea",
-          "bridge attack",
-          "conflict"
-        ],
-        "why_it_matters": "Geopolitical events in major global conflicts can lead to indirect economic impacts, such as fluctuations in commodity prices and global supply chain disruptions, affecting Sri Lanka."
-      },
-      {
-        "headline": "Red Notice suspect linked to multiple shootings brought back from Dubai",
+        "headline": "Violent protests erupt in Tel Aviv against Israel’s new government",
         "source": "Newswire",
-        "summary": "An individual sought under a Red Notice for involvement in multiple shootings has been repatriated to Sri Lanka from Dubai. This return is part of international law enforcement cooperation against organized crime.",
-        "link": "https://www.newswire.lk/2026/12/19/red-notice-suspect-linked-to-multiple-shootings-brought-back-from-dubai/",
+        "summary": "Thousands of right-wing protesters took to the streets of Tel Aviv, clashing with police and setting fires in opposition to Israel’s new Prime Minister Gadi Eisenkot. Police officers were injured during the violent demonstrations.",
+        "link": "https://www.newswire.lk/2026/12/20/violent-protests-erupt-in-tel-aviv-against-israels-new-government/",
         "tags": [
-          "crime",
-          "red notice",
-          "extradition",
-          "dubai",
-          "shootings"
+          "israel",
+          "protests",
+          "government",
+          "violence"
         ],
-        "why_it_matters": "International cooperation in apprehending and repatriating criminals can contribute to a safer Sri Lankan society by removing individuals involved in serious offenses."
+        "why_it_matters": "While primarily an internal Israeli affair, significant political instability in any nation can have broader geopolitical ripple effects that might indirectly influence international relations and economic conditions."
       },
       {
-        "headline": "Rain spoils Australia’s party after Litchfield, Voll cash in",
-        "source": "The Island",
-        "summary": "A cricket match between Australia and Sri Lanka in Dambulla was disrupted by rain, preventing Australia from securing an early series victory. Rain curtailed Australia's innings and the subsequent chase by Sri Lanka.",
-        "link": "http://island.lk/rain-spoils-australias-party-after-litchfield-voll-cash-in/",
+        "headline": "India proposes social media curbs, not a ban, for children",
+        "source": "Newswire",
+        "summary": "India’s child rights watchdog has proposed new restrictions on social media platforms and online services used by children. These proposed curbs aim to enhance child protection online without enacting a complete ban.",
+        "link": "https://www.newswire.lk/2026/12/20/india-proposes-social-media-curbs-not-a-ban-for-children/",
         "tags": [
-          "sports",
-          "cricket",
-          "australia",
-          "sri lanka",
-          "rain delay"
+          "india",
+          "social media",
+          "child protection",
+          "regulation"
         ],
-        "why_it_matters": "International sporting events involving Sri Lankan athletes garner national interest and can affect the country's international sports standing and potential tourism revenue."
+        "why_it_matters": "Any significant changes in internet regulation in a major neighbouring country like India could potentially influence Sri Lanka's approach to online child safety and social media policy."
+      },
+      {
+        "headline": "IND vs SL 3rd ODI: King Kohli, Prince Gill And A Record Chase For The Ages",
+        "source": "Google News - Sri Lanka",
+        "summary": "India secured a victory against Sri Lanka in the 3rd ODI, successfully chasing a record target. Key performances from Virat Kohli and Shubman Gill were instrumental in India's win.",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14b0doakJhVGxoM0hjM2xwYVAtRjR1VGhMS3M0N1MydTRPU3ozcmVJUktJcDBYYnd3UW5pc3ZTV3IyS3l3TE1oekNpSUlMT1lCbFNocVNVZWZDYWh2NUFsT2NsejN1QWJ6MFNLZTRLZ2ljZlRENnNwWFd4NXVhejQ?oc=5",
+        "tags": [
+          "cricket",
+          "odi",
+          "india",
+          "sri lanka",
+          "sports"
+        ],
+        "why_it_matters": "This result impacts the ongoing bilateral cricket series, which is of significant interest to sports fans and the diaspora in Sri Lanka."
+      },
+      {
+        "headline": "Chandra Schaffter: 'As a poor orphan boy, cricket gave me entry into places'",
+        "source": "Google News - Sri Lanka",
+        "summary": "Cricinfo features Chandra Schaffter, reflecting on how cricket provided him opportunities and access throughout his life. The article highlights his journey and the role cricket played.",
+        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEhtQnczNkxVWUFaeE9rX0I5TFV1OGIzT2JRRTF1djlOOXZYazIwRTdpaER4WmFDazYxSnZBNkZTNFFNQzBLc0dqWWkyaHF0ZkYwb1Y1bXEyUjRBSmQ4alNEYUVsU2lpc1gyaDA0Wm90ZjgyQVdrc1dUZ3BEMy1TQjdDc2hXZ092NUxtUWVPekV6OWF6aGhxeDFuektFUWJvdzUtakltVGlBWmlYUjN0WWdXMkU3SlViQnl1aWVEOVF6Y0loeEVXY285NGRmRUhxM09PbC1zRTFwelnSAewBQVVfeXFMUFY1clc2TlFRWDZ4aDhIcHlTRGRJdmlVUWlEZU1id3F6aWZyZ2NVYTJpVXJGTEdtbjdNNWhhMWx5b3FCQnFHV3M0LWtNLUxQSkd1WkI4emYyekpBMWJwWXNLYmt2akFCbkRDWWFoV2tqZ0FHd0xEOFNxOUhsTkkxVm5KbWVZZEs1dndSQjBjN0RnMklPSGtBbTRMN2lCS3RWckJyYjJjZmNOZXhzb3FnR0dxTmFKNF9WY19iVnpzdXVrZmdyWGY5RTlCU2tCd0dsOHhTSmRYTHdRN044VGFkUlF2LVRHeWJxVmFKZ00?oc=5",
+        "tags": [
+          "cricket",
+          "personal story",
+          "cricinfo",
+          "human interest"
+        ],
+        "why_it_matters": "Stories about influential figures in cricket, even if not directly involving Sri Lankan current events, often resonate with Sri Lankan cricket enthusiasts and highlight the sport's global impact."
+      },
+      {
+        "headline": "What a rare parade invite reveals about India-Sri Lanka ties",
+        "source": "Google News - Sri Lanka",
+        "summary": "An article in the South China Morning Post analyzes the significance of a recent parade invitation extended to Sri Lanka by India. It explores what this gesture signifies about the current state of bilateral relations.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmt3dlluOFFHeHd6VTdEeWFUNklUWTh4dmtXeWM0bkhLTGMyMFpCRVlUcGFCNDE0aUlwZnBLZ3YyX0hHSC10WVhLNDJXUlhITzhrdm9uZ2pVT2xYYnVvZnRhRlFicnpBS2p5eUNKVThPZTFyckQyd1lMbjhTWVBUaFU5TVYxaTBuZU1mR2V6cnFfbmNNRzh4bWlraUlKR1pDRWRYOGtzQVhlMWtoUjNwdEJUS0LSAbQBQVVfeXFMTWZBbHFsTWFCblV0N3Vob0V3Q0Q3YXVXN1F2cEVQLVhxMTMyTWlMRXd6X3NfOUdxOUpNQXNlbGhTdDZ2Y0RMWHFNd096Sy1yTndhY0QtUFpCVzA3NlNIek51UkJoWU9CdHZkdDhiSU9nNVhkRWhqekFiT3R0bWFsVVlVVEIyeno0SjJpOGpvN0FYUHZMbTNnc0pOUFhIN1B1NkdMb2t4RlJxRzZPWFczWnBtaklI?oc=5",
+        "tags": [
+          "india",
+          "sri lanka",
+          "bilateral relations",
+          "diplomacy",
+          "geopolitics"
+        ],
+        "why_it_matters": "Understanding the nuances of India-Sri Lanka relations is crucial for Sri Lankans as India is a major regional power and key economic partner."
       }
     ]
   }

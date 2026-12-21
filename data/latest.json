@@ -1,189 +1,158 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "edition": "evening",
-  "generated_at": "2026-12-20T17:28:17.497027+00:00",
+  "generated_at": "2026-12-21T07:47:04.271870+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Army Lieutenant Colonel detained for 72 hours over Easter Sunday attacks",
+        "headline": "Low-pressure system brings more rain to several provinces",
         "source": "Daily Mirror",
-        "summary": "The Criminal Investigation Department (CID) has obtained a 72-hour detention order to question an Army Lieutenant Colonel regarding alleged involvement in the 2019 Easter Sunday terrorist attacks. This development signals ongoing investigations into the perpetrators of the attacks."
+        "summary": "A low-pressure area over the Southwest Bay of Bengal is bringing cloudy skies and further showers to most parts of Sri Lanka. The Meteorology Department confirmed the system is located approximately 550 kilometres southeast of Hambantota."
       },
       {
-        "headline": "Heavy showers above 100 mm are likely at some places in the Uva and Southern provinces",
-        "source": "The Island",
-        "summary": "The Department of Meteorology has forecast heavy showers exceeding 100 mm in several provinces, including Uva and the South, due to a low-pressure area over the Bay of Bengal. This weather system is expected to move closer to Sri Lanka, potentially causing significant rainfall and related disruptions."
+        "headline": "British woman who documented ’Aragalaya’ to return home after four years in hiding",
+        "source": "Daily Mirror",
+        "summary": "A British woman who documented the 2022 anti-government protests and lived in hiding for four years will be allowed to return home. Justice Minister Harshana Nanayakkara intervened, promising safe passage without imprisonment."
       },
       {
-        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
-        "source": "Daily Mirror",
-        "summary": "The Sri Lanka Navy apprehended a local fishing trawler suspected of drug smuggling during a search operation in the southern seas near Dondra. This operation highlights ongoing efforts to combat illicit activities at sea."
+        "headline": "Cash-strapped Sri Lanka wants Russian fuel, not Russian rhetoric",
+        "source": "Yahoo / Google News",
+        "summary": "Sri Lanka is seeking fuel from Russia to address its ongoing energy needs. The country is reportedly prioritising securing essential resources over engaging in political discussions with Russia."
       }
     ],
     "local": [
       {
-        "headline": "CAA conducts over 2,300 festive season raids",
+        "headline": "Low-pressure system brings more rain to several provinces",
         "source": "Daily Mirror",
-        "summary": "The Consumer Affairs Authority (CAA) carried out 2,310 raids across Sri Lanka as part of its festive season inspection programme. These operations, conducted between November 23 and December 19, identified 1,777 violations of consumer protection laws.",
-        "link": "https://www.dailymirror.lk/breaking-news/CAA-conducts-over-2-300-festive-season-raids/108-357727",
-        "language": "en",
-        "tags": [
-          "consumer affairs",
-          "festive season",
-          "raids",
-          "violations"
-        ],
-        "why_it_matters": "These raids aim to ensure fair pricing and product quality during the festive season, directly impacting consumers' ability to purchase goods without being overcharged or sold substandard products."
-      },
-      {
-        "headline": "Army Lieutenant Colonel detained for 72 hours over Easter Sunday attacks",
-        "source": "Daily Mirror",
-        "summary": "The Criminal Investigation Department (CID) has obtained a 72-hour detention order to question an Army Lieutenant Colonel regarding alleged involvement in the 2019 Easter Sunday terrorist attacks. This development signals ongoing investigations into the perpetrators of the attacks.",
-        "link": "https://www.dailymirror.lk/breaking-news/Army-Lieutenant-Colonel-detained-for-72-hours-over-Easter-Sunday-attacks/108-357726",
-        "language": "en",
-        "tags": [
-          "easter sunday attacks",
-          "investigation",
-          "detention",
-          "national security"
-        ],
-        "why_it_matters": "Continued investigation into the Easter Sunday attacks is crucial for justice and national security, offering a sense of closure and preventing future acts of terrorism."
-      },
-      {
-        "headline": "Coal procurement probe commission gets one-month extension",
-        "source": "Daily Mirror",
-        "summary": "The Special Presidential Commission of Inquiry investigating coal procurement and alleged irregularities at the Lanka Coal Company (LCC) has been granted a one-month extension. Its term will now continue until January 16, 2027.",
-        "link": "https://www.dailymirror.lk/breaking-news/Coal-procurement-probe-commission-gets-one-month-extension/108-357725",
-        "language": "en",
-        "tags": [
-          "coal procurement",
-          "corruption probe",
-          "government inquiry",
-          "energy"
-        ],
-        "why_it_matters": "The extended investigation into coal procurement is vital for ensuring transparency and accountability in the energy sector, potentially leading to reforms that could stabilize energy costs for Sri Lankans."
-      },
-      {
-        "headline": "Heavy showers above 100 mm are likely at some places in the Uva and Southern provinces",
-        "source": "The Island",
-        "summary": "The Department of Meteorology has forecast heavy showers exceeding 100 mm in several provinces, including Uva and the South, due to a low-pressure area over the Bay of Bengal. This weather system is expected to move closer to Sri Lanka, potentially causing significant rainfall and related disruptions.",
-        "link": "http://island.lk/heavy-showers-above-100-mm-are-likely-at-some-places-in-the-uva-and-southern-provinces-and-in-batticaloa-ampara-polonnaruwa-nuwara-eliya-and-matale-districts/",
+        "summary": "A low-pressure area over the Southwest Bay of Bengal is bringing cloudy skies and further showers to most parts of Sri Lanka. The Meteorology Department confirmed the system is located approximately 550 kilometres southeast of Hambantota.",
+        "link": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-brings-more-rain-to-several-provinces/108-357753",
         "language": "en",
         "tags": [
           "weather",
-          "heavy rain",
-          "disaster preparedness",
-          "southern province"
+          "rain",
+          "low-pressure",
+          "meteorology"
         ],
-        "why_it_matters": "Imminent heavy rainfall could lead to localized flooding and transport disruptions, requiring residents in affected areas to take necessary precautions for their safety and property."
+        "why_it_matters": "Increased rainfall can affect daily commutes, agricultural activities, and the risk of localized flooding for residents."
       },
       {
-        "headline": "Rice prices drop below control levels amid bumper harvests",
-        "source": "The Island",
-        "summary": "Rice prices in Sri Lanka have fallen below official control levels following significant domestic harvests and previous import relaxations. This has reportedly squeezed millers and buyers holding expensive stock, according to officials at a parliament panel meeting.",
-        "link": "http://island.lk/rice-prices-drop-below-control-levels-amid-bumper-harvests/",
-        "language": "en",
-        "tags": [
-          "rice prices",
-          "agriculture",
-          "economy",
-          "food security"
-        ],
-        "why_it_matters": "Falling rice prices indicate a more affordable staple food for households, contributing positively to household budgets and food security across the country."
-      },
-      {
-        "headline": "Navy seizes fishing trawler suspected of drug smuggling off Dondra",
+        "headline": "British woman who documented ’Aragalaya’ to return home after four years in hiding",
         "source": "Daily Mirror",
-        "summary": "The Sri Lanka Navy apprehended a local multi-day fishing trawler suspected of drug smuggling during a search operation in the southern seas off Dondra. This operation highlights ongoing efforts to combat illicit activities at sea.",
-        "link": "https://www.dailymirror.lk/breaking-news/Navy-seizes-fishing-trawler-suspected-of-drug-smuggling-off-Dondra/108-357644",
+        "summary": "A British woman who documented the 2022 anti-government protests and lived in hiding for four years will be allowed to return home. Justice Minister Harshana Nanayakkara intervened, promising safe passage without imprisonment.",
+        "link": "https://www.dailymirror.lk/international/British-woman-who-documented-’Aragalaya’-to-return-home-after-four-years-in-hiding/107-357744",
         "language": "en",
         "tags": [
-          "drug smuggling",
-          "navy operation",
-          "maritime security",
-          "crime"
+          "aragalaya",
+          "protests",
+          "human rights",
+          "justice",
+          "foreign national"
         ],
-        "why_it_matters": "Interdiction of drug smuggling operations contributes to national security and public safety by disrupting the flow of illicit substances into the country."
+        "why_it_matters": "This signifies a potential shift in the handling of cases related to past protests, impacting the perception of justice and safety for foreign nationals involved in domestic affairs."
+      },
+      {
+        "headline": "Army officer arrested over alleged arms supply to NTJ terrorists",
+        "source": "The Island",
+        "summary": "The CID is investigating a Lieutenant Colonel arrested for allegedly supplying weapons to the National Thowheed Jamaath (NTJ), the group responsible for the 2019 Easter Sunday attacks. The probe is expanding to cover associates and contacts.",
+        "link": "http://island.lk/army-officer-arrested-over-alleged-arms-supply-to-ntj-terrorists/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "terrorism",
+          "Easter attacks",
+          "investigation",
+          "military"
+        ],
+        "why_it_matters": "This investigation into potential links between military personnel and terrorist groups raises national security concerns and could impact public trust in law enforcement and defense institutions."
+      },
+      {
+        "headline": "9 injured after private bus veers off road in Maskeliya",
+        "source": "Newswire",
+        "summary": "Nine people were injured and hospitalized following an accident where a private bus veered off the road on the Maskeliya–Hatton main road. The injured have been admitted to the Maskeliya Divisional Hospital.",
+        "link": "https://www.newswire.lk/2026/12/21/9-injured-after-private-bus-veers-off-road-in-maskeliya/",
+        "language": "en",
+        "tags": [
+          "accident",
+          "bus crash",
+          "injuries",
+          "public transport",
+          "Maskeliya"
+        ],
+        "why_it_matters": "Road safety and the reliability of public transport are directly impacted, with potential implications for travel and public services."
+      },
+      {
+        "headline": "China, India, South Korea, Japan eye Colombo electric rail project",
+        "source": "Daily Mirror",
+        "summary": "Thirty-five companies from countries including India, China, South Korea, and Japan have expressed interest in the Colombo electric rail project. This signifies significant international interest in developing Sri Lanka's public transportation infrastructure.",
+        "link": "https://www.dailymirror.lk/breaking-news/China--India--South-Korea--Japan-eye-Colombo-electric-rail-project/108-357739",
+        "language": "en",
+        "tags": [
+          "infrastructure",
+          "transport",
+          "railway",
+          "investment",
+          "Colombo"
+        ],
+        "why_it_matters": "This development could lead to improved public transport in Colombo, potentially reducing congestion and travel times for residents."
+      },
+      {
+        "headline": "‘Angoda Bawantha’ arrested with heroin worth Rs. 4 million",
+        "source": "The Island",
+        "summary": "A man identified as ‘Angoda Bawantha’, allegedly linked to a drug trafficking network, has been arrested with 205 grams of heroin valued at approximately Rs. 4 million in Nugegoda. The arrest was made by the Nugegoda Divisional Narcotics Unit.",
+        "link": "http://island.lk/angoda-bawantha-arrested-with-heroin-worth-rs-4-million/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "drugs",
+          "heroin",
+          "narcotics",
+          "arrest"
+        ],
+        "why_it_matters": "Combating drug trafficking is crucial for public safety and reducing the impact of illicit substances on communities."
       }
     ],
     "international": [
       {
-        "headline": "Iran bans sale of GTA 6 over violence and nudity",
-        "source": "Daily Mirror",
-        "summary": "Iran has prohibited the sale and distribution of Grand Theft Auto VI (GTA 6) due to its content featuring violence and nudity. The country's gaming regulator announced the ban, citing concerns over the game's mature themes.",
-        "link": "https://www.dailymirror.lk/international/Iran-bans-sale-of-GTA-6-over-violence-and-nudity/107-357729",
+        "headline": "Cash-strapped Sri Lanka wants Russian fuel, not Russian rhetoric",
+        "source": "Yahoo / Google News",
+        "summary": "Cash-strapped Sri Lanka is seeking fuel from Russia, prioritizing the acquisition of essential energy resources over engaging in political rhetoric. This move highlights the country's efforts to secure energy supplies amidst its economic challenges.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTEpDdWFIR2xsRFVhNUFCQ1oxR3ppbFQyREZuaHRVdlhsd2w4Wng3a19MSHhNMEhndm1YWWhPa1JnbUhydTFZMXJiS2RiQ0QxZmpzWTZXaHlEYUpaQ2FaX0VZUmwwaktVZW5aOUx1enFYelJkYW5CQXZxSGlTYnh4a00xQTJWZnhrZ3Z1OVJPYw?oc=5",
         "tags": [
-          "gaming",
-          "censorship",
-          "iran",
-          "video games"
+          "energy",
+          "fuel",
+          "Russia",
+          "economy",
+          "Sri Lanka"
         ],
-        "why_it_matters": "This ban in Iran highlights global trends in content regulation, which can influence the availability and marketing of digital entertainment products worldwide, including those potentially accessible to Sri Lankans."
+        "why_it_matters": "Access to affordable fuel is critical for Sri Lanka's economic stability, impacting transportation costs, electricity generation, and the availability of goods."
       },
       {
-        "headline": "Jordan executes three men for deadly church attack",
-        "source": "Daily Mirror",
-        "summary": "Jordan has executed three men convicted in connection with a deadly church attack that occurred in October. The country's communications minister confirmed the executions, bringing legal proceedings for the attack to a close.",
-        "link": "https://www.dailymirror.lk/international/Jordan-executes-three-men-for-deadly-church-attack/107-357724",
+        "headline": "What a rare parade invite reveals about India-Sri Lanka ties",
+        "source": "South China Morning Post / Google News",
+        "summary": "A recent invitation for Sri Lanka to participate in a rare Indian parade is being analyzed for its implications on the bilateral relationship between the two South Asian nations. This gesture suggests a strengthening of diplomatic and strategic ties.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmt3dlluOFFHeHd6VTdEeWFUNklUWTh4dmtXeWM0bkhLTGMyMFpCRVlUcGFCNDE0aUlwZnBLZ3YyX0hHSC10WVhLNDJXUlhITzhrdm9uZ2pVT2xYYnVvZnRhRlFicnpBS2p5eUNKVThPZTFyckQyd1lMbjhTWVBUaFU5TVYxaTBuZU1mR2V6cnFfbmNNRzh4bWlraUlKR1pDRWRYOGtzQVhlMWtoUjNwdEJUS0LSAbQBQVVfeXFMTWZBbHFsTWFCblV0N3Vob0V3Q0Q3YXVXN1F2cEVQLVhxMTMyTWlMRXd6X3NfOUdxOUpNQXNlbGhTdDZ2Y0RMWHFNd096Sy1yTndhY0QtUFpCVzA3NlNIek51UkJoWU9CdHZkdDhiSU9nNVhkRWhqekFiT3R0bWFsVVlVVEIyeno0SjJpOGpvN0FYUHZMbTNnc0pOUFhIN1B1NkdMb2t4RlJxRzZPWFczWnBtaklI?oc=5",
         "tags": [
-          "jordan",
-          "execution",
-          "terrorism",
-          "justice"
+          "diplomacy",
+          "India",
+          "Sri Lanka",
+          "geopolitics",
+          "relations"
         ],
-        "why_it_matters": "The execution of individuals convicted of terrorism in Jordan signifies a firm stance against extremism, which could indirectly contribute to a more stable global environment, impacting international relations and security concerns relevant to Sri Lanka."
+        "why_it_matters": "Strengthened India-Sri Lanka relations can lead to increased economic cooperation, potential investments, and regional stability, indirectly benefiting Sri Lankan citizens and diaspora."
       },
       {
-        "headline": "IND vs SL, 1st ODI, Sri Lanka tour of India, 2026 - Scorecard - Cricbuzz",
-        "source": "Google News - Sri Lanka",
-        "summary": "India secured a victory in the first One Day International (ODI) match of the 2026 series against Sri Lanka. The scorecard details the performance of both teams in this opening fixture of the tour.",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPLXVLTmhpZjNBdnd2RzIxX3pMbkZRSmVsNUpJaWRCZjNVZ2ZST0N4U2gzZUoyNU1rY2pWRWt2eDVRM1BwbWNKNTZ5TTZwWFFzazFJeG81ZG9JQm9HbnN0bUV1Xy00QUJQNEd6dEV5SEdXUjFQbV9qeE5nbDdlMk5jdzlFR0MxVGJUYWpLU2JOM3dWdzZFR21lZ0lGMFFHVkVvTUZv?oc=5",
+        "headline": "Sri Lanka Cricket Plans Strict New Rules After IPL Stars Switch To Pakistan Super League",
+        "source": "NDTV Sports / Google News",
+        "summary": "Sri Lanka Cricket is reportedly implementing stringent new regulations following concerns over top players opting for the Pakistan Super League over domestic tournaments. These measures aim to retain talent and ensure the competitiveness of local cricket.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VPamZnTUdRNWcyMUI3MlcyU2tGclJzUm43cUxITXF3bTlEdHhpOWpUelBwOTNtMnVMQThqdFd2SFd6QzdmeFV5ajFQR3UyYk9OblhEdTVRYWdfd1ZnbkZtWGFyM2E3alMzdy1pRG0xTlpuT0liaThnSEFiZGEtMlhncUt5UEpxR3RmTFZzYjVrNnhCR3BlcU1BWHRuWGNrNjd2Z3Fpa092YXM3TDVtWA?oc=5",
         "tags": [
+          "sports",
           "cricket",
-          "india vs sri lanka",
-          "odi series",
-          "sports"
+          "Sri Lanka Cricket",
+          "IPL",
+          "PSL"
         ],
-        "why_it_matters": "Sri Lanka's performance in international cricket tours like this directly impacts the nation's sporting reputation and the morale of its sports enthusiasts, fostering national pride."
-      },
-      {
-        "headline": "\"Collective Effort\": Gautam Gambhir's First Post After India's Series Win Over Sri Lanka Is Viral - NDTV Sports",
-        "source": "Google News - Sri Lanka",
-        "summary": "Gautam Gambhir's post celebrating India's series victory against Sri Lanka has gone viral. The former Indian cricketer highlighted the win as a \"collective effort,\" garnering significant attention online.",
-        "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRWF1M3ZHSHdMSjFKVUozVWZOTTdaQXJZZFJxbXN3NGh0eUFXdzVnT1FZS0ZwMUpqc2dkdDFCVzlPQ2d5OEphdlFpWDlNX2plbElYdzliS21fanR6azE4YTFXb1Brb2lfaXZqRW1ZRUtkVnAzNUo4bnR1UGVZQ3JnMDFXSXpZTlhZU2RYREJwWVBFd2xiQU1OeUpnbmdKSVUxZjN6R0dxNm5KeGlraURQenRmSUwwRnphWFVRZ0lLMG5KUUVrbEpCcHlIZDB6aVhKVTBPMlVJWUUtWlRDblJJZTNrYVJ0R2c?oc=5",
-        "tags": [
-          "cricket",
-          "india",
-          "sri lanka",
-          "gautam gambhir"
-        ],
-        "why_it_matters": "The interactions and commentary from prominent figures like Gautam Gambhir around cricket matches involving Sri Lanka can influence public perception and engagement with the sport, both domestically and within the diaspora."
-      },
-      {
-        "headline": "Chandra Schaffter: 'As a poor orphan boy, cricket gave me entry into places' - Cricinfo",
-        "source": "Google News - Sri Lanka",
-        "summary": "Chandra Schaffter shared his personal journey, reflecting on how cricket provided him opportunities and access, particularly during his upbringing as a poor orphan. This highlights the transformative power of the sport.",
-        "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdEhtQnczNkxVWUFaeE9rX0I5TFV1OGIzT2JRRTF1djlOOXZYazIwRTdpaER4WmFDazYxSnZBNkZTNFFNQzBLc0dqWWkyaHF0ZkYwb1Y1bXEyUjRBSmQ4alNEYUVsU2lpc1gyaDA0Wm90ZjgyQVdrc1dUZ3BEMy1TQjdDc2hXZ092NUxtUWVPekV6OWF6aGhxeDFuektFUWJvdzUtakltVGlBWmlYUjN0WWdXMkU3SlViQnl1aWVEOVF6Y0loeEVXY285NGRmRUhxM09PbC1zRTFwelnSAewBQVVfeXFMUFY1clc2TlFRWDZ4aDhIcHlTRGRJdmlVUWlEZU1id3F6aWZyZ2NVYTJpVXJGTEdtbjdNNWhhMWx5b3FCQnFHV3M0LWtNLUxQSkd1WkI4emYyekpBMWJwWXNLYmt2akFCbkR5WWFoV2tqZ0FHd0xEOFNxOUhsTkkxVm5KbWVZZEs1dndSQjBjN0RnMklPSGtBbTRMN2lCS3RWckJyYjJjZmNOZXhzb3FnR0dxTmFKNF9WY19iVnpzdXVrZmdyWGY5RTlCU2tCd0dsOHhTSmRYTHdRN044VGFkUlF2LVRHeWJxVmFKZ00?oc=5",
-        "tags": [
-          "cricket",
-          "personal story",
-          "inspiration",
-          "sports history"
-        ],
-        "why_it_matters": "Stories of individuals like Chandra Schaffter, whose life was impacted by cricket, resonate with Sri Lankan communities who share a deep passion for the sport and its potential to open doors."
-      },
-      {
-        "headline": "India vs. Sri Lanka | SL in IND, 3 ODIs, 2026 | ICC - ICC",
-        "source": "Google News - Sri Lanka",
-        "summary": "The International Cricket Council (ICC) provides details for the upcoming One Day International (ODI) series between India and Sri Lanka in 2026. The series includes three ODI matches played in India.",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAwTjFnWGdXQl9VZzJoUWpKX29VVW4xNXJMQWg4dHc0Tkl0ZUZ5U05zdWFEUkhYMEVzbG9EZ2wzZU84YjhGS0VMOExmRHEzSUxLSkYwS0VxQlQwU3M1S3NXWVR5STgwY0ZnVWw3cjFR?oc=5",
-        "tags": [
-          "cricket",
-          "icc",
-          "india tour",
-          "odi series"
-        ],
-        "why_it_matters": "This information is crucial for cricket fans in Sri Lanka to follow the national team's upcoming international engagements and track the progress of the sport at the highest level."
+        "why_it_matters": "Developments in Sri Lanka's cricket landscape can impact the opportunities and exposure for Sri Lankan cricketers, as well as the engagement of the diaspora with the sport."
       }
     ]
   }

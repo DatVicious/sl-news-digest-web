@@ -1,0 +1,159 @@
+{
+  "date": "2026-12-21",
+  "edition": "evening",
+  "generated_at": "2026-12-21T07:47:04.271870+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Low-pressure system brings more rain to several provinces",
+        "source": "Daily Mirror",
+        "summary": "A low-pressure area over the Southwest Bay of Bengal is bringing cloudy skies and further showers to most parts of Sri Lanka. The Meteorology Department confirmed the system is located approximately 550 kilometres southeast of Hambantota."
+      },
+      {
+        "headline": "British woman who documented ’Aragalaya’ to return home after four years in hiding",
+        "source": "Daily Mirror",
+        "summary": "A British woman who documented the 2022 anti-government protests and lived in hiding for four years will be allowed to return home. Justice Minister Harshana Nanayakkara intervened, promising safe passage without imprisonment."
+      },
+      {
+        "headline": "Cash-strapped Sri Lanka wants Russian fuel, not Russian rhetoric",
+        "source": "Yahoo / Google News",
+        "summary": "Sri Lanka is seeking fuel from Russia to address its ongoing energy needs. The country is reportedly prioritising securing essential resources over engaging in political discussions with Russia."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Low-pressure system brings more rain to several provinces",
+        "source": "Daily Mirror",
+        "summary": "A low-pressure area over the Southwest Bay of Bengal is bringing cloudy skies and further showers to most parts of Sri Lanka. The Meteorology Department confirmed the system is located approximately 550 kilometres southeast of Hambantota.",
+        "link": "https://www.dailymirror.lk/breaking-news/Low-pressure-system-brings-more-rain-to-several-provinces/108-357753",
+        "language": "en",
+        "tags": [
+          "weather",
+          "rain",
+          "low-pressure",
+          "meteorology"
+        ],
+        "why_it_matters": "Increased rainfall can affect daily commutes, agricultural activities, and the risk of localized flooding for residents."
+      },
+      {
+        "headline": "British woman who documented ’Aragalaya’ to return home after four years in hiding",
+        "source": "Daily Mirror",
+        "summary": "A British woman who documented the 2022 anti-government protests and lived in hiding for four years will be allowed to return home. Justice Minister Harshana Nanayakkara intervened, promising safe passage without imprisonment.",
+        "link": "https://www.dailymirror.lk/international/British-woman-who-documented-’Aragalaya’-to-return-home-after-four-years-in-hiding/107-357744",
+        "language": "en",
+        "tags": [
+          "aragalaya",
+          "protests",
+          "human rights",
+          "justice",
+          "foreign national"
+        ],
+        "why_it_matters": "This signifies a potential shift in the handling of cases related to past protests, impacting the perception of justice and safety for foreign nationals involved in domestic affairs."
+      },
+      {
+        "headline": "Army officer arrested over alleged arms supply to NTJ terrorists",
+        "source": "The Island",
+        "summary": "The CID is investigating a Lieutenant Colonel arrested for allegedly supplying weapons to the National Thowheed Jamaath (NTJ), the group responsible for the 2019 Easter Sunday attacks. The probe is expanding to cover associates and contacts.",
+        "link": "http://island.lk/army-officer-arrested-over-alleged-arms-supply-to-ntj-terrorists/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "terrorism",
+          "Easter attacks",
+          "investigation",
+          "military"
+        ],
+        "why_it_matters": "This investigation into potential links between military personnel and terrorist groups raises national security concerns and could impact public trust in law enforcement and defense institutions."
+      },
+      {
+        "headline": "9 injured after private bus veers off road in Maskeliya",
+        "source": "Newswire",
+        "summary": "Nine people were injured and hospitalized following an accident where a private bus veered off the road on the Maskeliya–Hatton main road. The injured have been admitted to the Maskeliya Divisional Hospital.",
+        "link": "https://www.newswire.lk/2026/12/21/9-injured-after-private-bus-veers-off-road-in-maskeliya/",
+        "language": "en",
+        "tags": [
+          "accident",
+          "bus crash",
+          "injuries",
+          "public transport",
+          "Maskeliya"
+        ],
+        "why_it_matters": "Road safety and the reliability of public transport are directly impacted, with potential implications for travel and public services."
+      },
+      {
+        "headline": "China, India, South Korea, Japan eye Colombo electric rail project",
+        "source": "Daily Mirror",
+        "summary": "Thirty-five companies from countries including India, China, South Korea, and Japan have expressed interest in the Colombo electric rail project. This signifies significant international interest in developing Sri Lanka's public transportation infrastructure.",
+        "link": "https://www.dailymirror.lk/breaking-news/China--India--South-Korea--Japan-eye-Colombo-electric-rail-project/108-357739",
+        "language": "en",
+        "tags": [
+          "infrastructure",
+          "transport",
+          "railway",
+          "investment",
+          "Colombo"
+        ],
+        "why_it_matters": "This development could lead to improved public transport in Colombo, potentially reducing congestion and travel times for residents."
+      },
+      {
+        "headline": "‘Angoda Bawantha’ arrested with heroin worth Rs. 4 million",
+        "source": "The Island",
+        "summary": "A man identified as ‘Angoda Bawantha’, allegedly linked to a drug trafficking network, has been arrested with 205 grams of heroin valued at approximately Rs. 4 million in Nugegoda. The arrest was made by the Nugegoda Divisional Narcotics Unit.",
+        "link": "http://island.lk/angoda-bawantha-arrested-with-heroin-worth-rs-4-million/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "drugs",
+          "heroin",
+          "narcotics",
+          "arrest"
+        ],
+        "why_it_matters": "Combating drug trafficking is crucial for public safety and reducing the impact of illicit substances on communities."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Cash-strapped Sri Lanka wants Russian fuel, not Russian rhetoric",
+        "source": "Yahoo / Google News",
+        "summary": "Cash-strapped Sri Lanka is seeking fuel from Russia, prioritizing the acquisition of essential energy resources over engaging in political rhetoric. This move highlights the country's efforts to secure energy supplies amidst its economic challenges.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTEpDdWFIR2xsRFVhNUFCQ1oxR3ppbFQyREZuaHRVdlhsd2w4Wng3a19MSHhNMEhndm1YWWhPa1JnbUhydTFZMXJiS2RiQ0QxZmpzWTZXaHlEYUpaQ2FaX0VZUmwwaktVZW5aOUx1enFYelJkYW5CQXZxSGlTYnh4a00xQTJWZnhrZ3Z1OVJPYw?oc=5",
+        "tags": [
+          "energy",
+          "fuel",
+          "Russia",
+          "economy",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "Access to affordable fuel is critical for Sri Lanka's economic stability, impacting transportation costs, electricity generation, and the availability of goods."
+      },
+      {
+        "headline": "What a rare parade invite reveals about India-Sri Lanka ties",
+        "source": "South China Morning Post / Google News",
+        "summary": "A recent invitation for Sri Lanka to participate in a rare Indian parade is being analyzed for its implications on the bilateral relationship between the two South Asian nations. This gesture suggests a strengthening of diplomatic and strategic ties.",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbmt3dlluOFFHeHd6VTdEeWFUNklUWTh4dmtXeWM0bkhLTGMyMFpCRVlUcGFCNDE0aUlwZnBLZ3YyX0hHSC10WVhLNDJXUlhITzhrdm9uZ2pVT2xYYnVvZnRhRlFicnpBS2p5eUNKVThPZTFyckQyd1lMbjhTWVBUaFU5TVYxaTBuZU1mR2V6cnFfbmNNRzh4bWlraUlKR1pDRWRYOGtzQVhlMWtoUjNwdEJUS0LSAbQBQVVfeXFMTWZBbHFsTWFCblV0N3Vob0V3Q0Q3YXVXN1F2cEVQLVhxMTMyTWlMRXd6X3NfOUdxOUpNQXNlbGhTdDZ2Y0RMWHFNd096Sy1yTndhY0QtUFpCVzA3NlNIek51UkJoWU9CdHZkdDhiSU9nNVhkRWhqekFiT3R0bWFsVVlVVEIyeno0SjJpOGpvN0FYUHZMbTNnc0pOUFhIN1B1NkdMb2t4RlJxRzZPWFczWnBtaklI?oc=5",
+        "tags": [
+          "diplomacy",
+          "India",
+          "Sri Lanka",
+          "geopolitics",
+          "relations"
+        ],
+        "why_it_matters": "Strengthened India-Sri Lanka relations can lead to increased economic cooperation, potential investments, and regional stability, indirectly benefiting Sri Lankan citizens and diaspora."
+      },
+      {
+        "headline": "Sri Lanka Cricket Plans Strict New Rules After IPL Stars Switch To Pakistan Super League",
+        "source": "NDTV Sports / Google News",
+        "summary": "Sri Lanka Cricket is reportedly implementing stringent new regulations following concerns over top players opting for the Pakistan Super League over domestic tournaments. These measures aim to retain talent and ensure the competitiveness of local cricket.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VPamZnTUdRNWcyMUI3MlcyU2tGclJzUm43cUxITXF3bTlEdHhpOWpUelBwOTNtMnVMQThqdFd2SFd6QzdmeFV5ajFQR3UyYk9OblhEdTVRYWdfd1ZnbkZtWGFyM2E3alMzdy1pRG0xTlpuT0liaThnSEFiZGEtMlhncUt5UEpxR3RmTFZzYjVrNnhCR3BlcU1BWHRuWGNrNjd2Z3Fpa092YXM3TDVtWA?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "Sri Lanka Cricket",
+          "IPL",
+          "PSL"
+        ],
+        "why_it_matters": "Developments in Sri Lanka's cricket landscape can impact the opportunities and exposure for Sri Lankan cricketers, as well as the engagement of the diaspora with the sport."
+      }
+    ]
+  }
+}

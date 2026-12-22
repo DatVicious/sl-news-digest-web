@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-23",
+  "edition": "morning",
+  "generated_at": "2026-12-22T19:33:29.603889+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Defence Ministry blacklists three more individuals over alleged terrorism links",
+        "source": "Daily Mirror",
+        "summary": "The Ministry of Defence has designated three more individuals over alleged links to terrorism, bringing the total number of individuals on Sri Lanka’s designated list to 208. The individuals blacklisted include Diyasanayake Mudiyanselage Bandula Disanayake alias Army Disa, Ceylon Thowheed Jamaath member Rasik Rafeekdeen alias Abdul Rasik, and Mohammed Fazal Nizam. This action follows recent arrests made under the Prevention of Terrorism Act."
+      },
+      {
+        "headline": "30km bridge, oil tanks and Digital ID in India’s Sri Lanka roadmap",
+        "source": "Daily Mirror",
+        "summary": "An Indian parliamentary committee has outlined a roadmap for stronger bilateral cooperation with Sri Lanka, including trade, maritime security, and infrastructure projects like a 30km bridge and oil tanks. Concerns were raised regarding delays in India-backed projects and sovereignty issues with the proposed Sri Lanka Unique Digital Identity (SLUDI) project."
+      },
+      {
+        "headline": "PM chairs talks on accelerating resettlement of Ditwah survivors",
+        "source": "Daily Mirror",
+        "summary": "Prime Minister Dr. Harini Amarasuriya convened a meeting of the Rebuilding Sri Lanka Task Force to expedite the resettlement of communities affected by Cyclone Ditwah. Discussions focused on reviewing current measures and identifying strategies to accelerate the rehabilitation and return of displaced populations."
+      }
+    ],
+    "local": [
+      {
+        "headline": "30km bridge, oil tanks and Digital ID in India’s Sri Lanka roadmap",
+        "source": "Daily Mirror",
+        "summary": "An Indian parliamentary committee has called for stronger bilateral cooperation with Sri Lanka in trade, maritime security, infrastructure, tourism and regional affairs. The committee also raised concerns over delays in India-backed projects and issues relating to national sovereignty, data privacy and security in the proposed Sri Lanka Unique Digital Identity (SLUDI) project.",
+        "link": "https://www.dailymirror.lk/breaking-news/30km-bridge--oil-tanks-and-Digital-ID-in-India’s-Sri-Lanka-roadmap/108-357837",
+        "language": "en",
+        "tags": [
+          "india",
+          "sri lanka",
+          "infrastructure",
+          "digital id",
+          "sovereignty"
+        ],
+        "why_it_matters": "Proposed infrastructure projects and digital identification initiatives by India could significantly impact Sri Lanka's connectivity, energy security, and citizen data management."
+      },
+      {
+        "headline": "Defence Ministry blacklists three more individuals over alleged terrorism links",
+        "source": "Daily Mirror",
+        "summary": "The Ministry of Defence has designated three more individuals over alleged links to terrorism, bringing the total number of individuals on Sri Lanka’s designated list to 208. The individuals blacklisted include Diyasanayake Mudiyanselage Bandula Disanayake alias Army Disa, Ceylon Thowheed Jamaath member Rasik Rafeekdeen alias Abdul Rasik, and Mohammed Fazal Nizam. This action follows recent arrests made under the Prevention of Terrorism Act.",
+        "link": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-blacklists-three-more-individuals-over-alleged-terrorism-links/108-357893",
+        "language": "en",
+        "tags": [
+          "terrorism",
+          "blacklist",
+          "national security",
+          "prevention of terrorism act"
+        ],
+        "why_it_matters": "These designations can affect individuals with international connections and raise concerns about financial transactions and travel for those potentially linked, directly or indirectly."
+      },
+      {
+        "headline": "PM chairs talks on accelerating resettlement of Ditwah survivors",
+        "source": "Daily Mirror",
+        "summary": "Prime Minister Dr. Harini Amarasuriya chaired a meeting of the Rebuilding Sri Lanka Task Force at the Presidential Secretariat this afternoon to review measures for accelerating the resettlement of communities affected by Cyclone Ditwah.",
+        "link": "https://www.dailymirror.lk/breaking-news/PM-chairs-talks-on-accelerating-resettlement-of-Ditwah-survivors/108-357922",
+        "language": "en",
+        "tags": [
+          "disaster relief",
+          "resettlement",
+          "cyclone ditwah",
+          "government action"
+        ],
+        "why_it_matters": "This directly impacts those displaced by Cyclone Ditwah, aiming to improve their living conditions and integration back into their communities."
+      },
+      {
+        "headline": "NSO submits first-quarter 2027 electricity tariff revision proposal to PUCSL",
+        "source": "Daily Mirror",
+        "summary": "The National System Operator Company (NSO) has submitted its proposal for the electricity tariff revision for the first quarter of 2027 to the Public Utilities Commission of Sri Lanka (PUCSL). This submission initiates the process for potential adjustments to electricity prices for consumers.",
+        "link": "https://www.dailymirror.lk/breaking-news/NSO-submits-first-quarter-2027-electricity-tariff-revision-proposal-to-PUCSL/108-357923",
+        "language": "en",
+        "tags": [
+          "electricity tariffs",
+          "public utilities",
+          "energy policy",
+          "economic impact"
+        ],
+        "why_it_matters": "Changes to electricity tariffs directly affect household and business expenses, impacting the cost of living and operational costs for businesses in Sri Lanka."
+      },
+      {
+        "headline": "India appoints Arindam Bagchi as next High Commissioner to Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "India has appointed senior diplomat Arindam Bagchi as its next High Commissioner to Sri Lanka, the Indian Ministry of External Affairs announced on Tuesday (22). Bagchi, a seasoned diplomat, will take over from the previous envoy.",
+        "link": "https://www.dailymirror.lk/breaking-news/India-appoints-Arindam-Bagchi-as-next-High-Commissioner-to-Sri-Lanka/108-357924",
+        "language": "en",
+        "tags": [
+          "diplomacy",
+          "india",
+          "sri lanka",
+          "high commissioner"
+        ],
+        "why_it_matters": "A new High Commissioner can signal shifts in bilateral relations and diplomatic priorities, potentially influencing trade, cultural exchange, and foreign policy dialogues between India and Sri Lanka."
+      },
+      {
+        "headline": "2026 වසරේ ඩෙංගු රෝගීන් 121,218යි-මරණ 87ක්",
+        "source": "Divaina",
+        "summary": "As of December 16, 2026, Sri Lanka has reported 121,218 dengue cases and 87 deaths, according to the National Dengue Control Unit. The case fatality rate stands at 0.072%. The report indicates a significant surge in cases during June, July, and August compared to earlier months of the year.",
+        "link": "https://www.divaina.lk/breaking-news/122498",
+        "language": "si",
+        "tags": [
+          "dengue",
+          "public health",
+          "disease outbreak",
+          "health statistics"
+        ],
+        "why_it_matters": "High dengue rates can strain public health resources and create health concerns for residents, potentially impacting daily life and outdoor activities."
+      }
+    ],
+    "international": [
+      {
+        "headline": "India overpower Sri Lanka to take 1-0 T20I lead",
+        "source": "Daily Mirror",
+        "summary": "Axar Patel's career-best bowling figures of 4/26 proved instrumental as India secured a five-wicket victory over Sri Lanka in the first T20 International. Abhishek Sharma and Ishan Kishan played key roles in chasing down the target in Rajkot.",
+        "link": "https://www.dailymirror.lk/breaking-news/India-overpower-Sri-Lanka-to-take-1-0-T20I-lead/108-357925",
+        "tags": [
+          "cricket",
+          "t20",
+          "india vs sri lanka",
+          "sports"
+        ],
+        "why_it_matters": "While primarily a sports event, the outcome of cricket matches can influence national morale and cultural discussions involving Sri Lankan diaspora communities."
+      },
+      {
+        "headline": "Sri Lanka: Armed home invasion targets senior journalist Hana Ibrahim",
+        "source": "International Federation of Journalists - IFJ",
+        "summary": "Senior journalist Hana Ibrahim in Sri Lanka was the target of an armed home invasion. The International Federation of Journalists (IFJ) has reported on the incident, highlighting concerns for press freedom and the safety of journalists operating in the country.",
+        "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPVmY4MzhsSGMwNWlsREFBY0VVMnRheWhVZW5RcDBqSUx2ZkpmXy00SXNRM3F4TE5WR3BwVVZKeGZmYWtmOVBjc1hwdlNyUG9STm9IVVh4SUZxZGlOdElTMWFKbEctNWRsbTNGREJyM0hMT0xfWkFSZTF4d0NHM3lrZXJwdlNZRlhUOWs2TmNRQnU4bkptWjBOSGxvcXhsZnpzOHV0VWJqc1RhZXBjV2hjX2NHNHRFT2dnYlJheEIxWERVTV82TkNjUF9leldsZHBvWl9fWG9JajZlWVcw?oc=5",
+        "tags": [
+          "press freedom",
+          "journalism",
+          "human rights",
+          "sri lanka"
+        ],
+        "why_it_matters": "Events impacting press freedom and journalist safety in Sri Lanka can affect the global perception of the country's stability and human rights record, which can influence foreign investment and tourism."
+      },
+      {
+        "headline": "Strongest El Nino since 1950 set to peak in January, UN warns",
+        "source": "Newswire",
+        "summary": "The United Nations has warned that the current El Niño event, considered the strongest since 1950, is expected to reach its peak in January. Following its peak, the phenomenon is projected to gradually weaken.",
+        "link": "https://www.newswire.lk/2026/12/22/strongest-el-nino-since-1950-set-to-peak-in-january-un-warns/",
+        "tags": [
+          "el nino",
+          "climate change",
+          "weather patterns",
+          "un warning"
+        ],
+        "why_it_matters": "El Niño significantly impacts global weather patterns, which can lead to droughts or floods in agricultural regions, potentially affecting global food prices and supply chains that Sri Lanka relies on."
+      },
+      {
+        "headline": "Maradona’s doctor sentenced to 10 years in prison over football legend’s death",
+        "source": "Newswire",
+        "summary": "An Argentine court has handed down prison sentences ranging from eight to 10 years to three members of Diego Maradona's medical team. The sentencing follows their conviction in relation to the death of the football icon.",
+        "link": "https://www.newswire.lk/2026/12/22/maradonas-doctor-sentenced-to-10-years-in-prison-over-football-legends-death/",
+        "tags": [
+          "legal",
+          "medical malpractice",
+          "football",
+          "court ruling"
+        ],
+        "why_it_matters": "While not directly related to Sri Lanka, such international legal rulings on medical responsibility can contribute to global discussions on healthcare standards and patient rights, influencing perceptions and practices worldwide."
+      },
+      {
+        "headline": "Sri Lanka to crack down on visa overstays, illegal tourism business - Reuters",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lanka is planning to intensify its efforts to combat visa overstays and the illegal tourism business. This initiative aims to regulate the tourism sector and ensure compliance with immigration laws.",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkJyNmNjQndWWjZEZDRkLTVqOVZyRUVhTzNVUDdRYm5OOUQ9X1VaOTJnYlo2RlhSM19MeUhnZ25XdGs1aUFGTWdwanZtQmtrZlFWMmw0a3JRQy1MNVVRYzNscFdLbGlraGpzc0lKSlYyLWdPOWgzdHgzVGgyQzBlRkF5dHdtVVJKWktuMXN2NVlwVjRVTFJpaS1kYURUNzJJWTNwU0c1NVNWQVNJd18yTkktaGJjUQ?oc=5",
+        "tags": [
+          "visa regulation",
+          "tourism",
+          "illegal business",
+          "government policy"
+        ],
+        "why_it_matters": "Stricter enforcement of visa regulations and crackdowns on illegal tourism businesses can affect foreign workers, expatriates, and the overall tourism industry, potentially influencing investment and economic activity in Sri Lanka."
+      },
+      {
+        "headline": "Patel’s 4-26 takes spotlight from Sooryavanshi as India wins 1st T20 from Sri Lanka easily",
+        "source": "WRAL",
+        "summary": "India secured an easy victory in the first T20 against Sri Lanka, with Axar Patel's exceptional bowling performance of 4 wickets for 26 runs being a key factor. His spell overshadowed other players' contributions in the match.",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYmNKbWN5UjBtUjdfYmNJakdSTWg1U2txVGZhTVo5ZTl2TGJTQl9ZZzh6YzNMY3FsUUJkZ1dPQnhTbVpMSFJaQ2wwRjFNMlpTd29EcmRlRmNGQm40aWNkTlhvRDI2Y1VfMXA1WGtFS3JvTTR6eHdBRkRkdHRhdFZucEpOLW9WRGhndEUwQzVKVFhYN1Y5MTZJOWhtcVlZT3R2elVBOUdLNFNnNlpidnhSaFZNSW1EYzhPV2R2alFOYjhHMEhn?oc=5",
+        "tags": [
+          "cricket",
+          "india",
+          "sri lanka",
+          "sports news"
+        ],
+        "why_it_matters": "International sports events, especially cricket matches involving India and Sri Lanka, garner significant attention from the Sri Lankan diaspora and can be a topic of cultural significance and shared interest."
+      }
+    ]
+  }
+}

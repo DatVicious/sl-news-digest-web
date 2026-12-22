@@ -1,193 +1,159 @@
 {
   "date": "2026-12-22",
-  "edition": "morning",
-  "generated_at": "2026-12-21T21:14:35.132880+00:00",
+  "edition": "evening",
+  "generated_at": "2026-12-22T07:53:30.272373+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Over 184,000 A/L candidates qualify for university",
+        "headline": "India’s historic trade hat-trick a wake-up call for Sri Lanka",
         "source": "Daily Mirror",
-        "summary": "A total of 184,148 candidates who sat the 2026 G.C.E. Advanced Level Examination have qualified to apply for university admission. The results were officially released by the Department of Examinations."
+        "summary": "India has demonstrated how economic diplomacy can secure markets, strengthen industries, protect employment and create long-term opportunities."
       },
       {
-        "headline": "Army officer arrested over alleged arms supply to NTJ terrorists",
-        "source": "The Island",
-        "summary": "The CID is widening its probe into associates of a Lieutenant Colonel arrested for allegedly supplying weapons to the National Thowheed Jamaath (NTJ). This investigation is expected to examine the officer's connections to the Easter Sunday terror attacks."
+        "headline": "30km bridge, oil tanks and Digital ID in India’s Sri Lanka roadmap",
+        "source": "Daily Mirror",
+        "summary": "An Indian parliamentary committee has called for stronger bilateral cooperation with Sri Lanka in trade, maritime security, infrastructure, tourism and regional affairs. It also raised concerns over delays in India-backed projects and issues relating to national sovereignty, data privacy and security in the proposed Sri Lanka Unique Digital Identity (SLUDI) project."
       },
       {
-        "headline": "Sudan gold mine collapse kills at least 30 people",
-        "source": "The Island",
-        "summary": "A shaft collapse at a gold mine in eastern Sudan has killed at least 30 people. The incident occurred at the Al-Karkara mine in the Kassala state, with rescue efforts ongoing."
+        "headline": "Vehicles parked illegally in Colombo to be towed away, Police warn",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka Police have announced a special traffic management plan for Colombo ahead of the Christmas and New Year festive season. Vehicles parked in prohibited areas and obstructing traffic will be towed away, with legal action taken against their owners."
       }
     ],
     "local": [
       {
-        "headline": "2026 A/L examination results released",
+        "headline": "Maharagama phone exchange owner arrested over airport bomb threat",
         "source": "Daily Mirror",
-        "summary": "The Department of Examinations has announced the release of the 2026 G.C.E. Advanced Level Examination results. Over 184,000 candidates have qualified to apply for university admission.",
-        "link": "https://www.dailymirror.lk/breaking-news/2026-A/L-examination-results-released/108-357831",
-        "language": "en",
-        "tags": [
-          "education",
-          "a-level",
-          "university admission",
-          "exam results"
-        ],
-        "why_it_matters": "This directly impacts students and their families who are awaiting university placement, a crucial step for their future careers and educational paths."
-      },
-      {
-        "headline": "2026 උසස් පෙළ විභාගයේ ප්‍රතිඵල නිකුත් කෙරේ",
-        "source": "Divaina",
-        "summary": "The results of the 2026 G.C.E. Advanced Level Examination have been released and can be checked on the Department of Examinations website. Out of 293,774 candidates, 184,148 have passed, representing 62.68%.",
-        "link": "https://www.divaina.lk/breaking-news/122370",
-        "language": "si",
-        "tags": [
-          "education",
-          "a-level",
-          "exam results",
-          "university"
-        ],
-        "why_it_matters": "This directly impacts students and their families who are awaiting university placement, a crucial step for their future careers and educational paths."
-      },
-      {
-        "headline": "சற்றுமுன் A/L பெறுபேறுகள் வௌியாகின",
-        "source": "Tamil Mirror",
-        "summary": "The results for the 2026 G.C.E. Advanced Level Examination have been released. This news is significant for students who have been anticipating their exam outcomes for university applications.",
-        "link": "https://www.tamilmirror.lk/பிரசித்த-செய்தி/சற்றுமுன்-A-L-பெறுபேறுகள்-வௌியாகின/150-386569",
-        "language": "ta",
-        "tags": [
-          "education",
-          "a-level",
-          "exam results",
-          "university"
-        ],
-        "why_it_matters": "This directly impacts students and their families who are awaiting university placement, a crucial step for their future careers and educational paths."
-      },
-      {
-        "headline": "Army officer arrested over alleged arms supply to NTJ terrorists",
-        "source": "The Island",
-        "summary": "The CID is widening its probe into associates of a Lieutenant Colonel arrested for allegedly supplying weapons to the National Thowheed Jamaath (NTJ). This investigation is expected to examine the officer's connections to the Easter Sunday terror attacks.",
-        "link": "http://island.lk/army-officer-arrested-over-alleged-arms-supply-to-ntj-terrorists/",
+        "summary": "An investigation into a telephone threat to bomb the Bandaranaike International Airport (BIA) has led to the arrest of the owner of an unregistered telephone exchange centre in Maharagama. Police made the arrest following the investigation.",
+        "link": "https://www.dailymirror.lk/breaking-news/Maharagama-phone-exchange-owner-arrested-over-airport-bomb-threat/108-357878",
         "language": "en",
         "tags": [
           "security",
-          "terrorism",
-          "arrest",
-          "NTJ"
+          "airport",
+          "bomb threat",
+          "investigation",
+          "arrest"
         ],
-        "why_it_matters": "This development could indicate ongoing security threats and the need for continued vigilance regarding extremist groups and their potential affiliations within the security forces."
+        "why_it_matters": "This indicates a potential threat to national security, highlighting the ongoing vigilance required to protect critical infrastructure like the airport."
       },
       {
-        "headline": "Over 54,000 Indian tourists visit Sri Lanka in first 20 days of December",
+        "headline": "Executives lose millions in bonus money to online scams",
+        "source": "Daily Mirror",
+        "summary": "Several senior executives in Sri Lanka have lost hundreds of thousands of rupees, including their annual bonus payments, to online scams involving fake lottery prizes. Sri Lanka CERT has revealed these incidents.",
+        "link": "https://www.dailymirror.lk/breaking-news/Executives-lose-millions-in-bonus-money-to-online-scams/108-357880",
+        "language": "en",
+        "tags": [
+          "scams",
+          "online fraud",
+          "cybercrime",
+          "financial loss",
+          "executives"
+        ],
+        "why_it_matters": "This highlights an increase in sophisticated online scams targeting individuals, potentially impacting personal finances and requiring greater digital security awareness."
+      },
+      {
+        "headline": "Sri Lanka launches crackdown on foreigners illegally operating tourism businesses",
         "source": "Newswire",
-        "summary": "India remains Sri Lanka's largest tourism source market, with 54,308 Indian tourists visiting the island during the first 20 days of December. This influx highlights the strong tourism ties between the two nations.",
-        "link": "https://www.newswire.lk/2026/12/21/over-54000-indian-tourists-visit-sri-lanka-in-first-20-days-of-december/",
+        "summary": "Sri Lankan authorities have launched a coordinated programme to crack down on foreign nationals operating tourism-related businesses illegally. This initiative aims to regulate the sector and ensure compliance with local laws.",
+        "link": "https://www.newswire.lk/2026/12/22/sri-lanka-launches-crackdown-on-foreigners-illegally-operating-tourism-businesses/",
         "language": "en",
         "tags": [
           "tourism",
-          "economy",
-          "india",
-          "travel"
+          "regulation",
+          "foreign investment",
+          "illegal business",
+          "government action"
         ],
-        "why_it_matters": "Increased tourism from India directly contributes to Sri Lanka's foreign exchange earnings, supporting the nation's economy and providing employment opportunities in the hospitality sector."
+        "why_it_matters": "This policy change could affect tourism sector operations and foreign-owned businesses, potentially influencing competition and the local tourism landscape."
       },
       {
-        "headline": "Showers or thundershowers will occur at times in the Uva and Southern provinces and in Ampara, Batticaloa, Kandy and Nuwaraeliya districts",
-        "source": "The Island",
-        "summary": "The Department of Meteorology forecasts showers or thundershowers in several provinces and districts due to a low-pressure area in the Southwest Bay of Bengal. This weather system is expected to bring rain to the eastern and southern parts of the island.",
-        "link": "http://island.lk/showers-or-thundershowers-will-occur-at-times-in-the-uva-and-southern-provinces-and-in-ampara-batticaloa-kandy-and-nuwaraeliya-districts/",
+        "headline": "CID launches probe into alleged fraudulent Airbus A320 pilot licence",
+        "source": "Newswire",
+        "summary": "The Criminal Investigation Department (CID) has launched an extensive investigation into the alleged fraudulent acquisition of an Airbus A320 pilot licence. This probe is to ensure the integrity of aviation safety standards.",
+        "link": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence/",
         "language": "en",
         "tags": [
-          "weather",
-          "rain",
-          "low pressure",
-          "meteorology"
+          "aviation safety",
+          "fraud",
+          "licensing",
+          "investigation",
+          "CID"
         ],
-        "why_it_matters": "This weather forecast is important for residents in affected areas to prepare for potential rainfall and for the agricultural sector regarding irrigation needs."
-      }
-    ],
-    "international": [
-      {
-        "headline": "Air India flies Delhi-London route using aviation fuel made partly from used cooking oil",
-        "source": "Daily Mirror",
-        "summary": "Air India operated a commercial flight from New Delhi to London using Sustainable Aviation Fuel (SAF) produced domestically from used cooking oil. This marks a significant step for India in adopting greener aviation practices.",
-        "link": "https://www.dailymirror.lk/breaking-news/Air-India-flies-Delhi-London-route-using-aviation-fuel-made-partly-from-used-cooking-oil/108-357828",
-        "tags": [
-          "aviation",
-          "sustainability",
-          "biofuel",
-          "environment"
-        ],
-        "why_it_matters": "The development of sustainable aviation fuel by India could eventually influence global fuel prices and production, potentially impacting the cost of air travel for Sri Lankans and the diaspora."
+        "why_it_matters": "This investigation into pilot licences directly impacts aviation safety standards, which are crucial for the well-being of all passengers on flights to and from Sri Lanka."
       },
       {
-        "headline": "Hormuz ship attacks reach new weekly record",
-        "source": "Daily Mirror",
-        "summary": "Attacks on ships in and around the Strait of Hormuz have reached a new weekly record high, according to BBC Verify analysis. This escalation in maritime incidents raises concerns for global shipping routes.",
-        "link": "https://www.dailymirror.lk/breaking-news/Hormuz-ship-attacks-reach-new-weekly-record/107-357829",
+        "headline": "Over 4,000 Sri Lankans leave for jobs in Israel in 2026",
+        "source": "Newswire",
+        "summary": "A total of 4,146 Sri Lankan workers have left for employment in Israel so far in 2026. This migration indicates a significant outflow of the labour force seeking overseas opportunities.",
+        "link": "https://www.newswire.lk/2026/12/22/over-4000-sri-lankans-leave-for-jobs-in-israel-in-2026/",
+        "language": "en",
         "tags": [
-          "maritime security",
-          "strait of hormuz",
-          "shipping",
-          "geopolitics"
+          "labour migration",
+          "employment",
+          "Israel",
+          "overseas jobs",
+          "workforce"
         ],
-        "why_it_matters": "Increased attacks in the Strait of Hormuz, a vital global oil transit point, could lead to disruptions in oil supply and potentially higher fuel prices worldwide, affecting Sri Lanka's energy import costs."
-      },
-      {
-        "headline": "Sri Lanka Cricket Plans Strict New Rules After IPL Stars Switch To Pakistan Super League",
-        "source": "NDTV Sports",
-        "summary": "Sri Lanka Cricket is reportedly implementing strict new regulations following concerns over top players prioritizing the Pakistan Super League over domestic or other international commitments. This move aims to better manage player participation and contractual obligations.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZ1VPamZnTUdRNWcyMUI3MlcyU2tGclJzUm43cUxITXF3bTlEdHhpOWpUelBwOTNtMnVMQThqdFd2SFd6QzdmeFV5ajFQR3UyYk9OblhEdTVRYWdfd1ZnbkZtWGFyM2E3alMzdy1pRG0xTlpuT0liaThnSEFiZGEtMlhncUt5UEpxR3RmTFZzYjVrNnhCR3BlcU1BWHRuWGNrNjd2Z3Fpa092YXM3TDVtWA?oc=5",
-        "tags": [
-          "cricket",
-          "sri lanka cricket",
-          "ipl",
-          "psl",
-          "player management"
-        ],
-        "why_it_matters": "Changes in player policies by Sri Lanka Cricket could affect the availability of Sri Lankan players for international tournaments, impacting the national team's performance and the development of cricket talent."
+        "why_it_matters": "This significant number of Sri Lankans working abroad has economic implications for remittances and the domestic labour market."
       },
       {
         "headline": "China, India, South Korea, Japan eye Colombo electric rail project",
         "source": "Daily Mirror",
-        "summary": "A significant number of companies from China, India, South Korea, and Japan have expressed interest in the Colombo electric rail project. This international interest highlights the project's potential economic significance and infrastructure development opportunities.",
+        "summary": "As many as 35 companies from major countries, including India, China, and South Korea, have expressed interest in participating in the Colombo electric rail project. This signals significant international interest in developing Sri Lanka's urban transport infrastructure.",
         "link": "https://www.dailymirror.lk/breaking-news/China--India--South-Korea--Japan-eye-Colombo-electric-rail-project/108-357739",
+        "language": "en",
         "tags": [
           "infrastructure",
           "railway",
-          "colombo",
+          "Colombo",
           "investment",
-          "china",
-          "india"
+          "transport"
         ],
-        "why_it_matters": "Foreign investment and participation in major infrastructure projects like the Colombo electric rail line can lead to job creation, improved public transport, and economic growth for Sri Lanka."
+        "why_it_matters": "The development of the Colombo electric rail project will directly impact urban transportation efficiency and connectivity for residents of the capital region."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Sri Lanka hasn’t let in any foreign ‘spy ship’ since 2024, says MEA",
+        "source": "The Times of India",
+        "summary": "Sri Lanka has not permitted any foreign vessels suspected of espionage to enter its waters since 2024, according to the Ministry of External Affairs. This statement addresses concerns regarding maritime security and foreign naval presence.",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHpxa1Bwd0JSZG5ScEtVN3JSVklFNlYwTWpKamRqMnpONU05ZDhjR2JrYWdab3lOOHFod1NXcjJkcU1pQ2NGZ3VZaEZyWWxYSUd4ZVR2NXZoQVBMVGJPLTB1OGxRN2ZFWWZfWWtpaHVnUXBNMmZnTEJkZXpiZ3Y0enV5Ny1fa3FPUVpPaHhla0NKQzRNZ3Z3ZEM5ZGg4eHZhanBEd2hEX05YMHNrdzAyVFctZ05aa3V1bUFDUVpHbll6VlVVUDVRQm0zWdIB0AFBVV95cUxORlFOZ3VuMllwWTRJd2VrT19veVZFeHh4RlRnYkJqY1E2Q19ZaGFzNFNqODZ1VklLbm5tZjJvMjdVeDR1U0lzLU5vYnkwWkllWDF0SmlmMzVocllHZXNvSGlhZHpqcmtkQi13WXIwWXVEQUlYcHpSSnQyZUUteFVUWjRnUHVSd2pySTg0b2pNWFBDMEd4TVh1cjhMZWZudkZQQ1ktczdPNVJWNk5RYUNwRVFvODB3alV1MVlfdmpVUnJhdW00NnVvR3RwdnR4M21Y?oc=5",
+        "tags": [
+          "maritime security",
+          "espionage",
+          "naval vessels",
+          "government policy",
+          "international relations"
+        ],
+        "why_it_matters": "This assurance of Sri Lanka's maritime border security impacts regional stability and international shipping routes vital for trade."
       },
       {
-        "headline": "Missing Sri Lankan singer traced in Israel after tip-off",
-        "source": "Daily Mirror",
-        "summary": "Sri Lankan singer Yasith Kelambiarachchi, who was reported missing after travelling to Israel for a concert, has been located by Israeli police. The discovery was made following information provided by Sri Lankans residing in the country.",
-        "link": "https://www.dailymirror.lk/breaking-news/Missing-Sri-Lankan-singer-traced-in-Israel-after-tip-off/108-357731",
+        "headline": "Sri Lanka star Pavan Rathnayake shares special moment with Virat Kohli",
+        "source": "Yahoo Sports",
+        "summary": "Sri Lankan cricketer Pavan Rathnayake had a special moment meeting his childhood inspiration, Virat Kohli. The encounter highlights the passion and admiration Sri Lankan athletes have for international sporting figures.",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWVEN3hMX2hyLVRJQ21uY0U5R1hkc2hJY0lOWGJyMXJhVW13VW9HLTV1MHVzMTI1dmxrQlJpdG5pVHVmTktmblJSeng5ZHN6SW5iSmZVVGVKMUJiZ0pWQWVMY1BtNUc1Wkl5SmR0R3RLR2lkeXNjNHZNT1lqdWlnZW9Gemw4WDhqRFdSTEVzSUVUa0NfRWROeA?oc=5",
         "tags": [
-          "missing person",
-          "israel",
-          "sri lankan diaspora",
-          "singer"
+          "cricket",
+          "sports",
+          "athlete interaction",
+          "inspiration",
+          "Virat Kohli"
         ],
-        "why_it_matters": "The successful tracing of a missing Sri Lankan national abroad reassures the diaspora and their families of the community's support network and the effectiveness of international cooperation."
+        "why_it_matters": "Such interactions between Sri Lankan and international athletes foster goodwill and can inspire future generations of Sri Lankan sports enthusiasts."
       },
       {
-        "headline": "India continues to push for 30 km bridge connecting India and Sri Lanka",
-        "source": "Newswire",
-        "summary": "India is reportedly continuing to advocate for a proposed 30-kilometre bridge that would connect India and Sri Lanka. The Sri Lankan government's stance on this initiative remains a key factor.",
-        "link": "https://www.newswire.lk/2026/12/22/india-continues-to-push-for-30-km-bridge-connecting-sri-lanka/",
+        "headline": "Meet Sri Lanka's new Fab Four set to rule cricket",
+        "source": "Rediff.com",
+        "summary": "A new group of four emerging Sri Lankan cricketers, dubbed the 'Fab Four', are poised to make a significant impact on the sport. Their rise signifies a potential new era for Sri Lankan cricket.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQNmluaE5zaDJYX2xSaTlyX1UwLTZVTUtNNXhqWTZKWW1GLTNTUDJ5Z3RUNXlnSkhvQXZyQmh0c1JOUVl5S1FlS2Q0R2xmU3JUVUliS2dNTktOUWdhVHdRZGQwQmFlYmxFSjVpc29HY3JILTFlMzBjTkNwRW82dU52ekpiTENndE1udHo4Z1JlakRzdDlEbzBfX2FfSjBHVUlX0gGjAUFVX3lxTE5SZl9jaFo4bHRPMk50VXREcTJmS1VybjJIUzhNNWtvUnkwTkU2S0ZhS0RDbnFaMFhBNVBkOTFlcm92UTdKVHlxamItTm45ejk4WVlLTUZGeEJxLWphRmlrTVZfY0N3bmZ1TzE1TnFoX2ZKdW1xMVczZ3kyeWh3aUc1aGVRakpoLUVyX0FYOWhpTnlsMnlrVDhKeV9XeTF4U2pzYWc?oc=5",
         "tags": [
-          "infrastructure",
-          "india",
-          "bridge",
-          "transportation",
-          "bilateral relations"
+          "cricket",
+          "sports",
+          "emerging talent",
+          "Sri Lankan cricket",
+          "new generation"
         ],
-        "why_it_matters": "The potential construction of a bridge between India and Sri Lanka could significantly boost trade, tourism, and cultural exchange, offering substantial economic benefits and easier travel for citizens of both nations."
+        "why_it_matters": "The performance of these young Sri Lankan cricketers will be closely watched by fans and will influence the future trajectory of the sport in the country."
       }
     ]
   }

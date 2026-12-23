@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-24",
+  "edition": "morning",
+  "generated_at": "2026-12-23T19:14:25.322734+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "30km bridge, oil tanks and Digital ID in India’s Sri Lanka roadmap",
+        "source": "Daily Mirror",
+        "summary": "An Indian parliamentary committee has called for stronger bilateral cooperation with Sri Lanka in trade, maritime security, and infrastructure. The report also raises concerns over delays in India-backed projects and issues relating to national sovereignty and data privacy for the proposed Sri Lanka Unique Digital Identity (SLUDI) project."
+      },
+      {
+        "headline": "Govt gives go-ahead for feasibility study",
+        "source": "Daily Mirror",
+        "summary": "The Government has approved a pre-feasibility study for a proposed land bridge connecting Sri Lanka and India. The study is expected to detail the environmental and logistical challenges associated with such a project."
+      },
+      {
+        "headline": "2026 දී ඩෙංගු මරණ 87ක් – රෝගීන් සංඛ්‍යාව ලක්‍ෂය පනී",
+        "source": "Divaina",
+        "summary": "As of January 1, 2026, Sri Lanka has reported 121,218 dengue cases and 87 deaths. The Western Province has the highest number of cases, with 61,533 recorded."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Litro plans to release 800,000 gas cylinders by December 30",
+        "source": "Daily Mirror",
+        "link": "https://www.dailymirror.lk/breaking-news/Litro-plans-to-release-800-000-gas-cylinders-by-December-30/108-357976",
+        "language": "en",
+        "summary": "Litro Gas Lanka intends to release nearly 800,000 domestic gas cylinders to the market between December 23 and 30 to alleviate the current shortage. Daily distribution is expected to reach between 87,000 and 90,000 cylinders.",
+        "tags": [
+          "gas",
+          "supply shortage",
+          "Litro Gas",
+          "public services"
+        ],
+        "why_it_matters": "This plan aims to ensure households have access to cooking gas, which is a critical daily necessity."
+      },
+      {
+        "headline": "LAUGFS Gas assures uninterrupted supply until January 31",
+        "source": "Daily Mirror",
+        "link": "https://www.dailymirror.lk/breaking-news/LAUGFS-Gas-assures-uninterrupted-supply-until-January-31/108-357974",
+        "language": "en",
+        "summary": "LAUGFS Gas PLC has confirmed sufficient liquefied petroleum (LP) gas stocks to meet market demand until January 31, 2027. The company assures consumers there is no ongoing shortage of gas in the country.",
+        "tags": [
+          "gas",
+          "supply assurance",
+          "LAUGFS Gas",
+          "consumer confidence"
+        ],
+        "why_it_matters": "This assurance provides relief to consumers by guaranteeing the availability of LPG for domestic use."
+      },
+      {
+        "headline": "Sri Lanka, Pakistan agree to jointly tackle terrorism, drug trafficking and cybercrime",
+        "source": "Newswire",
+        "link": "https://www.newswire.lk/2026/12/23/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cybercrime/",
+        "language": "en",
+        "summary": "Sri Lanka and Pakistan have agreed to enhance cooperation in combating terrorism, drug trafficking, and cybercrime. This agreement signifies a commitment to strengthening security-related collaboration between the two nations.",
+        "tags": [
+          "security",
+          "terrorism",
+          "drug trafficking",
+          "cybercrime",
+          "international cooperation"
+        ],
+        "why_it_matters": "Increased bilateral cooperation on these fronts can contribute to a safer environment for Sri Lankans by addressing transnational criminal activities."
+      },
+      {
+        "headline": "PM launches housing project as 159 Ditwah hit families get deeds in Kegalle",
+        "source": "Newswire",
+        "link": "https://www.newswire.lk/2026/12/23/pm-launches-housing-project-as-159-ditwah-hit-families-get-deeds-in-kegalle/",
+        "language": "en",
+        "summary": "Prime Minister Dr. Harini Amarasuriya launched the Pinnawala Diriya Uyana housing project in Kegalle, distributing land deeds to 159 families affected by the 'Ditwah' storm. This initiative aims to provide much-needed housing solutions to vulnerable communities.",
+        "tags": [
+          "housing",
+          "disaster relief",
+          "PM",
+          "Kegalle",
+          "social welfare"
+        ],
+        "why_it_matters": "This project directly addresses the housing needs of families displaced or affected by natural disasters, improving their living conditions."
+      },
+      {
+        "headline": "Defence Ministry blacklists three more individuals over alleged terrorism links",
+        "source": "Daily Mirror",
+        "link": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-blacklists-three-more-individuals-over-alleged-terrorism-links/108-357893",
+        "language": "en",
+        "summary": "The Ministry of Defence has added three more individuals to Sri Lanka’s designated list due to alleged links to terrorism. This brings the total number of individuals on the list to 208, underscoring ongoing national security efforts.",
+        "tags": [
+          "terrorism",
+          "national security",
+          "blacklisting",
+          "defence ministry"
+        ],
+        "why_it_matters": "These measures are part of national security efforts aimed at preventing terrorist activities and safeguarding citizens."
+      },
+      {
+        "headline": "2026 දී ඩෙංගු මරණ 87ක් – රෝගීන් සංඛ්‍යාව ලක්‍ෂය පනී",
+        "source": "Divaina",
+        "link": "https://www.divaina.lk/main-news/122566",
+        "language": "si",
+        "summary": "As of January 1, 2026, Sri Lanka has reported 121,218 dengue cases and 87 deaths, according to the National Dengue Control Unit. The Western Province has the highest number of cases, with 61,533 recorded, followed by the Southern and Central Provinces.",
+        "tags": [
+          "dengue",
+          "public health",
+          "disease outbreak",
+          "health ministry"
+        ],
+        "why_it_matters": "The rising dengue cases and deaths highlight a significant public health concern that requires immediate attention and preventative measures for all residents."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Sri Lanka to crack down on visa overstays, illegal tourism business - Reuters",
+        "source": "Reuters",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkJyNmNjQndWWjZEZDRkLTVqOVZyRUVhTzNVUDdRYm5OOUQ5X1VaOTJnYlo2RlhSM19MeUhnZ25XdGs1aUFGTWdwanZtQmtrZlFWMmw0a3JRQy1MNVVRYzNscFdLbGlraGpzc0lKSlYyLWdPOWgzdHgzVGgyQzBlRkF5dHdtVVJKWktuMXN2NVlwVjRVTFJpaS1kYURUNzJJWTNwU0c1NVNWQVNJd18yTkktaGJjUQ?oc=5",
+        "summary": "Sri Lanka plans to implement stricter measures to combat visa overstays and illegal tourism operations. This move aims to regulate the tourism sector and ensure compliance with immigration laws.",
+        "tags": [
+          "visa",
+          "immigration",
+          "tourism",
+          "law enforcement"
+        ],
+        "why_it_matters": "This policy directly impacts Sri Lankans working in or interacting with the tourism sector, as well as any diaspora members considering long-term stays or business ventures in the country."
+      },
+      {
+        "headline": "British Tourist Spends Four Years in Hiding in Sri Lanka Over Videos of Anti-Government Protests - PetaPixel",
+        "source": "PetaPixel",
+        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0lkUXJWNlpXdnhGbk1pc28xc0J5RE5RNU5VcldXRmRuSG56cWZMOHpCTVdHc2lrSkMtSmpmX2lBZlhfakNIbTJwdmZIb1ZWYjVoRGFYUW9TdmRISEtfSWtOdkpDSWRha0ZESGhRX0l1eUIzMzdLUUJ5SW4xdDg5RTdrckg0SWdwa0hkclZydVc4RWpTWWtNV1U0bGFVM0lWSWJuLW1sSlpDbDhqYk50NEJMTTQ0b2xMNV95UjNkN0trSnl4M2taaHV3?oc=5",
+        "summary": "A British tourist reportedly spent four years in hiding in Sri Lanka due to concerns over videos of anti-government protests. The incident highlights potential risks faced by individuals engaging with political content in certain jurisdictions.",
+        "tags": [
+          "protest",
+          "human rights",
+          "travel safety",
+          "political unrest"
+        ],
+        "why_it_matters": "This case raises awareness about the potential legal and personal risks for both tourists and Sri Lankan citizens involved in political activities or content creation."
+      },
+      {
+        "headline": "2nd T20I (N), Sri Lanka tour of India at Cuttack, Dec 24 2026 - ESPN",
+        "source": "ESPN",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUxsREdRVU1taXY0U3hnYnJkNllVOHhaN0Z3Q0JZT3dubDNScFJ2WjNGZkpPTUJ2aDNveHVMa3NIeVBWQ2xJX2RlcTRhSktfZTQweUNVREVhQVFrMFZiNTdBcWREcTNjUGgxaXdKX1hjOUQxRlk3ZkZJd1lWdGd5RnJmaGZaRzVXMkMyTkp3cVJweWlnRVE?oc=5",
+        "summary": "The second T20 International match between Sri Lanka and India is scheduled to take place in Cuttack on December 24, 2026. This is part of Sri Lanka's tour of India, featuring a series of cricket matches.",
+        "tags": [
+          "cricket",
+          "sports",
+          "Sri Lanka tour",
+          "India"
+        ],
+        "why_it_matters": "This match is of interest to Sri Lankan sports fans and the diaspora who follow cricket, with potential implications for the national team's performance and rankings."
+      },
+      {
+        "headline": "India create history against Sri Lanka, leave Pakistan behind with record-breaking T20I feat - Yahoo Sports",
+        "source": "Yahoo Sports",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDc4Y1lUdXhVTEtNU2s3S2l1R2FYUFRCTkxOOUZ1c1BKRjhHamxuYWxyY29SUEJzTGdBWEw2WEwyVzNhY1dic095Q1ZrOHRqdkxhRkU0cTZHeERGUExuMDAyX1R0NTFndE5BM244a3k1eHQ1YzFFNVhMT0xtVkZTLXE0aDAzS3cxNVI4eFR2T0FlNFk?oc=5",
+        "summary": "India has achieved a historic T20I feat against Sri Lanka, surpassing Pakistan's previous record. This accomplishment marks a significant moment in T20 international cricket history.",
+        "tags": [
+          "cricket",
+          "sports",
+          "record",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This news is relevant to Sri Lankan cricket enthusiasts and reflects on the performance of the national team in international competitions."
+      },
+      {
+        "headline": "Sri Lankan leopard cubs at Port Lympne Reserve becoming active - BBC",
+        "source": "BBC",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdEVNQXNoa3NNcVFYUEcySTRCOVVfaDdMVEtHVlJvcnB6NEVDZVJBYm1JRFFWRWJxS0gtb2hza3hWZHZJVXY5MU5RLVgtVWRZR3VkQ1ZIUGRmaUE?oc=5",
+        "summary": "Sri Lankan leopard cubs at the Port Lympne Reserve are reportedly becoming more active. These cubs are part of conservation efforts for the endangered Sri Lankan leopard species.",
+        "tags": [
+          "wildlife",
+          "conservation",
+          "leopard",
+          "endangered species"
+        ],
+        "why_it_matters": "This report highlights the conservation efforts for a species native to Sri Lanka, raising awareness about its status and the importance of international breeding programs."
+      },
+      {
+        "headline": "Gaza’s death toll hits 74,962 as Israeli attacks continue: Health Ministry",
+        "source": "The Island",
+        "link": "http://island.lk/gazas-death-toll-hits-74962-as-israeli-attacks-continue-health-ministry/",
+        "summary": "The death toll in Gaza has surpassed 74,962 as Israeli attacks persist, according to the enclave's Health Ministry. At least six Palestinians were reported killed in the past 24 hours, with dozens more injured.",
+        "tags": [
+          "Gaza",
+          "conflict",
+          "humanitarian crisis",
+          "Israel"
+        ],
+        "why_it_matters": "This report addresses a major ongoing international humanitarian crisis, and while not directly impacting Sri Lanka, it informs global events and potential refugee or aid considerations."
+      }
+    ]
+  }
+}

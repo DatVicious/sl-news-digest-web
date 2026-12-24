@@ -1,192 +1,184 @@
 {
   "date": "2026-12-24",
-  "edition": "morning",
-  "generated_at": "2026-12-23T19:14:25.322734+00:00",
+  "edition": "evening",
+  "generated_at": "2026-12-24T07:48:46.314850+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "30km bridge, oil tanks and Digital ID in India’s Sri Lanka roadmap",
+        "headline": "President reshuffles responsibilities of 13 ministries",
         "source": "Daily Mirror",
-        "summary": "An Indian parliamentary committee has called for stronger bilateral cooperation with Sri Lanka in trade, maritime security, and infrastructure. The report also raises concerns over delays in India-backed projects and issues relating to national sovereignty and data privacy for the proposed Sri Lanka Unique Digital Identity (SLUDI) project."
+        "summary": "President Anura Kumara Dissanayake has revised the functions and responsibilities of 13 ministries through an extraordinary gazette notification. This reshuffling involves the transfer of institutions between ministries and the removal of others from their purview."
       },
       {
-        "headline": "Govt gives go-ahead for feasibility study",
+        "headline": "10 kg of cocaine bound for Sri Lanka seized in Tamil Nadu, one detained",
         "source": "Daily Mirror",
-        "summary": "The Government has approved a pre-feasibility study for a proposed land bridge connecting Sri Lanka and India. The study is expected to detail the environmental and logistical challenges associated with such a project."
+        "summary": "Indian Customs officials have seized 10 kilograms of cocaine, valued at INR 100 crore, which was intended for smuggling into Sri Lanka. One individual has been detained in connection with the seizure in Tamil Nadu."
       },
       {
-        "headline": "2026 දී ඩෙංගු මරණ 87ක් – රෝගීන් සංඛ්‍යාව ලක්‍ෂය පනී",
-        "source": "Divaina",
-        "summary": "As of January 1, 2026, Sri Lanka has reported 121,218 dengue cases and 87 deaths. The Western Province has the highest number of cases, with 61,533 recorded."
+        "headline": "Evening thunderstorms expected in several areas today",
+        "source": "Daily Mirror",
+        "summary": "The Department of Meteorology has issued a warning for thundershowers in several parts of the country this evening and tonight. Some areas may experience heavy rainfall of up to 75 mm."
       }
     ],
     "local": [
       {
-        "headline": "Litro plans to release 800,000 gas cylinders by December 30",
+        "headline": "Evening thunderstorms expected in several areas today",
         "source": "Daily Mirror",
-        "link": "https://www.dailymirror.lk/breaking-news/Litro-plans-to-release-800-000-gas-cylinders-by-December-30/108-357976",
+        "summary": "The Department of Meteorology has warned of thundershowers in several parts of the country this evening and tonight, with some areas likely to experience fairly heavy rainfall of around 75 mm.",
+        "link": "https://www.dailymirror.lk/breaking-news/Evening-thunderstorms-expected-in-several-areas-today/108-358009",
         "language": "en",
-        "summary": "Litro Gas Lanka intends to release nearly 800,000 domestic gas cylinders to the market between December 23 and 30 to alleviate the current shortage. Daily distribution is expected to reach between 87,000 and 90,000 cylinders.",
         "tags": [
-          "gas",
-          "supply shortage",
-          "Litro Gas",
-          "public services"
+          "weather",
+          "thunderstorms",
+          "rainfall warning"
         ],
-        "why_it_matters": "This plan aims to ensure households have access to cooking gas, which is a critical daily necessity."
+        "why_it_matters": "Residents should be aware of potential disruptions and safety precautions due to expected heavy rainfall and thunderstorms."
       },
       {
-        "headline": "LAUGFS Gas assures uninterrupted supply until January 31",
-        "source": "Daily Mirror",
-        "link": "https://www.dailymirror.lk/breaking-news/LAUGFS-Gas-assures-uninterrupted-supply-until-January-31/108-357974",
-        "language": "en",
-        "summary": "LAUGFS Gas PLC has confirmed sufficient liquefied petroleum (LP) gas stocks to meet market demand until January 31, 2027. The company assures consumers there is no ongoing shortage of gas in the country.",
-        "tags": [
-          "gas",
-          "supply assurance",
-          "LAUGFS Gas",
-          "consumer confidence"
-        ],
-        "why_it_matters": "This assurance provides relief to consumers by guaranteeing the availability of LPG for domestic use."
-      },
-      {
-        "headline": "Sri Lanka, Pakistan agree to jointly tackle terrorism, drug trafficking and cybercrime",
+        "headline": "Weather Alert : Amber warning issued for severe lightning in 13 districts",
         "source": "Newswire",
-        "link": "https://www.newswire.lk/2026/12/23/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cybercrime/",
+        "summary": "The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers in several areas across 13 districts.",
+        "link": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts/",
         "language": "en",
-        "summary": "Sri Lanka and Pakistan have agreed to enhance cooperation in combating terrorism, drug trafficking, and cybercrime. This agreement signifies a commitment to strengthening security-related collaboration between the two nations.",
         "tags": [
-          "security",
-          "terrorism",
-          "drug trafficking",
-          "cybercrime",
-          "international cooperation"
+          "weather alert",
+          "lightning",
+          "thunderstorms"
         ],
-        "why_it_matters": "Increased bilateral cooperation on these fronts can contribute to a safer environment for Sri Lankans by addressing transnational criminal activities."
+        "why_it_matters": "The amber warning indicates a higher risk of severe weather, necessitating vigilance and preparedness for potential dangers from lightning and heavy storms."
       },
       {
-        "headline": "PM launches housing project as 159 Ditwah hit families get deeds in Kegalle",
-        "source": "Newswire",
-        "link": "https://www.newswire.lk/2026/12/23/pm-launches-housing-project-as-159-ditwah-hit-families-get-deeds-in-kegalle/",
-        "language": "en",
-        "summary": "Prime Minister Dr. Harini Amarasuriya launched the Pinnawala Diriya Uyana housing project in Kegalle, distributing land deeds to 159 families affected by the 'Ditwah' storm. This initiative aims to provide much-needed housing solutions to vulnerable communities.",
-        "tags": [
-          "housing",
-          "disaster relief",
-          "PM",
-          "Kegalle",
-          "social welfare"
-        ],
-        "why_it_matters": "This project directly addresses the housing needs of families displaced or affected by natural disasters, improving their living conditions."
-      },
-      {
-        "headline": "Defence Ministry blacklists three more individuals over alleged terrorism links",
+        "headline": "President reshuffles responsibilities of 13 ministries",
         "source": "Daily Mirror",
-        "link": "https://www.dailymirror.lk/breaking-news/Defence-Ministry-blacklists-three-more-individuals-over-alleged-terrorism-links/108-357893",
+        "summary": "President Anura Kumara Dissanayake has issued an Extraordinary Gazette notification revising the functions, institutions and legislative responsibilities assigned to 13 ministries. Several institutions have been transferred between ministries, while others have been removed from their purview.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-reshuffles-responsibilities-of-13-ministries/108-358000",
         "language": "en",
-        "summary": "The Ministry of Defence has added three more individuals to Sri Lanka’s designated list due to alleged links to terrorism. This brings the total number of individuals on the list to 208, underscoring ongoing national security efforts.",
         "tags": [
-          "terrorism",
-          "national security",
-          "blacklisting",
-          "defence ministry"
+          "governance",
+          "ministries",
+          "government policy"
         ],
-        "why_it_matters": "These measures are part of national security efforts aimed at preventing terrorist activities and safeguarding citizens."
+        "why_it_matters": "Changes in ministry responsibilities can impact the direction and implementation of government services and policies that affect citizens."
       },
       {
-        "headline": "2026 දී ඩෙංගු මරණ 87ක් – රෝගීන් සංඛ්‍යාව ලක්‍ෂය පනී",
-        "source": "Divaina",
-        "link": "https://www.divaina.lk/main-news/122566",
-        "language": "si",
-        "summary": "As of January 1, 2026, Sri Lanka has reported 121,218 dengue cases and 87 deaths, according to the National Dengue Control Unit. The Western Province has the highest number of cases, with 61,533 recorded, followed by the Southern and Central Provinces.",
+        "headline": "10 kg of cocaine bound for Sri Lanka seized in Tamil Nadu, one detained",
+        "source": "Daily Mirror",
+        "summary": "Indian Customs officials have seized 10 kilograms of cocaine valued at INR 100 crore that was intended to be smuggled into Sri Lanka from Thoothukudi in Tamil Nadu. One individual has been detained.",
+        "link": "https://www.dailymirror.lk/breaking-news/10-kg-of-cocaine-bound-for-Sri-lanka-seized-in-Tamil-Nadu--one-detained/108-358014",
+        "language": "en",
         "tags": [
-          "dengue",
-          "public health",
-          "disease outbreak",
-          "health ministry"
+          "crime",
+          "drugs",
+          "smuggling",
+          "cocaine"
         ],
-        "why_it_matters": "The rising dengue cases and deaths highlight a significant public health concern that requires immediate attention and preventative measures for all residents."
+        "why_it_matters": "This seizure highlights ongoing efforts to curb illicit drug trafficking that could affect the safety and security within Sri Lanka."
+      },
+      {
+        "headline": "11 drivers test positive for narcotics during surprise checks at Galle Face",
+        "source": "Newswire",
+        "summary": "Eleven drivers have tested positive for narcotics use during a surprise vehicle inspection conducted at Galle Face.",
+        "link": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "narcotics",
+          "drug use",
+          "traffic safety"
+        ],
+        "why_it_matters": "This incident raises concerns about the prevalence of drug use among drivers, potentially impacting road safety for all commuters."
+      },
+      {
+        "headline": "India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP",
+        "source": "Daily Mirror",
+        "summary": "Establishing a land-based transport link between Sri Lanka and India through a bridge could provide a significant boost to the country’s economy, Opposition MP P. Digambaram said. The government has also given the nod to undertake a pre-feasibility study for this project.",
+        "link": "https://www.dailymirror.lk/breaking-news/India–Sri-Lanka-bridge-could-boost-Sri-Lanka’s-economy:-Opposition-MP/108-358011",
+        "language": "en",
+        "tags": [
+          "economy",
+          "infrastructure",
+          "trade",
+          "india-sri lanka relations"
+        ],
+        "why_it_matters": "A potential land bridge could significantly alter trade routes and economic opportunities, impacting employment and the cost of goods for Sri Lankans."
       }
     ],
     "international": [
       {
-        "headline": "Sri Lanka to crack down on visa overstays, illegal tourism business - Reuters",
-        "source": "Reuters",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONkJyNmNjQndWWjZEZDRkLTVqOVZyRUVhTzNVUDdRYm5OOUQ5X1VaOTJnYlo2RlhSM19MeUhnZ25XdGs1aUFGTWdwanZtQmtrZlFWMmw0a3JRQy1MNVVRYzNscFdLbGlraGpzc0lKSlYyLWdPOWgzdHgzVGgyQzBlRkF5dHdtVVJKWktuMXN2NVlwVjRVTFJpaS1kYURUNzJJWTNwU0c1NVNWQVNJd18yTkktaGJjUQ?oc=5",
-        "summary": "Sri Lanka plans to implement stricter measures to combat visa overstays and illegal tourism operations. This move aims to regulate the tourism sector and ensure compliance with immigration laws.",
+        "headline": "US and China agree to extend trade truce by six months",
+        "source": "Daily Mirror",
+        "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
+        "link": "https://www.dailymirror.lk/international/US-and-China-agree-to-extend-trade-truce-by-six-months/107-358013",
         "tags": [
-          "visa",
-          "immigration",
+          "economy",
+          "trade",
+          "us-china relations"
+        ],
+        "why_it_matters": "Extended trade truces between major economies can influence global supply chains and commodity prices, potentially affecting the cost of imported goods in Sri Lanka."
+      },
+      {
+        "headline": "French airline launches services to SL",
+        "source": "The Island",
+        "summary": "Frenchbee, a French airline, made its inaugural arrival in Colombo on December 20, 2026, after several years without a French airline operating scheduled services to Sri Lanka. This marks a significant development for the country’s international air connectivity.",
+        "link": "http://island.lk/french-airline-launches-services-to-sl/",
+        "tags": [
           "tourism",
-          "law enforcement"
+          "aviation",
+          "france-sri lanka relations"
         ],
-        "why_it_matters": "This policy directly impacts Sri Lankans working in or interacting with the tourism sector, as well as any diaspora members considering long-term stays or business ventures in the country."
+        "why_it_matters": "Increased direct flights from international carriers can boost tourism and potentially offer more competitive travel options for Sri Lankans and the diaspora."
       },
       {
-        "headline": "British Tourist Spends Four Years in Hiding in Sri Lanka Over Videos of Anti-Government Protests - PetaPixel",
-        "source": "PetaPixel",
-        "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQY0lkUXJWNlpXdnhGbk1pc28xc0J5RE5RNU5VcldXRmRuSG56cWZMOHpCTVdHc2lrSkMtSmpmX2lBZlhfakNIbTJwdmZIb1ZWYjVoRGFYUW9TdmRISEtfSWtOdkpDSWRha0ZESGhRX0l1eUIzMzdLUUJ5SW4xdDg5RTdrckg0SWdwa0hkclZydVc4RWpTWWtNV1U0bGFVM0lWSWJuLW1sSlpDbDhqYk50NEJMTTQ0b2xMNV95UjNkN0trSnl4M2taaHV3?oc=5",
-        "summary": "A British tourist reportedly spent four years in hiding in Sri Lanka due to concerns over videos of anti-government protests. The incident highlights potential risks faced by individuals engaging with political content in certain jurisdictions.",
-        "tags": [
-          "protest",
-          "human rights",
-          "travel safety",
-          "political unrest"
-        ],
-        "why_it_matters": "This case raises awareness about the potential legal and personal risks for both tourists and Sri Lankan citizens involved in political activities or content creation."
-      },
-      {
-        "headline": "2nd T20I (N), Sri Lanka tour of India at Cuttack, Dec 24 2026 - ESPN",
-        "source": "ESPN",
-        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxObUxsREdRVU1taXY0U3hnYnJkNllVOHhaN0Z3Q0JZT3dubDNScFJ2WjNGZkpPTUJ2aDNveHVMa3NIeVBWQ2xJX2RlcTRhSktfZTQweUNVREVhQVFrMFZiNTdBcWREcTNjUGgxaXdKX1hjOUQxRlk3ZkZJd1lWdGd5RnJmaGZaRzVXMkMyTkp3cVJweWlnRVE?oc=5",
-        "summary": "The second T20 International match between Sri Lanka and India is scheduled to take place in Cuttack on December 24, 2026. This is part of Sri Lanka's tour of India, featuring a series of cricket matches.",
-        "tags": [
-          "cricket",
-          "sports",
-          "Sri Lanka tour",
-          "India"
-        ],
-        "why_it_matters": "This match is of interest to Sri Lankan sports fans and the diaspora who follow cricket, with potential implications for the national team's performance and rankings."
-      },
-      {
-        "headline": "India create history against Sri Lanka, leave Pakistan behind with record-breaking T20I feat - Yahoo Sports",
-        "source": "Yahoo Sports",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZDc4Y1lUdXhVTEtNU2s3S2l1R2FYUFRCTkxOOUZ1c1BKRjhHamxuYWxyY29SUEJzTGdBWEw2WEwyVzNhY1dic095Q1ZrOHRqdkxhRkU0cTZHeERGUExuMDAyX1R0NTFndE5BM244a3k1eHQ1YzFFNVhMT0xtVkZTLXE0aDAzS3cxNVI4eFR2T0FlNFk?oc=5",
-        "summary": "India has achieved a historic T20I feat against Sri Lanka, surpassing Pakistan's previous record. This accomplishment marks a significant moment in T20 international cricket history.",
-        "tags": [
-          "cricket",
-          "sports",
-          "record",
-          "India",
-          "Sri Lanka"
-        ],
-        "why_it_matters": "This news is relevant to Sri Lankan cricket enthusiasts and reflects on the performance of the national team in international competitions."
-      },
-      {
-        "headline": "Sri Lankan leopard cubs at Port Lympne Reserve becoming active - BBC",
-        "source": "BBC",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5zdEVNQXNoa3NNcVFYUEcySTRCOVVfaDdMVEtHVlJvcnB6NEVDZVJBYm1JRFFWRWJxS0gtb2hza3hWZHZJVXY5MU5RLVgtVWRZR3VkQ1ZIUGRmaUE?oc=5",
-        "summary": "Sri Lankan leopard cubs at the Port Lympne Reserve are reportedly becoming more active. These cubs are part of conservation efforts for the endangered Sri Lankan leopard species.",
+        "headline": "Elephants in a Sri Lankan park kept only their closest companions after nearly 7 in 10 of the females around them died or left",
+        "source": "Yahoo (via Google News)",
+        "summary": "A study on elephants in a Sri Lankan park revealed that social structures changed significantly after a high mortality or departure rate among females. The remaining elephants formed smaller, closer companion groups.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONU81X3JjZXh5OVRZZGVXYW4yLUZNWHc3NFg3QjVtM2ltMlZHc3NHU25wRzBxV3M1QU5hSExvckRqdTlsa1FPeVhyZm1ONzhJRlBiMmpFYUZZRFJDd2M0aXp2NGxKN2JUM0NIbm56R3dGYnlYOHE3Tm9DYlFucEZDcGMzd0dsMVk5UWlOdG01WU5Hemc?oc=5",
         "tags": [
           "wildlife",
           "conservation",
-          "leopard",
-          "endangered species"
+          "elephants",
+          "sri lanka"
         ],
-        "why_it_matters": "This report highlights the conservation efforts for a species native to Sri Lanka, raising awareness about its status and the importance of international breeding programs."
+        "why_it_matters": "Research highlighting conservation challenges for Sri Lankan wildlife underscores the importance of international awareness and support for preserving the island's natural heritage."
       },
       {
-        "headline": "Gaza’s death toll hits 74,962 as Israeli attacks continue: Health Ministry",
-        "source": "The Island",
-        "link": "http://island.lk/gazas-death-toll-hits-74962-as-israeli-attacks-continue-health-ministry/",
-        "summary": "The death toll in Gaza has surpassed 74,962 as Israeli attacks persist, according to the enclave's Health Ministry. At least six Palestinians were reported killed in the past 24 hours, with dozens more injured.",
+        "headline": "BOI touts cost advantage but admits investment bottlenecks",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka's Board of Investment (BOI) is actively seeking Indian manufacturers, highlighting the island's lower labor costs and available raw materials. However, the BOI acknowledges that easing the investment process remains a challenge.",
+        "link": "https://www.dailymirror.lk/top-story/BOI-touts-cost-advantage-but-admits-investment-bottlenecks/155-357988",
         "tags": [
-          "Gaza",
-          "conflict",
-          "humanitarian crisis",
-          "Israel"
+          "economy",
+          "investment",
+          "foreign direct investment",
+          "business"
         ],
-        "why_it_matters": "This report addresses a major ongoing international humanitarian crisis, and while not directly impacting Sri Lanka, it informs global events and potential refugee or aid considerations."
+        "why_it_matters": "Efforts to attract foreign investment, particularly from India, can lead to job creation and economic growth, indirectly benefiting Sri Lankan residents."
+      },
+      {
+        "headline": "Champika decries govt.’s ‘misguided policies’ aggravating energy crisis",
+        "source": "The Island",
+        "summary": "Former Minister Patali Champika Ranawaka has criticized the government's energy policies, particularly concerning vehicle imports and electric vehicle taxes. He suggests reducing taxes on EVs to promote their adoption.",
+        "link": "http://island.lk/champika-decries-govt-s-misguided-policies-aggravating-energy-crisis/",
+        "tags": [
+          "energy",
+          "policy",
+          "transport",
+          "government criticism"
+        ],
+        "why_it_matters": "Discussions on energy policy and vehicle taxation can influence the cost of transportation and the availability of energy resources for the public."
+      },
+      {
+        "headline": "NPP went against own committee’s advice in abolishing ex-Presidents’ and MPs’ pensions",
+        "source": "The Island",
+        "summary": "The National People’s Power (NPP) government has reportedly abolished the entitlements of former Presidents and MPs, contrary to recommendations from a committee headed by former Supreme Court Justice K.T. Chitrasiri. This move affects spouses of assassinated MPs.",
+        "link": "http://island.lk/npp-went-against-own-committees-advice-in-abolishing-ex-presidents-and-mps-pensions/",
+        "tags": [
+          "governance",
+          "pensions",
+          "parliament",
+          "public policy"
+        ],
+        "why_it_matters": "Changes to pension and entitlement policies can have long-term implications for former public officials and their families, reflecting on the nation's social welfare system."
       }
     ]
   }

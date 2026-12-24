@@ -1,184 +1,197 @@
 {
-  "date": "2026-12-24",
-  "edition": "evening",
-  "generated_at": "2026-12-24T07:48:46.314850+00:00",
+  "date": "2026-12-25",
+  "edition": "morning",
+  "generated_at": "2026-12-24T19:06:43.035468+00:00",
   "content": {
     "top_stories": [
       {
         "headline": "President reshuffles responsibilities of 13 ministries",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake has revised the functions and responsibilities of 13 ministries through an extraordinary gazette notification. This reshuffling involves the transfer of institutions between ministries and the removal of others from their purview."
+        "summary": "President Anura Kumara Dissanayake has revised the functions and legislative responsibilities of 13 ministries through an Extraordinary Gazette notification. Several institutions have been transferred or removed from their existing purview as part of this restructuring."
       },
       {
-        "headline": "10 kg of cocaine bound for Sri Lanka seized in Tamil Nadu, one detained",
+        "headline": "No discussion on ETCA with India: Nalinda",
         "source": "Daily Mirror",
-        "summary": "Indian Customs officials have seized 10 kilograms of cocaine, valued at INR 100 crore, which was intended for smuggling into Sri Lanka. One individual has been detained in connection with the seizure in Tamil Nadu."
+        "summary": "Cabinet Spokesman Minister Nalinda Jayatissa has clarified that the government is not currently engaged in discussions regarding the Economic and Technology Cooperation Agreement (ETCA) with India. This statement follows recent reports suggesting a resumption of negotiations on the agreement."
       },
       {
-        "headline": "Evening thunderstorms expected in several areas today",
-        "source": "Daily Mirror",
-        "summary": "The Department of Meteorology has issued a warning for thundershowers in several parts of the country this evening and tonight. Some areas may experience heavy rainfall of up to 75 mm."
+        "headline": "19 Iranian Tankers Still Lying Empty off Sri Lanka",
+        "source": "The Maritime Executive",
+        "summary": "Nineteen Iranian oil tankers remain idle and empty off the coast of Sri Lanka. The prolonged presence of these vessels raises questions about their operational status and any potential implications for regional maritime activity."
       }
     ],
     "local": [
       {
-        "headline": "Evening thunderstorms expected in several areas today",
-        "source": "Daily Mirror",
-        "summary": "The Department of Meteorology has warned of thundershowers in several parts of the country this evening and tonight, with some areas likely to experience fairly heavy rainfall of around 75 mm.",
-        "link": "https://www.dailymirror.lk/breaking-news/Evening-thunderstorms-expected-in-several-areas-today/108-358009",
-        "language": "en",
-        "tags": [
-          "weather",
-          "thunderstorms",
-          "rainfall warning"
-        ],
-        "why_it_matters": "Residents should be aware of potential disruptions and safety precautions due to expected heavy rainfall and thunderstorms."
-      },
-      {
-        "headline": "Weather Alert : Amber warning issued for severe lightning in 13 districts",
-        "source": "Newswire",
-        "summary": "The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers in several areas across 13 districts.",
-        "link": "https://www.newswire.lk/2026/12/24/weather-alert-amber-warning-issued-for-severe-lightning-in-13-districts/",
-        "language": "en",
-        "tags": [
-          "weather alert",
-          "lightning",
-          "thunderstorms"
-        ],
-        "why_it_matters": "The amber warning indicates a higher risk of severe weather, necessitating vigilance and preparedness for potential dangers from lightning and heavy storms."
-      },
-      {
         "headline": "President reshuffles responsibilities of 13 ministries",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake has issued an Extraordinary Gazette notification revising the functions, institutions and legislative responsibilities assigned to 13 ministries. Several institutions have been transferred between ministries, while others have been removed from their purview.",
+        "summary": "President Anura Kumara Dissanayake has revised the functions and legislative responsibilities of 13 ministries through an Extraordinary Gazette notification. Several institutions have been transferred or removed from their existing purview as part of this restructuring.",
         "link": "https://www.dailymirror.lk/breaking-news/President-reshuffles-responsibilities-of-13-ministries/108-358000",
         "language": "en",
         "tags": [
-          "governance",
+          "government",
+          "administration",
           "ministries",
-          "government policy"
+          "restructuring"
         ],
-        "why_it_matters": "Changes in ministry responsibilities can impact the direction and implementation of government services and policies that affect citizens."
+        "why_it_matters": "These changes in ministerial responsibilities could impact the direction and implementation of policies affecting public services and national development."
       },
       {
-        "headline": "10 kg of cocaine bound for Sri Lanka seized in Tamil Nadu, one detained",
+        "headline": "No discussion on ETCA with India: Nalinda",
         "source": "Daily Mirror",
-        "summary": "Indian Customs officials have seized 10 kilograms of cocaine valued at INR 100 crore that was intended to be smuggled into Sri Lanka from Thoothukudi in Tamil Nadu. One individual has been detained.",
-        "link": "https://www.dailymirror.lk/breaking-news/10-kg-of-cocaine-bound-for-Sri-lanka-seized-in-Tamil-Nadu--one-detained/108-358014",
+        "summary": "Cabinet Spokesman Minister Nalinda Jayatissa has clarified that the government is not currently engaged in discussions regarding the Economic and Technology Cooperation Agreement (ETCA) with India. This statement follows recent reports suggesting a resumption of negotiations on the agreement.",
+        "link": "https://www.dailymirror.lk/breaking-news/No-discussion-on-ETCA-with-India:-Nalinda/108-358024",
         "language": "en",
         "tags": [
-          "crime",
-          "drugs",
-          "smuggling",
-          "cocaine"
-        ],
-        "why_it_matters": "This seizure highlights ongoing efforts to curb illicit drug trafficking that could affect the safety and security within Sri Lanka."
-      },
-      {
-        "headline": "11 drivers test positive for narcotics during surprise checks at Galle Face",
-        "source": "Newswire",
-        "summary": "Eleven drivers have tested positive for narcotics use during a surprise vehicle inspection conducted at Galle Face.",
-        "link": "https://www.newswire.lk/2026/12/24/11-drivers-test-positive-for-narcotics-during-surprise-checks-at-galle-face/",
-        "language": "en",
-        "tags": [
-          "crime",
-          "narcotics",
-          "drug use",
-          "traffic safety"
-        ],
-        "why_it_matters": "This incident raises concerns about the prevalence of drug use among drivers, potentially impacting road safety for all commuters."
-      },
-      {
-        "headline": "India–Sri Lanka bridge could boost Sri Lanka’s economy: Opposition MP",
-        "source": "Daily Mirror",
-        "summary": "Establishing a land-based transport link between Sri Lanka and India through a bridge could provide a significant boost to the country’s economy, Opposition MP P. Digambaram said. The government has also given the nod to undertake a pre-feasibility study for this project.",
-        "link": "https://www.dailymirror.lk/breaking-news/India–Sri-Lanka-bridge-could-boost-Sri-Lanka’s-economy:-Opposition-MP/108-358011",
-        "language": "en",
-        "tags": [
-          "economy",
-          "infrastructure",
+          "ETCA",
+          "India",
           "trade",
-          "india-sri lanka relations"
+          "government policy",
+          "negotiations"
         ],
-        "why_it_matters": "A potential land bridge could significantly alter trade routes and economic opportunities, impacting employment and the cost of goods for Sri Lankans."
+        "why_it_matters": "The status of the ETCA agreement is crucial for Sri Lankan businesses seeking to expand trade and investment opportunities with India."
+      },
+      {
+        "headline": "Ranil strongly backed proposed India-Sri Lanka land bridge, says Tharoor",
+        "source": "Daily Mirror",
+        "summary": "Indian Congress MP Shashi Tharoor stated that former President Ranil Wickremesinghe was a strong proponent of the proposed land bridge connecting India and Sri Lanka. He also noted that the project remains a topic of discussion and debate within Sri Lanka.",
+        "link": "https://www.dailymirror.lk/breaking-news/Ranil-strongly-backed-proposed-India-Sri-Lanka-land-bridge--says-Tharoor/108-358021",
+        "language": "en",
+        "tags": [
+          "land bridge",
+          "India",
+          "infrastructure",
+          "connectivity",
+          "Ranil Wickremesinghe"
+        ],
+        "why_it_matters": "This potential infrastructure project could significantly alter trade routes and economic integration between Sri Lanka and India."
+      },
+      {
+        "headline": "Govt gives go-ahead for feasibility study",
+        "source": "Daily Mirror",
+        "summary": "The government has approved a pre-feasibility study for the proposed land bridge connecting Sri Lanka and India. This study is expected to identify environmental and logistical challenges associated with the project.",
+        "link": "https://www.dailymirror.lk/top-story/Govt-gives-go-ahead-for-feasibility-study/155-357937",
+        "language": "en",
+        "tags": [
+          "land bridge",
+          "feasibility study",
+          "infrastructure",
+          "India",
+          "government"
+        ],
+        "why_it_matters": "The initiation of a feasibility study for a land bridge indicates potential future developments in regional connectivity and trade."
+      },
+      {
+        "headline": "Air Astana arrives in Sri Lanka, strengthening international connectivity",
+        "source": "Newswire",
+        "summary": "Air Astana has commenced operations at Bandaranaike International Airport, adding another airline to Sri Lanka’s international air route network. This expansion enhances global connectivity for travelers and trade.",
+        "link": "https://www.newswire.lk/2026/12/24/air-astana-arrives-in-sri-lanka-strengthening-international-connectivity/",
+        "language": "en",
+        "tags": [
+          "aviation",
+          "connectivity",
+          "tourism",
+          "Air Astana"
+        ],
+        "why_it_matters": "Increased airline services can lead to more travel options, potentially boosting tourism and facilitating easier access for Sri Lankans abroad."
+      },
+      {
+        "headline": "Sri Lanka tourist arrivals surpass 2.3 million in 2026",
+        "source": "Newswire",
+        "summary": "Sri Lanka has welcomed over 2.3 million tourists in 2026, with arrivals since January exceeding 2,301,021. This figure indicates a strong performance in the tourism sector for the year.",
+        "link": "https://www.newswire.lk/2026/12/24/sri-lanka-tourist-arrivals-surpass-2-3-million-in-2026/",
+        "language": "en",
+        "tags": [
+          "tourism",
+          "arrivals",
+          "economy",
+          "travel"
+        ],
+        "why_it_matters": "A robust tourism sector contributes significantly to foreign exchange earnings, benefiting the Sri Lankan economy and employment."
       }
     ],
     "international": [
       {
-        "headline": "US and China agree to extend trade truce by six months",
-        "source": "Daily Mirror",
-        "summary": "The US and China have agreed to extend their trade truce by six months, Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced on Wednesday.",
-        "link": "https://www.dailymirror.lk/international/US-and-China-agree-to-extend-trade-truce-by-six-months/107-358013",
+        "headline": "19 Iranian Tankers Still Lying Empty off Sri Lanka",
+        "source": "The Maritime Executive",
+        "summary": "Nineteen Iranian oil tankers remain idle and empty off the coast of Sri Lanka. The prolonged presence of these vessels raises questions about their operational status and any potential implications for regional maritime activity.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ?oc=5",
         "tags": [
-          "economy",
-          "trade",
-          "us-china relations"
+          "Iran",
+          "tankers",
+          "maritime",
+          "oil",
+          "Sri Lanka waters"
         ],
-        "why_it_matters": "Extended trade truces between major economies can influence global supply chains and commodity prices, potentially affecting the cost of imported goods in Sri Lanka."
+        "why_it_matters": "The presence of numerous idle tankers off Sri Lanka's coast could impact shipping lanes and potentially signal economic issues in the oil trade relevant to global markets."
+      },
+      {
+        "headline": "India vs Sri Lanka, Highlights: Ishan Kishan, Indian bowlers shine as hosts clinch T20I series against Sri Lanka",
+        "source": "The Times of India",
+        "summary": "India secured a T20I series victory against Sri Lanka, with Ishan Kishan and the Indian bowlers delivering strong performances. This win marks another chapter in the ongoing cricketing rivalry between the two nations.",
+        "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxQYkstbUo0UGNUSE1nZGFFcFBhSjVPeDAyNEt4aF9obnllVlNLUkhpT2pXTFdRS25ZVVdCM0I4YVRKamlfZDQ0TUFGVE1ZZG5PTUZQeG9wR2ZpZ3BqaXdkZ1didXBmYS16dXRGZ0Z4NjMwU2NRRVc5ZmtGbU9YU3hSRHRKUDBhdWlfeFJFVld1eGU3ejVlQnlCQjA3QVVPX2N6LWpqLWM5T3k0Rm5QdGpHNkI1QU5CUzUwZmc3ckJJT1ZhQm9mTEJFMC1GUGNVT3lPa2oxMUpkcTluekFzcFAyel9udmQ0TmhVYzJfbTFRWG5jSEZzTDRySlU5V2VVY1VGa09SQVhJTDlZbk9NQWEwTXl5SnBBT0lLdHJWTTYyaFg3MDY4cXN0X0dGSlNXNzZlZ192eTR6bTFfUdIBvwJBVV95cUxNY09ES3h5bkVadzM0ZXJaRHl4MkR4cHhGcXg0RnBvU1FOUzJqaXhfS1NWektMOHdCaXB2cFdSTDFwTTltd0xObnFiMU9MN1pHQjJEb01zUy1aMTAtaHhsUTU4UjE4LTFaYlZiZzF3cjVaby1YbXBfNkpKQ2EtSkk1YXpDbFpwMXgyOUZSMTZWVzhQaWZ0NVhyOTZTX2RWYzZMdjBUU3hpU213a2dxd0cybUtKUjlOUXNiU1ZEdnc1ZE1UTTlHZlktSGx0OWd2VE84eFZZSGJENzhWdGdVSUxLZDQyaVV1c0dGcmV6Znd3Zk5MME9qY1BQN0VwbElhR25SWXlRN0dZQTVKaFRYRGtHUlJsYkRhNTFUNjMxT3hYTXgzVC1PNi1fdXBKZER6aGllTElfcmZLNmJlUFNaRVR3?oc=5",
+        "tags": [
+          "cricket",
+          "India",
+          "Sri Lanka",
+          "T20",
+          "sports"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is a matter of national pride and engagement for many Sri Lankans."
+      },
+      {
+        "headline": "Bombing at funeral in northwest Pakistan kills at least 19",
+        "source": "Daily Mirror",
+        "summary": "A suspected suicide bombing at a funeral in Pakistan's Khyber district resulted in at least 19 fatalities and numerous injuries. This incident highlights ongoing security challenges in the region.",
+        "link": "https://www.dailymirror.lk/breaking-news/Bombing-at-funeral-in-northwest-Pakistan-kills-at-least-19/108-358026",
+        "tags": [
+          "Pakistan",
+          "bombing",
+          "terrorism",
+          "security",
+          "emergency"
+        ],
+        "why_it_matters": "While not directly impacting Sri Lanka, such incidents in neighboring regions underscore the broader geopolitical instability that can affect global security and potentially influence regional dynamics."
+      },
+      {
+        "headline": "Foreign Minister Vijitha Herath concludes official visit to Rwanda",
+        "source": "Daily Mirror",
+        "summary": "Minister of Foreign Affairs, Foreign Employment and Tourism, Vijitha Herath, has completed a three-day official visit to Rwanda. During the visit, he held discussions with senior Rwandan government officials, including the Prime Minister.",
+        "link": "https://www.dailymirror.lk/breaking-news/Foreign-Minister-Vijitha-Herath-concludes-official-visit-to-Rwanda/108-358025",
+        "tags": [
+          "Rwanda",
+          "diplomacy",
+          "foreign relations",
+          "Minister"
+        ],
+        "why_it_matters": "Engagements between Sri Lankan ministers and foreign governments can lead to new trade agreements, economic opportunities, or improved diplomatic ties beneficial to Sri Lanka."
       },
       {
         "headline": "French airline launches services to SL",
         "source": "The Island",
-        "summary": "Frenchbee, a French airline, made its inaugural arrival in Colombo on December 20, 2026, after several years without a French airline operating scheduled services to Sri Lanka. This marks a significant development for the country’s international air connectivity.",
+        "summary": "Frenchbee, a French airline, has commenced scheduled services to Colombo, marking the return of a French carrier after several years. This development is seen as significant for reviving aviation and tourism ties between France and Sri Lanka.",
         "link": "http://island.lk/french-airline-launches-services-to-sl/",
         "tags": [
-          "tourism",
           "aviation",
-          "france-sri lanka relations"
+          "France",
+          "tourism",
+          "connectivity",
+          "airlines"
         ],
-        "why_it_matters": "Increased direct flights from international carriers can boost tourism and potentially offer more competitive travel options for Sri Lankans and the diaspora."
+        "why_it_matters": "The introduction of new flight routes by international airlines can improve accessibility for tourists and business travelers, benefiting Sri Lanka's tourism and trade sectors."
       },
       {
-        "headline": "Elephants in a Sri Lankan park kept only their closest companions after nearly 7 in 10 of the females around them died or left",
-        "source": "Yahoo (via Google News)",
-        "summary": "A study on elephants in a Sri Lankan park revealed that social structures changed significantly after a high mortality or departure rate among females. The remaining elephants formed smaller, closer companion groups.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONU81X3JjZXh5OVRZZGVXYW4yLUZNWHc3NFg3QjVtM2ltMlZHc3NHU25wRzBxV3M1QU5hSExvckRqdTlsa1FPeVhyZm1ONzhJRlBiMmpFYUZZRFJDd2M0aXp2NGxKN2JUM0NIbm56R3dGYnlYOHE3Tm9DYlFucEZDcGMzd0dsMVk5UWlOdG01WU5Hemc?oc=5",
+        "headline": "Free spectacles programme for university students to continue in 2027",
+        "source": "Newswire",
+        "summary": "The President’s Fund initiative offering free spectacles to university students with vision impairments will be extended throughout 2027. This program aims to support the educational needs of affected students.",
+        "link": "https://www.newswire.lk/2026/12/24/free-spectacles-programme-for-university-students-to-continue-in-2027/",
         "tags": [
-          "wildlife",
-          "conservation",
-          "elephants",
-          "sri lanka"
+          "education",
+          "students",
+          "health",
+          "social welfare",
+          "spectacles"
         ],
-        "why_it_matters": "Research highlighting conservation challenges for Sri Lankan wildlife underscores the importance of international awareness and support for preserving the island's natural heritage."
-      },
-      {
-        "headline": "BOI touts cost advantage but admits investment bottlenecks",
-        "source": "Daily Mirror",
-        "summary": "Sri Lanka's Board of Investment (BOI) is actively seeking Indian manufacturers, highlighting the island's lower labor costs and available raw materials. However, the BOI acknowledges that easing the investment process remains a challenge.",
-        "link": "https://www.dailymirror.lk/top-story/BOI-touts-cost-advantage-but-admits-investment-bottlenecks/155-357988",
-        "tags": [
-          "economy",
-          "investment",
-          "foreign direct investment",
-          "business"
-        ],
-        "why_it_matters": "Efforts to attract foreign investment, particularly from India, can lead to job creation and economic growth, indirectly benefiting Sri Lankan residents."
-      },
-      {
-        "headline": "Champika decries govt.’s ‘misguided policies’ aggravating energy crisis",
-        "source": "The Island",
-        "summary": "Former Minister Patali Champika Ranawaka has criticized the government's energy policies, particularly concerning vehicle imports and electric vehicle taxes. He suggests reducing taxes on EVs to promote their adoption.",
-        "link": "http://island.lk/champika-decries-govt-s-misguided-policies-aggravating-energy-crisis/",
-        "tags": [
-          "energy",
-          "policy",
-          "transport",
-          "government criticism"
-        ],
-        "why_it_matters": "Discussions on energy policy and vehicle taxation can influence the cost of transportation and the availability of energy resources for the public."
-      },
-      {
-        "headline": "NPP went against own committee’s advice in abolishing ex-Presidents’ and MPs’ pensions",
-        "source": "The Island",
-        "summary": "The National People’s Power (NPP) government has reportedly abolished the entitlements of former Presidents and MPs, contrary to recommendations from a committee headed by former Supreme Court Justice K.T. Chitrasiri. This move affects spouses of assassinated MPs.",
-        "link": "http://island.lk/npp-went-against-own-committees-advice-in-abolishing-ex-presidents-and-mps-pensions/",
-        "tags": [
-          "governance",
-          "pensions",
-          "parliament",
-          "public policy"
-        ],
-        "why_it_matters": "Changes to pension and entitlement policies can have long-term implications for former public officials and their families, reflecting on the nation's social welfare system."
+        "why_it_matters": "While primarily a domestic program, its continuation highlights a focus on public services that could be emulated or observed by international social welfare initiatives."
       }
     ]
   }

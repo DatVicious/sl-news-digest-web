@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-26",
+  "edition": "morning",
+  "generated_at": "2026-12-25T18:56:09.542353+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+        "source": "Daily Mirror - Top Story",
+        "summary": "President Anura Kumara Dissanayake has called on all Sri Lankans to join hands with renewed determination in a collective endeavor to revive the nation’s economy, rebuild shattered lives and rekindle fading hopes as Sri Lanka work together towards transformation."
+      },
+      {
+        "headline": "Minor flood alert issued for low-lying areas along Mahaweli River",
+        "source": "NEWSWIRE",
+        "summary": "Minor flooding is possible in low-lying areas along the Mahaweli River over the next 48 hours due to rainfall in the catchment areas. Residents in these areas are advised to remain vigilant and follow instructions from authorities."
+      },
+      {
+        "headline": "Opposition turns to IPU, CPA over rejection of no-confidence motion against Speaker",
+        "source": "The Island",
+        "summary": "SJB frontliner and MP Ajith P. Perera stated that Opposition MPs have submitted complaints to the Inter-Parliamentary Union (IPU) and the Commonwealth Parliamentary Association (CPA) regarding the rejection of a no-confidence motion against the Speaker."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Minor flood alert issued for low-lying areas along Mahaweli River",
+        "source": "NEWSWIRE",
+        "summary": "Minor flooding is possible in low-lying areas along the Mahaweli River over the next 48 hours due to rainfall in the catchment areas. Residents in these areas are advised to remain vigilant and follow instructions from authorities.",
+        "link": "https://www.newswire.lk/2026/12/25/minor-flood-alert-issued-for-low-lying-areas-along-mahaweli-river/",
+        "language": "en",
+        "tags": [
+          "flood alert",
+          "mahaweli river",
+          "weather",
+          "disaster preparedness"
+        ],
+        "why_it_matters": "This directly impacts communities living near the Mahaweli River, necessitating preparedness for potential displacement and disruption."
+      },
+      {
+        "headline": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+        "source": "Daily Mirror - Top Story",
+        "summary": "President Anura Kumara Dissanayake has called on all Sri Lankans to join hands with renewed determination in a collective endeavor to revive the nation’s economy, rebuild shattered lives and rekindle fading hopes as Sri Lanka work together towards transformation.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-urges-Sri-Lankans-to-unite-in-rebuilding-the-nation-in-Christmas-Message/108-358033",
+        "language": "en",
+        "tags": [
+          "president",
+          "christmas message",
+          "national unity",
+          "economic recovery"
+        ],
+        "why_it_matters": "This message from the President sets a tone for national priorities and calls for collective effort in overcoming economic challenges."
+      },
+      {
+        "headline": "President reshuffles responsibilities of 13 ministries",
+        "source": "Daily Mirror - Top Story",
+        "summary": "President Anura Kumara Dissanayake has issued an Extraordinary Gazette notification revising the functions, institutions and legislative responsibilities assigned to 13 ministries. Several institutions have been transferred between ministries or removed from their purview.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-reshuffles-responsibilities-of-13-ministries/108-358000",
+        "language": "en",
+        "tags": [
+          "government",
+          "ministries",
+          "administrative changes",
+          "governance"
+        ],
+        "why_it_matters": "Changes in ministerial responsibilities can affect policy implementation and public service delivery across various sectors."
+      },
+      {
+        "headline": "No discussion on ETCA with India: Nalinda",
+        "source": "Daily Mirror - Top Story",
+        "summary": "Cabinet Spokesman Minister Nalinda Jayatissa clarified that the government is not currently engaged in discussions with India regarding the Economic and Technology Cooperation Agreement (ETCA), despite recent reports suggesting negotiations had resumed.",
+        "link": "https://www.dailymirror.lk/breaking-news/No-discussion-on-ETCA-with-India:-Nalinda/108-358024",
+        "language": "en",
+        "tags": [
+          "etca",
+          "india relations",
+          "trade agreement",
+          "government policy"
+        ],
+        "why_it_matters": "Clarification on the ETCA impacts potential trade and economic integration policies between Sri Lanka and India."
+      },
+      {
+        "headline": "Two women remanded over alleged Israel job scam",
+        "source": "Daily Mirror - Breaking",
+        "summary": "Two women arrested for an alleged foreign employment scam, promising jobs in Israel, have been remanded until January 5 by the Negombo Magistrate’s Court. The scam involved misleading individuals with false job offers abroad.",
+        "link": "https://www.dailymirror.lk/breaking-news/Two-women-remanded-over-alleged-Israel-job-scam/108-358049",
+        "language": "en",
+        "tags": [
+          "job scam",
+          "israel",
+          "employment fraud",
+          "crime"
+        ],
+        "why_it_matters": "This highlights the risks and legal ramifications for Sri Lankans seeking overseas employment and potential exploitation by fraudulent agencies."
+      },
+      {
+        "headline": "PHIs take legal action against over 5,000 businesses during festive season",
+        "source": "NEWSWIRE",
+        "summary": "Public Health Inspectors (PHIs) have initiated legal action against 5,012 commercial establishments for selling food unfit for consumption during the festive season. This crackdown aims to ensure public health and food safety standards are maintained.",
+        "link": "https://www.newswire.lk/2026/12/25/phis-take-legal-action-against-over-5000-businesses-during-festive-season/",
+        "language": "en",
+        "tags": [
+          "public health",
+          "food safety",
+          "consumer protection",
+          "enforcement"
+        ],
+        "why_it_matters": "This ensures the safety and quality of food consumed by the public, especially during festive periods when consumption increases."
+      }
+    ],
+    "international": [
+      {
+        "headline": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+        "source": "Google News - Sri Lanka",
+        "summary": "Insights from wildlife rangers regarding elephant behaviour and feeding patterns in Sri Lanka could lead to new strategies for human-elephant coexistence. This knowledge aims to mitigate human-wildlife conflict.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3RtcEktNG9SSV9BSGNibXFNRkRXNU5UcE13NFRRQ0V3bWRDR3J3YVRRYkNjM005UW9feWNUZWJwajJpdkY2TndobkhqLTdfb0NMMkZKVGNPTDF2anZKYnFmbktEbklfQ1N2TE5VS0QzZzN5SEhsQWJJcVVjZWxQM045ZnJzNnlYRlRQc3pLd21QaXQwdWVxVTlTX0lCR0VXMS1rdldjSDFMOTllVEE1NE41TjFpVlFuM1dGbWt6TXrSAcYBQVVfeXFMTXlhZl81QjFueVdHR3dIbVg3ZkduY1BNbXBIazFJMktUREJrd1hWWTY5aDFVUTBQLVRpSElhamtuUjMxZEZDZ0JMT1lwOHhfYWR5NmZpMXNBeEJQdG1QaWNIVFBGR01qR2lfRzhONU1KVHBoX05Xc0phdDc4S1NfQWNKX2VtYml4cUpEVTVmTnJMV1YtY0stdEN4OEV2elh6RTZCV1AyVERicXhIejZteHl5UXNQUXd6YVAwbkRsaHd0NFo3anJB?oc=5",
+        "tags": [
+          "wildlife",
+          "elephants",
+          "conservation",
+          "human-wildlife conflict",
+          "sri lanka"
+        ],
+        "why_it_matters": "Understanding these conservation efforts is relevant to Sri Lanka's biodiversity and potential tourism revenue, while also impacting rural communities."
+      },
+      {
+        "headline": "Recent Match Report - India vs Sri Lanka 2nd T20I 2026 | cricinfo.com",
+        "source": "Google News - Sri Lanka",
+        "summary": "This is a match report detailing the India vs Sri Lanka 2nd T20I played in 2026. It provides an analysis of the game, key performances, and the outcome.",
+        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMDRHekxLRWxmTUVEQUxpTzM1NXN5VldnUEd4c05VZ1B5Sm5rVFFWbVVPX0o0bDZHWmRNTGtfdTRiQy04RXBrOGJ0M2QtSEJhZFdRYVUtMk5PMkY4WTJDcWlLVFhzU2x1aXFzVTNZVEFpX0tCNDVqdWxxYjNteFNqRmRVUkFjZjRYZldLMzdpVWVNaHJB?oc=5",
+        "tags": [
+          "cricket",
+          "india",
+          "sri lanka",
+          "t20i",
+          "sports"
+        ],
+        "why_it_matters": "Cricket matches between India and Sri Lanka are highly anticipated and influence national sentiment and the diaspora's engagement with sports."
+      },
+      {
+        "headline": "'Has been in and out for a long time': Mohammed Siraj should get a chance in last T20I against Sri Lanka, says Ajit Agarkar",
+        "source": "Google News - Sri Lanka",
+        "summary": "Ajit Agarkar, a former Indian cricketer, believes that Mohammed Siraj deserves an opportunity to play in the final T20I against Sri Lanka. He noted Siraj's inconsistent presence in the team.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSVlqWkxWLVRXZk9xUlhLb3Z2VUpFTklSd0kwQ29FeUpfTnhsUF9NQ21PN7hHYXBfdzNVaHNsZE4ybWNUNFR0SVFrOXBOZkkzODM0U3BTYWloR2o5SHVJblp0Z3JTWWJIajQ1clpZZ1BRaEc5Vml0MkhFdXVId3lwSDNnVmg1dmJZQmNwNnRXbUlfZw?oc=5",
+        "tags": [
+          "cricket",
+          "india",
+          "sri lanka",
+          "mohammed siraj",
+          "selection"
+        ],
+        "why_it_matters": "Player selections in high-profile matches involving Sri Lanka can impact team performance and fan interest both domestically and internationally."
+      },
+      {
+        "headline": "'Sometimes you tend to take it on your ego': Irfan Pathan on Ishan Kishan's fighting 82 vs Sri Lanka",
+        "source": "Google News - Sri Lanka",
+        "summary": "Former Indian cricketer Irfan Pathan commented on Ishan Kishan's performance, specifically his 82 runs against Sri Lanka, suggesting that personal pride can sometimes influence a player's approach.",
+        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPT3FfWGVFaGtPLU5SSklyVnlyRTJCLUhLOThCNFJqVEp0VDdnMkV6R1JfMGNaODRLOEstd0JJVmE2OFc4Zjg3eE5qRlRCLWtib1ptcm9pSzAtV1lKOHRUUUppZDhzaFdCY0FmVUVSR0FZcmJjaDhUeEdPTlFVTGphdFR3THk2MzloM1kzYXlkUWZoZw?oc=5",
+        "tags": [
+          "cricket",
+          "india",
+          "sri lanka",
+          "ishan kishan",
+          "player performance"
+        ],
+        "why_it_matters": "Analysis of player performance in matches against Sri Lanka is of interest to cricket enthusiasts and the Sri Lankan diaspora."
+      },
+      {
+        "headline": "Iran’s FM says reopening Strait of Hormuz depends on US halting ‘aggression’ and ending war",
+        "source": "Daily Mirror - Breaking",
+        "summary": "Iranian Foreign Minister Abbas Araghchi stated that Iran cannot be isolated and that reopening the Strait of Hormuz is contingent on the United States ceasing 'aggression' and ending the war. This statement was reported by Al Jazeera, citing the Tasnim news agency.",
+        "link": "https://www.dailymirror.lk/international/Iran’s-FM-says-reopening-Strait-of-Hormuz-depends-on-US-halting-‘aggression’-and-ending-war/107-358050",
+        "language": "en",
+        "tags": [
+          "iran",
+          "strait of hormuz",
+          "geopolitics",
+          "international relations",
+          "oil prices"
+        ],
+        "why_it_matters": "Any disruption in the Strait of Hormuz, a major oil transit route, can lead to increased global energy prices which would directly impact Sri Lanka's import costs and economy."
+      },
+      {
+        "headline": "Sri Lanka, Rwanda sign two MoUs as Vijitha Herath concludes African visit",
+        "source": "Daily Mirror - Breaking",
+        "summary": "Foreign Affairs Minister Vijitha Herath concluded a three-day visit to Rwanda, during which both nations signed two Memoranda of Understanding (MoUs). These agreements aim to bolster cooperation in tourism and facilitate visa-free travel for diplomatic, official, and service passport holders.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka--Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052",
+        "language": "en",
+        "tags": [
+          "rwanda",
+          "mous",
+          "tourism",
+          "diplomacy",
+          "foreign relations"
+        ],
+        "why_it_matters": "These MoUs can open new avenues for Sri Lankan tourism and potentially ease travel for Sri Lankans with diplomatic or official duties in Rwanda."
+      }
+    ]
+  }
+}

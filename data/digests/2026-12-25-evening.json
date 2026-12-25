@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-25",
+  "edition": "evening",
+  "generated_at": "2026-12-25T08:00:37.597899+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has called on all Sri Lankans to join hands with renewed determination in a collective endeavour to revive the nation’s economy and rebuild shattered lives. His message emphasized working together towards national transformation during this festive season."
+      },
+      {
+        "headline": "Showery weather condition in the Eastern, Uva and North-central provinces and eastern slopes of the central hills is expected to enhance today.",
+        "source": "The Island",
+        "summary": "Due to active North-east Monsoon conditions, showery weather is expected to enhance today in the Eastern, Uva, and North-central provinces, along with the eastern slopes of the central hills. Misty conditions may also prevail in the Western and Sabaragamuwa provinces."
+      },
+      {
+        "headline": "India beat Sri Lanka by 30 runs: Second T20 International – as it happened",
+        "source": "Al Jazeera",
+        "summary": "India secured a victory against Sri Lanka by 30 runs in the Second T20 International match. The outcome of this match is significant for the ongoing cricketing series between the two nations."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Cancer patients wait months as costly treatment machines remain idle",
+        "source": "Daily Mirror",
+        "summary": "Cancer patients are facing prolonged waiting times for radiation therapy due to expensive Linear Accelerator (LINAC) machines being unused. These machines, installed at Badulla and Hambantota General Hospitals, remain idle, raising concerns about the delayed operationalisation of public healthcare facilities.",
+        "link": "https://www.dailymirror.lk/breaking-news/Cancer-patients-wait-months-as-costly-treatment-machines-remain-idle/108-358044",
+        "language": "en",
+        "tags": [
+          "healthcare",
+          "cancer treatment",
+          "public services",
+          "equipment"
+        ],
+        "why_it_matters": "This directly impacts the health and well-being of cancer patients by delaying critical treatments."
+      },
+      {
+        "headline": "President reshuffles responsibilities of 13 ministries",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has issued an Extraordinary Gazette notification altering the functions and responsibilities of 13 ministries. This reshuffle involves the transfer of institutions between ministries and the removal of some from existing purview.",
+        "link": "https://www.dailymirror.lk/breaking-news/President-reshuffles-responsibilities-of-13-ministries/108-358000",
+        "language": "en",
+        "tags": [
+          "governance",
+          "ministries",
+          "government policy",
+          "administration"
+        ],
+        "why_it_matters": "Changes in ministry responsibilities can affect the direction and implementation of various government policies impacting citizens."
+      },
+      {
+        "headline": "IRD surpasses 2026 revenue target, collects Rs. 2,645.5 billion",
+        "source": "NEWSWIRE",
+        "summary": "The Inland Revenue Department (IRD) has exceeded its revenue targets for 2026, collecting Rs. 2,645.5 billion. This achievement indicates a strong performance in tax collection for the fiscal year.",
+        "link": "https://www.newswire.lk/2026/12/25/ird-surpasses-2026-revenue-target-collects-rs-2645-5-billion/",
+        "language": "en",
+        "tags": [
+          "economy",
+          "tax revenue",
+          "IRD",
+          "government finance"
+        ],
+        "why_it_matters": "Strong government revenue collection can contribute to fiscal stability and the funding of public services."
+      },
+      {
+        "headline": "85 prisoners granted presidential pardon for Christmas",
+        "source": "Daily Mirror",
+        "summary": "A total of 85 prisoners have received a presidential pardon to commemorate Christmas Day. Of these, 32 individuals are scheduled for release today.",
+        "link": "https://www.dailymirror.lk/breaking-news/85-prisoners-granted-presidential-pardon-for-Christmas/108-358042",
+        "language": "en",
+        "tags": [
+          "governance",
+          "pardon",
+          "criminal justice",
+          "festivals"
+        ],
+        "why_it_matters": "Presidential pardons can affect individuals within the justice system and their families."
+      },
+      {
+        "headline": "22 years since the tsunami: Sri Lanka to remember disaster victims tomorrow",
+        "source": "NEWSWIRE",
+        "summary": "Sri Lanka is set to commemorate National Safety Day tomorrow, marking the 22nd anniversary of the devastating 2004 tsunami. The nation will remember the victims of this catastrophic natural disaster.",
+        "link": "https://www.newswire.lk/2026/12/25/22-years-since-the-tsunami-sri-lanka-to-remember-disaster-victims-tomorrow/",
+        "language": "en",
+        "tags": [
+          "disaster",
+          "tsunami",
+          "remembrance",
+          "national safety"
+        ],
+        "why_it_matters": "This marks an important day of remembrance for a significant natural disaster that deeply impacted Sri Lanka and its people."
+      },
+      {
+        "headline": "Showery weather condition in the Eastern, Uva and North-central provinces and eastern slopes of the central hills is expected to enhance today.",
+        "source": "The Island",
+        "summary": "Due to active North-east Monsoon conditions, showery weather is expected to enhance today in the Eastern, Uva, and North-central provinces, along with the eastern slopes of the central hills. Misty conditions may also prevail in the Western and Sabaragamuwa provinces.",
+        "link": "http://island.lk/showery-weather-condition-in-the-eastern-uva-and-north-central-provinces-and-eastern-slopes-of-the-central-hills-is-expected-to-enhance-today/",
+        "language": "en",
+        "tags": [
+          "weather",
+          "monsoon",
+          "rainfall",
+          "natural phenomena"
+        ],
+        "why_it_matters": "Changing weather patterns can affect daily life, agriculture, and travel for residents across the affected provinces."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Pope prays for ’peace of Christmas’ as Ukraine and Russia truce holds",
+        "source": "Daily Mirror",
+        "summary": "Pope Leo XIV led a Christmas Eve Mass at the Vatican, praying for 'peace of Christmas' worldwide. His message comes as a truce between Ukraine and Russia is reportedly holding during the holiday period.",
+        "link": "https://www.dailymirror.lk/breaking-news/Pope-prays-for-’peace-of-Christmas’-as-Ukraine-and-Russia-truce-holds/108-358040",
+        "tags": [
+          "religion",
+          "peace",
+          "international relations",
+          "Christmas"
+        ],
+        "why_it_matters": "The Pope's message for peace and a potential de-escalation of conflict in Ukraine can offer hope and influence international diplomatic efforts."
+      },
+      {
+        "headline": "SLPP urges Bangladesh to protect Hasina from political persecution",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Podujana Peramuna (SLPP) has urged Bangladesh to ensure the safety, dignity, and fundamental rights of former Prime Minister Sheikh Hasina. The party stressed the importance of a fair judicial process should she return to her country.",
+        "link": "https://www.dailymirror.lk/breaking-news/SLPP-urges-Bangladesh-to-protect-Hasina-from-political-persecution/108-358041",
+        "tags": [
+          "international relations",
+          "politics",
+          "human rights",
+          "Bangladesh"
+        ],
+        "why_it_matters": "Sri Lanka's political statements on foreign leaders' safety can impact bilateral relations and regional stability."
+      },
+      {
+        "headline": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+        "source": "The Island",
+        "summary": "A suicide attack during a funeral ceremony in northwestern Pakistan has resulted in at least 27 fatalities and numerous injuries. The attack occurred in the Khyber district, a region bordering Afghanistan.",
+        "link": "http://island.lk/bomb-kills-at-least-27-people-at-funeral-ceremony-in-northwestern-pakistan/",
+        "tags": [
+          "terrorism",
+          "security",
+          "Pakistan",
+          "conflict"
+        ],
+        "why_it_matters": "Such attacks in the region can contribute to broader instability which might indirectly affect Sri Lanka's security interests or trade routes."
+      },
+      {
+        "headline": "WHO reviews China’s first MERS cases since 2015",
+        "source": "NEWSWIRE",
+        "summary": "The World Health Organization (WHO) is reviewing laboratory findings from China concerning three human cases of Middle East respiratory syndrome (MERS). These are the first reported MERS cases in China since 2015.",
+        "link": "https://www.newswire.lk/2026/12/25/who-reviews-chinas-first-mers-cases-since-2015/",
+        "tags": [
+          "health",
+          "WHO",
+          "MERS",
+          "epidemic surveillance"
+        ],
+        "why_it_matters": "Monitoring global health outbreaks like MERS is crucial for early detection and prevention of potential pandemics that could affect Sri Lanka."
+      },
+      {
+        "headline": "India beat Sri Lanka by 30 runs: Second T20 International – as it happened",
+        "source": "Al Jazeera",
+        "summary": "India secured a victory against Sri Lanka by 30 runs in the Second T20 International match. The outcome of this match is significant for the ongoing cricketing series between the two nations.",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVlhFZEtCb3ZSZzYwX0hwZDg3Z2FFdXRxXzRod2Z6WEN4RFBXc0J3RW1pQUJfbFJVSFB1Q2M1T0RQRkhucVVVQkZFYXFMUzBZMlBfekpHNTg3VUNkVTVIejkyX1FLLVZiTWJMdHFzaFpqc044M2dPWnZpemNrR29wY05OWExRQ0JlQUVicFBRT3B0TDlzNlI4RXpnRC1WVTBGS2Iw0gGoAUFVX3lxTE9uWVdMcmVvM0piamhrVFJQRlQ0QlBWNXVWSnVqY2Q5dFZfNk5QYmtqTlQzQ0xiZ211RW1vMnZ4X1JSaDJEMUZEZmo4SlZJbU8yR25KNVBRRTZtdlVMcUNtUmh1WEdrbkEyOHRoNkFOekhLRGZYYndiTmdIRjByb1dPejZMZ0pwRTNwbUFqanJrZVQwcDJOOTRSZ0tGWlItU2FCd3d1SkZqTQ?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan national cricket team in international matches is a matter of national pride and interest for many citizens."
+      },
+      {
+        "headline": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka - Mongabay",
+        "source": "Google News - Sri Lanka",
+        "summary": "Insights from wildlife rangers regarding hungry elephants could lead to new approaches for coexistence in Sri Lanka. The research highlights the challenges and potential solutions to human-elephant conflict.",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3RtcEktNG9SSV9BSGNibXFNRkRXNU5UcE13NFRRQ0V3bWRDR3J3YVRRYkNjM005UW9feWNUZWJwajJpdkY2TndobkhqLTdfb0NMMkZKVGNPTDF2anZKYnFmbktEbklfQ1N2TE5VS0QzZzN5SEhsQWJJcVVjZWxQM045ZnJzNnlYRlRQc3pLd21QaXQwdWVxVTlTX0lCR0VXMS1rdldjSDFMOTllVEE1NE41TjFpVlFuM1dGbWt6TXrSAcYBQVVfeXFMTXlhZl81QjFueVdHR3dIbVg3ZkduY1BNbXBIazFJMktUREJrd1hWWTY5aDFVUTBQLVRpSElhamtuUjMxZEZDZ0JMT1lwOHhfYWR5NmZpMXNBeEJQdG1QaWNIVFBGR01qR2lfRzhONU1KVHBoX05Xc0phdDc4S1NfQWNKX2VtYml4cUpEVTVmTnJMV1YtY0stdEN4OEV2elh6RTZCV1AyVERicXhIejZteHl5UXNQUXd6YVAwbkRsaHd0NFo3anJB?oc=5",
+        "tags": [
+          "environment",
+          "wildlife",
+          "conservation",
+          "human-wildlife conflict"
+        ],
+        "why_it_matters": "Effective management of human-wildlife conflict is essential for protecting both human communities and endangered species in Sri Lanka."
+      }
+    ]
+  }
+}

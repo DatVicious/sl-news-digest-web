@@ -1,133 +1,196 @@
 {
   "date": "2026-12-26",
   "edition": "evening",
-  "generated_at": "2026-12-26T07:44:17.082196+00:00",
+  "generated_at": "2026-12-26T17:48:07.452680+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "The Queen of the Sea: the morning the tsunami caught Train No. 50",
-        "source": "Daily Mirror",
-        "summary": "Twenty-two years ago, the tsunami caught a packed train at Peraliya. This story steps through that morning scene by scene."
-      },
-      {
-        "headline": "Level 2 landslide warnings issued for areas in two districts",
-        "source": "Newswire",
-        "summary": "The National Building Research Institute has issued landslide early warnings for several areas in Badulla, Galle, Kandy and Nuwara Eliya districts. Residents are advised to be vigilant due to the prevailing weather conditions."
-      },
-      {
         "headline": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake has called for unity among Sri Lankans to revive the nation's economy and rebuild shattered lives. The message emphasizes a collective endeavour towards national transformation."
+        "summary": "President Anura Kumara Dissanayake has called on all Sri Lankans to join hands with renewed determination in a collective endeavour to revive the nation’s economy. He urged citizens to rebuild shattered lives and rekindle fading hopes as Sri Lanka works together towards transformation."
+      },
+      {
+        "headline": "Train derails near Botale Tunnel on main line",
+        "source": "Daily Mirror",
+        "summary": "A train travelling from Rambukkana to Colombo Fort derailed near the Botale Tunnel between Ambepussa and Mirigama railway stations. The incident occurred on the evening of December 26th, disrupting train services on the main line."
+      },
+      {
+        "headline": "STF arrests man with 500 narcotic pills in Kalubowila",
+        "source": "Newswire",
+        "summary": "A 34-year-old man was arrested in Kalubowila with 500 narcotic pills by officers from the Special Operations Division. Further investigations are underway regarding the source and intended distribution of the illegal substances."
       }
     ],
     "local": [
       {
-        "headline": "Sri Lanka marks 22nd anniversary of tsunami and disaster victims on National Safety Day",
-        "source": "Newswire",
-        "summary": "The main national event commemorating National Safety Day was held near the Tsunami Memorial in Peraliya. The day marked the 22nd anniversary of the devastating tsunami and honored its victims.",
-        "link": "https://www.newswire.lk/2026/12/26/sri-lanka-marks-22nd-anniversary-of-tsunami-and-disaster-victims-on-national-safety-day/",
-        "language": "en",
-        "tags": [
-          "tsunami anniversary",
-          "national safety day",
-          "disaster remembrance"
-        ],
-        "why_it_matters": "This marks a significant day of remembrance for a tragic event that deeply impacted the nation and its people."
-      },
-      {
-        "headline": "Level 2 landslide warnings issued for areas in two districts",
-        "source": "Newswire",
-        "summary": "The National Building Research Institute (NBRI) has issued landslide early warnings for several areas in Badulla, Galle, Kandy and Nuwara Eliya. Residents in these regions are advised to remain vigilant due to potential risks.",
-        "link": "https://www.newswire.lk/2026/12/26/level-2-landslide-warnings-issued-for-areas-in-two-districts/",
-        "language": "en",
-        "tags": [
-          "landslide warning",
-          "disaster preparedness",
-          "weather alerts"
-        ],
-        "why_it_matters": "These warnings indicate potential risks to life and property, requiring residents to take necessary safety precautions."
-      },
-      {
-        "headline": "Sajith accuses government of mismanagement over LPG shortage",
-        "source": "Newswire",
-        "summary": "Opposition Leader Sajith Premadasa has criticized the government for alleged mismanagement and misleading statements concerning the ongoing LPG shortage. He claims the government is attempting to conceal the severity of the issue.",
-        "link": "https://www.newswire.lk/2026/12/26/sajith-accuses-government-of-mismanagement-over-lpg-shortage/",
-        "language": "en",
-        "tags": [
-          "LPG shortage",
-          "government mismanagement",
-          "opposition criticism"
-        ],
-        "why_it_matters": "This indicates potential supply chain issues and political tensions impacting the availability and cost of essential domestic fuel."
-      },
-      {
-        "headline": "Sri Lanka Navy rescues elephant struggling at sea off Kirinda",
-        "source": "Newswire",
-        "summary": "The Sri Lanka Navy successfully rescued an elephant found struggling in the sea off Kirinda. The operation was carried out early this morning.",
-        "link": "https://www.newswire.lk/2026/12/26/sri-lanka-navy-rescues-elephant-struggling-at-sea-off-kirinda/",
-        "language": "en",
-        "tags": [
-          "animal rescue",
-          "Sri Lanka Navy",
-          "wildlife conservation"
-        ],
-        "why_it_matters": "This highlights the country's biodiversity and the efforts taken to protect its unique wildlife."
-      },
-      {
-        "headline": "Sri Lanka, Rwanda sign two MoUs as Vijitha Herath concludes African visit",
+        "headline": "Train derails near Botale Tunnel on main line",
         "source": "Daily Mirror",
-        "summary": "Foreign Affairs Minister Vijitha Herath concluded a visit to Rwanda, during which two Memoranda of Understanding were signed. These agreements aim to strengthen cooperation in tourism and facilitate visa-free travel for diplomatic and official passport holders.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka--Rwanda-sign-two-MoUs-as-Vijitha-Herath-concludes-African-visit/108-358052",
+        "summary": "A train travelling from Rambukkana to Colombo Fort derailed near the Botale Tunnel between Ambepussa and Mirigama railway stations tonight (December 26). Services on the main line are affected.",
+        "link": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
         "language": "en",
         "tags": [
-          "bilateral relations",
-          "Rwanda",
-          "tourism cooperation",
-          "visa policy"
+          "train derailment",
+          "transportation disruption",
+          "main line"
         ],
-        "why_it_matters": "These agreements could lead to increased diplomatic ties and easier travel for Sri Lankans engaging with Rwanda."
+        "why_it_matters": "This incident directly impacts daily commuters and freight transport, potentially causing delays and disruptions to travel and business operations."
       },
       {
-        "headline": "No discussion on ETCA with India: Nalinda",
+        "headline": "Joint patrols to be intensified to curb illegal fishing by Indian fishermen",
         "source": "Daily Mirror",
-        "summary": "Cabinet Spokesman Minister Nalinda Jayatissa clarified that the government is not currently engaged in discussions regarding the Economic and Technology Cooperation Agreement (ETCA) with India. This statement contradicts recent reports suggesting renewed negotiations.",
-        "link": "https://www.dailymirror.lk/breaking-news/No-discussion-on-ETCA-with-India:-Nalinda/108-358024",
+        "summary": "Joint naval and fisheries patrols will be intensified to curb illegal fishing by Indian fishermen entering Sri Lankan waters. Minister of Fisheries, Aquatic and Ocean Resources Ramalingam Chandrasekar announced the measure to protect local fishing grounds.",
+        "link": "https://www.dailymirror.lk/breaking-news/Joint-patrols-to-be-intensified-to-curb-illegal-fishing-by-Indian-fishermen/108-358063",
         "language": "en",
         "tags": [
-          "ETCA",
-          "India relations",
-          "trade agreement",
-          "government policy"
+          "illegal fishing",
+          "maritime security",
+          "fisheries dispute",
+          "India"
         ],
-        "why_it_matters": "This update affects potential future trade agreements and economic cooperation between Sri Lanka and India."
+        "why_it_matters": "These increased patrols aim to resolve ongoing tensions and potential conflicts over fishing rights, which can affect livelihoods of fishermen in both countries."
+      },
+      {
+        "headline": "STF arrests man with 500 narcotic pills in Kalubowila",
+        "source": "Newswire",
+        "summary": "A 34-year-old man has been arrested with 500 narcotic pills in Kalubowila. Officers from the Special Operations Division made the arrest, with further investigations pending.",
+        "link": "https://www.newswire.lk/2026/12/26/stf-arrests-man-with-500-narcotic-pills-in-kalubowila/",
+        "language": "en",
+        "tags": [
+          "drug bust",
+          "narcotics",
+          "law enforcement",
+          "Kalubowila"
+        ],
+        "why_it_matters": "This enforcement action against drug trafficking contributes to public safety and the well-being of communities by reducing the availability of illicit substances."
+      },
+      {
+        "headline": "Police rescue man after jumping into sea at Galle Face Green",
+        "source": "Newswire",
+        "summary": "A man who jumped into the sea from the observation bridge at Galle Face Green in Colombo was rescued by police. The individual was safely brought ashore following the incident.",
+        "link": "https://www.newswire.lk/2026/12/26/police-rescue-man-after-jumping-into-sea-at-galle-face-green/",
+        "language": "en",
+        "tags": [
+          "rescue operation",
+          "public safety",
+          "Galle Face Green",
+          "emergency"
+        ],
+        "why_it_matters": "This incident highlights emergency response capabilities and raises awareness about mental health support services available to the public."
+      },
+      {
+        "headline": "RedCat set to launch islandwide next-day delivery service in Sri Lanka this February – Opens Franchise Opportunities for Entrepreneurs Nationwide",
+        "source": "Newswire",
+        "summary": "RedCat plans to launch an islandwide next-day delivery service in Sri Lanka in February, establishing 73 regional hubs and over 930 express points. The company anticipates creating more than 5,300 job opportunities and is opening franchise opportunities.",
+        "link": "https://www.newswire.lk/business/redcat-set-to-launch-islandwide-next-day-delivery-service-in-sri-lanka-this-february-opens-franchise-opportunities-for-entrepreneurs-nationwide/",
+        "language": "en",
+        "tags": [
+          "logistics",
+          "delivery service",
+          "e-commerce",
+          "job creation",
+          "entrepreneurship"
+        ],
+        "why_it_matters": "This expansion in logistics services could improve delivery efficiency for businesses and consumers, potentially boosting e-commerce and creating new employment opportunities."
+      },
+      {
+        "headline": "Sri Lanka to raise Northern fishermen’s concerns at January talks with India",
+        "source": "Newswire",
+        "summary": "The government will raise the concerns of fishermen in Mannar and other parts of the Northern Province at the upcoming January talks with India. This aims to address issues faced by Sri Lankan fishermen.",
+        "link": "https://www.newswire.lk/2026/12/26/sri-lanka-to-raise-northern-fishermens-concerns-at-january-talks-with-india/",
+        "language": "en",
+        "tags": [
+          "fisheries",
+          "diplomatic talks",
+          "India-Sri Lanka relations",
+          "Northern Province"
+        ],
+        "why_it_matters": "Addressing fishermen's concerns through diplomatic channels is crucial for resolving disputes and ensuring the livelihoods and safety of those involved in the fishing industry."
       }
     ],
     "international": [
       {
-        "headline": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
-        "source": "Mongabay",
-        "summary": "Insights from wildlife rangers regarding hungry elephants in Sri Lanka could significantly influence strategies for human-elephant coexistence. The research highlights the challenges and potential solutions in managing these interactions.",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPc3RtcEktNG9SSV9BSGNibXFNRkRXNU5UcE13NFRRQ0V3bWRDR3J3YVRRYkNjM005UW9feWNUZWJwajJpdkY2TndobkhqLTdfb0NMMkZKVGNPTDF2anZKYnFmbktEbklfQ1N2TE5VS0QzZzN5SEhsQWJJcVVjZWxQM045ZnJzNnlYRlRQc3pLd21QaXQwdWVxVTlTX0lCR0VXMS1rdldjSDFMOTllVEE1NE41TjFpVlFuM1dGbWt6TXrSAcYBQVVfeXFMTXlhZl81QjFueVdHR3dIbVg3ZkduY1BNbXBIazFJMktUREJrd1hWWTY5aDFVUTBQLVRpSElhamtuUjMxZEZDZ0JMT1lwOHhfYWR5NmZpMXNBeEJQdG1QaWNIVFBGR01qR2lfRzhONU1KVHBoX05Xc0phdDc4S1NfQWNKX2VtYml4cUpEVTVmTnJMV1YtY0stdEN4OEV2elh6RTZCV1AyVERicXhIejZteHl5UXNQUXd6YVAwbkRsaHd0NFo3anJB?oc=5",
+        "headline": "US green card rules set for major changes in 2027; Here’s what foreign nationals need to know",
+        "source": "Daily Mirror",
+        "summary": "Foreign nationals planning to obtain US permanent residency or apply for American citizenship will face several immigration changes in January 2027. These include higher investment thresholds, expanded background checks, and revised application forms.",
+        "link": "https://www.dailymirror.lk/international/US-green-card-rules-set-for-major-changes-in-2027;-Here’s-what-foreign-nationals-need-to-know/107-358066",
+        "language": "en",
         "tags": [
-          "wildlife conservation",
-          "human-elephant conflict",
-          "ranger insights",
-          "coexistence strategies"
+          "US immigration",
+          "green card",
+          "permanent residency",
+          "visa changes"
         ],
-        "why_it_matters": "Improved understanding of human-wildlife conflict in other regions can offer valuable lessons for Sri Lanka's own conservation efforts and community relations."
+        "why_it_matters": "These changes could significantly impact Sri Lankans and the diaspora seeking to immigrate to or live in the United States, affecting pathways to permanent residency and citizenship."
       },
       {
-        "headline": "‘I see it as a failure’: record-breaking runner has unfinished business in Nepal",
-        "source": "South China Morning Post",
-        "summary": "A record-breaking runner views their past achievements as incomplete, expressing a desire to achieve more in Nepal. This sentiment highlights a drive for continued excellence in extreme endurance challenges.",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPc29mWDk0NnloUXVLYmk5cnRyeG5FZm1nV0dTc0ZwODVRSWIzVFU4S3Z2dU85VjZLZlF4bDYwV0ZWOU1GZDdpWTRpd1k4czRJY05aOVg4Rm4zMHdjejFJbTh2V1g2SzJ1OW1zOFJIbUxhMFV2UkI2QzVnNmNuMmd1VzMwZlZDWm5wbU5FZWhjZllIcEVsWV81NU55QVZDMnBobF9ZNjl4REM0anN6ODY2RGVMakNDSUtPZFJFdHR0ZUhEWGxCaUd6aNIByAFBVV95cUxNQ3U3ZDJ0Y3VKb0pvRDVmTWlIRTNOMl85UGVaWlF3UWdKbmxOMWxGLWt4Snh6OXVTSHVDZWNEY2l0S1VPNFVlZHZxbmYtYWg2TmdfVE9XbUtQemVxLXlyTWtXZVpEcmhaWm0wWi1Ba2puWFdSNElGaWZDLTFxU3RfOGhvTXNZcm4tcUkwVTlZWG9Qb1ozYWNDRDVmcl9fQXFQMlhUUlFHZ0o0Ry1jX2Fqc3pPR09uV2o2dUxDMTJOdjZsTHlwZFlmQg?oc=5",
+        "headline": "At least 20 women killed in Nigeria food distribution stampede on Boxing Day",
+        "source": "Daily Mirror",
+        "summary": "At least 20 women were killed in a stampede at a food distribution center in Nigeria on Boxing Day. This incident follows a similar deadly event in the West African country on the previous day.",
+        "link": "https://www.dailymirror.lk/international/At-least-20-women-killed-in-Nigeria-food-distribution-stampede-on-Boxing-Day/107-358067",
+        "language": "en",
         "tags": [
-          "endurance sports",
-          "record-breaking",
-          "athlete motivation",
-          "Nepal adventure"
+          "disaster",
+          "stampede",
+          "humanitarian crisis",
+          "Nigeria"
         ],
-        "why_it_matters": "Inspiring stories of athletic determination and pushing boundaries can motivate individuals and reflect global sporting trends that Sri Lankans participate in or follow."
+        "why_it_matters": "While a tragedy in Nigeria, it serves as a stark reminder of the importance of safe and orderly distribution of essential goods, particularly in regions facing food insecurity, and highlights risks associated with large public gatherings."
+      },
+      {
+        "headline": "Maldives clarifies Christmas celebrations can continue at tourist resorts",
+        "source": "Newswire",
+        "summary": "The Maldives Government has reaffirmed that Christmas and New Year celebrations at tourist resorts can continue as usual. This clarification follows a period of controversy regarding religious observances.",
+        "link": "https://www.newswire.lk/2026/12/26/maldives-clarifies-christmas-celebrations-can-continue-at-tourist-resorts/",
+        "language": "en",
+        "tags": [
+          "Maldives tourism",
+          "religious freedom",
+          "holiday celebrations",
+          "travel advisory"
+        ],
+        "why_it_matters": "For Sri Lankans who travel to the Maldives for holidays, this ensures that established festive traditions can be enjoyed, impacting the tourism experience and industry."
+      },
+      {
+        "headline": "Isle of Man introduces new digital asset regulations",
+        "source": "Sputnik",
+        "summary": "The Isle of Man has introduced new regulations for digital assets, aiming to provide clarity and consumer protection in the cryptocurrency market. The rules cover exchanges, custodians, and other service providers operating within the jurisdiction.",
+        "link": "https://sputniknews.com/2026/12/26/isle-of-man-introduces-new-digital-asset-regulations/",
+        "language": "en",
+        "tags": [
+          "cryptocurrency",
+          "digital assets",
+          "regulation",
+          "financial markets"
+        ],
+        "why_it_matters": "These regulations could influence how Sri Lankan individuals and businesses engage with digital assets and cryptocurrencies globally, potentially impacting investment opportunities and regulatory compliance."
+      },
+      {
+        "headline": "China's C919 jet completes maiden commercial flight",
+        "source": "Reuters",
+        "summary": "China's domestically developed C919 jet completed its maiden commercial flight, marking a significant milestone for the country's aviation industry. The aircraft, operated by China Eastern Airlines, flew from Shanghai to Beijing.",
+        "link": "https://www.reuters.com/business/aerospace-defense/chinas-homemade-c919-jet-completes-maiden-commercial-flight-2026-12-26/",
+        "language": "en",
+        "tags": [
+          "aviation",
+          "C919",
+          "commercial flight",
+          "aerospace industry",
+          "China"
+        ],
+        "why_it_matters": "The success of China's C919 jet could influence global aviation markets and potentially offer new competition for established aircraft manufacturers, indirectly affecting international air travel costs and options."
+      },
+      {
+        "headline": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+        "source": "The Island",
+        "summary": "Thousands of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, are demonstrating ahead of her promised return from exile in India on Monday. Supporters gathered in Faridpur district, clashing with authorities.",
+        "link": "http://island.lk/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return/",
+        "language": "en",
+        "tags": [
+          "political protest",
+          "Bangladesh politics",
+          "Sheikh Hasina",
+          "election"
+        ],
+        "why_it_matters": "Political instability in a neighboring country like Bangladesh can have regional implications, potentially affecting trade relations, migration patterns, and regional security that could indirectly impact Sri Lanka."
       }
     ]
   }

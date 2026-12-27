@@ -1,196 +1,189 @@
 {
-  "date": "2026-12-26",
+  "date": "2026-12-27",
   "edition": "evening",
-  "generated_at": "2026-12-26T17:48:07.452680+00:00",
+  "generated_at": "2026-12-27T07:42:11.177960+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "President urges Sri Lankans to unite in rebuilding the nation in Christmas Message",
+        "headline": "Bhutanese woman dies during Sri Pada pilgrimage",
         "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake has called on all Sri Lankans to join hands with renewed determination in a collective endeavour to revive the nation’s economy. He urged citizens to rebuild shattered lives and rekindle fading hopes as Sri Lanka works together towards transformation."
+        "summary": "A 78-year-old Bhutanese woman has died after falling suddenly ill while descending from Sri Pada. She had travelled to Sri Lanka for a pilgrimage."
       },
       {
-        "headline": "Train derails near Botale Tunnel on main line",
+        "headline": "Sungawila–Somawathiya road closed as 49 reservoirs spill",
         "source": "Daily Mirror",
-        "summary": "A train travelling from Rambukkana to Colombo Fort derailed near the Botale Tunnel between Ambepussa and Mirigama railway stations. The incident occurred on the evening of December 26th, disrupting train services on the main line."
+        "summary": "The Sungawila–Somawathiya road in Polonnaruwa is closed to heavy vehicles due to flooding from adverse weather conditions. This follows rains causing 49 reservoirs to spill."
       },
       {
-        "headline": "STF arrests man with 500 narcotic pills in Kalubowila",
-        "source": "Newswire",
-        "summary": "A 34-year-old man was arrested in Kalubowila with 500 narcotic pills by officers from the Special Operations Division. Further investigations are underway regarding the source and intended distribution of the illegal substances."
+        "headline": "Central Bank warns on inflation risks to banks",
+        "source": "The Island",
+        "summary": "Sri Lanka's higher inflation, which exceeded the target to reach 9.4% by end November, poses risks to banks. Elevated inflation and market interest rates could impact debt-servicing capacity for households and corporations."
       }
     ],
     "local": [
       {
-        "headline": "Train derails near Botale Tunnel on main line",
-        "source": "Daily Mirror",
-        "summary": "A train travelling from Rambukkana to Colombo Fort derailed near the Botale Tunnel between Ambepussa and Mirigama railway stations tonight (December 26). Services on the main line are affected.",
-        "link": "https://www.dailymirror.lk/breaking-news/Train-derails-near-Botale-Tunnel-on-main-line/108-358065",
-        "language": "en",
-        "tags": [
-          "train derailment",
-          "transportation disruption",
-          "main line"
-        ],
-        "why_it_matters": "This incident directly impacts daily commuters and freight transport, potentially causing delays and disruptions to travel and business operations."
-      },
-      {
-        "headline": "Joint patrols to be intensified to curb illegal fishing by Indian fishermen",
-        "source": "Daily Mirror",
-        "summary": "Joint naval and fisheries patrols will be intensified to curb illegal fishing by Indian fishermen entering Sri Lankan waters. Minister of Fisheries, Aquatic and Ocean Resources Ramalingam Chandrasekar announced the measure to protect local fishing grounds.",
-        "link": "https://www.dailymirror.lk/breaking-news/Joint-patrols-to-be-intensified-to-curb-illegal-fishing-by-Indian-fishermen/108-358063",
-        "language": "en",
-        "tags": [
-          "illegal fishing",
-          "maritime security",
-          "fisheries dispute",
-          "India"
-        ],
-        "why_it_matters": "These increased patrols aim to resolve ongoing tensions and potential conflicts over fishing rights, which can affect livelihoods of fishermen in both countries."
-      },
-      {
-        "headline": "STF arrests man with 500 narcotic pills in Kalubowila",
+        "headline": "Bhutanese national dies after falling ill during Sri Pada pilgrimage",
         "source": "Newswire",
-        "summary": "A 34-year-old man has been arrested with 500 narcotic pills in Kalubowila. Officers from the Special Operations Division made the arrest, with further investigations pending.",
-        "link": "https://www.newswire.lk/2026/12/26/stf-arrests-man-with-500-narcotic-pills-in-kalubowila/",
+        "summary": "A 78-year-old Bhutanese woman has died after falling suddenly ill during a pilgrimage to Sri Pada yesterday (Dec. 26). She had travelled to Sri Lanka for religious purposes.",
+        "link": "https://www.newswire.lk/2026/12/27/bhutanese-national-dies-after-falling-ill-during-sri-pada-pilgrimage/",
         "language": "en",
         "tags": [
-          "drug bust",
+          "pilgrimage",
+          "death",
+          "foreign national",
+          "Sri Pada"
+        ],
+        "why_it_matters": "This incident highlights the potential risks faced by elderly pilgrims at religious sites and the need for adequate medical support."
+      },
+      {
+        "headline": "Sungawila–Somawathiya road closed as 49 reservoirs spill",
+        "source": "Daily Mirror",
+        "summary": "The Sungawila–Somawathiya road in Polonnaruwa has been closed to heavy vehicles from this morning (December 27) due to flooding. This is caused by prevailing adverse weather conditions, leading to 49 reservoirs spilling.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sungawila–Somawathiya-road-closed-as-49-reservoirs-spill/108-358073",
+        "language": "en",
+        "tags": [
+          "weather",
+          "flooding",
+          "infrastructure",
+          "Polonnaruwa"
+        ],
+        "why_it_matters": "Disruptions to roads due to weather can affect local transportation and the movement of goods, potentially impacting supply chains."
+      },
+      {
+        "headline": "Coast Guard raises alarm over festive season drowning risks",
+        "source": "Daily Mirror",
+        "summary": "The Sri Lanka Coast Guard has urged the public to exercise extra caution when bathing in the sea and other water bodies during leisure trips over the festive season. This warning comes amid increased risks of drowning.",
+        "link": "https://www.dailymirror.lk/breaking-news/Coast-Guard-raises-alarm-over-festive-season-drowning-risks/108-358072",
+        "language": "en",
+        "tags": [
+          "safety",
+          "drowning",
+          "festive season",
+          "Coast Guard"
+        ],
+        "why_it_matters": "Public safety advisories during holidays are crucial for preventing accidental deaths and ensuring the well-being of citizens and tourists."
+      },
+      {
+        "headline": "Suspected drug dealer known as ‘Doctor’ arrested in Nawalapitiya",
+        "source": "Newswire",
+        "summary": "Nawalapitiya Police have arrested a man known by the alias “Doctor” and his assistant on suspicion of distributing narcotics. Investigations are ongoing into their operations.",
+        "link": "https://www.newswire.lk/2026/12/27/suspected-drug-dealer-known-as-doctor-arrested-in-nawalapitiya/",
+        "language": "en",
+        "tags": [
+          "crime",
+          "drugs",
           "narcotics",
-          "law enforcement",
-          "Kalubowila"
+          "arrest"
         ],
-        "why_it_matters": "This enforcement action against drug trafficking contributes to public safety and the well-being of communities by reducing the availability of illicit substances."
+        "why_it_matters": "Law enforcement actions against drug trafficking are vital for maintaining public safety and reducing the societal impact of illegal substances."
       },
       {
-        "headline": "Police rescue man after jumping into sea at Galle Face Green",
+        "headline": "Health chief calls for urgent action to contain dengue surge in Kalmunai",
         "source": "Newswire",
-        "summary": "A man who jumped into the sea from the observation bridge at Galle Face Green in Colombo was rescued by police. The individual was safely brought ashore following the incident.",
-        "link": "https://www.newswire.lk/2026/12/26/police-rescue-man-after-jumping-into-sea-at-galle-face-green/",
+        "summary": "Director General of Health Services Dr Asela Gunawardena has warned of a high risk of a dengue surge in Kalmunai. Urgent action is required to contain the spread of the disease.",
+        "link": "https://www.newswire.lk/2026/12/27/health-chief-calls-for-urgent-action-to-contain-dengue-surge-in-kalmunai/",
         "language": "en",
         "tags": [
-          "rescue operation",
-          "public safety",
-          "Galle Face Green",
-          "emergency"
+          "public health",
+          "dengue",
+          "epidemic",
+          "Kalmunai"
         ],
-        "why_it_matters": "This incident highlights emergency response capabilities and raises awareness about mental health support services available to the public."
+        "why_it_matters": "Public health emergencies like dengue outbreaks directly impact the health and productivity of the population, requiring immediate public health interventions."
       },
       {
-        "headline": "RedCat set to launch islandwide next-day delivery service in Sri Lanka this February – Opens Franchise Opportunities for Entrepreneurs Nationwide",
+        "headline": "Kilinochchi salt works to be revived after 36 years with Rs. 1.2 billion investment",
         "source": "Newswire",
-        "summary": "RedCat plans to launch an islandwide next-day delivery service in Sri Lanka in February, establishing 73 regional hubs and over 930 express points. The company anticipates creating more than 5,300 job opportunities and is opening franchise opportunities.",
-        "link": "https://www.newswire.lk/business/redcat-set-to-launch-islandwide-next-day-delivery-service-in-sri-lanka-this-february-opens-franchise-opportunities-for-entrepreneurs-nationwide/",
+        "summary": "Work to revive the Kurinchathivu salt works in Kilinochchi, which remained inactive for nearly 36 years due to the war, will proceed with a Rs. 1.2 billion investment. This initiative aims to boost local production.",
+        "link": "https://www.newswire.lk/2026/12/27/kilinochchi-salt-works-to-be-revived-after-36-years-with-rs-1-2-billion-investment/",
         "language": "en",
         "tags": [
-          "logistics",
-          "delivery service",
-          "e-commerce",
-          "job creation",
-          "entrepreneurship"
+          "economy",
+          "investment",
+          "industry",
+          "Kilinochchi"
         ],
-        "why_it_matters": "This expansion in logistics services could improve delivery efficiency for businesses and consumers, potentially boosting e-commerce and creating new employment opportunities."
-      },
-      {
-        "headline": "Sri Lanka to raise Northern fishermen’s concerns at January talks with India",
-        "source": "Newswire",
-        "summary": "The government will raise the concerns of fishermen in Mannar and other parts of the Northern Province at the upcoming January talks with India. This aims to address issues faced by Sri Lankan fishermen.",
-        "link": "https://www.newswire.lk/2026/12/26/sri-lanka-to-raise-northern-fishermens-concerns-at-january-talks-with-india/",
-        "language": "en",
-        "tags": [
-          "fisheries",
-          "diplomatic talks",
-          "India-Sri Lanka relations",
-          "Northern Province"
-        ],
-        "why_it_matters": "Addressing fishermen's concerns through diplomatic channels is crucial for resolving disputes and ensuring the livelihoods and safety of those involved in the fishing industry."
+        "why_it_matters": "Reviving industries like salt production can create jobs and contribute to economic development, potentially lowering prices for essential goods."
       }
     ],
     "international": [
       {
-        "headline": "US green card rules set for major changes in 2027; Here’s what foreign nationals need to know",
+        "headline": "Hezbollah’s top military commander killed in Israeli air strike",
         "source": "Daily Mirror",
-        "summary": "Foreign nationals planning to obtain US permanent residency or apply for American citizenship will face several immigration changes in January 2027. These include higher investment thresholds, expanded background checks, and revised application forms.",
-        "link": "https://www.dailymirror.lk/international/US-green-card-rules-set-for-major-changes-in-2027;-Here’s-what-foreign-nationals-need-to-know/107-358066",
-        "language": "en",
+        "summary": "The Israeli military has assassinated Hezbollah’s top military commander in an air strike south of Beirut. This escalation heightens regional tensions.",
+        "link": "https://www.dailymirror.lk/international/Hezbollah’s-top-military-commander-killed-in-Israeli-air-strike/107-358075",
         "tags": [
-          "US immigration",
-          "green card",
-          "permanent residency",
-          "visa changes"
+          "geopolitics",
+          "conflict",
+          "Middle East",
+          "Hezbollah"
         ],
-        "why_it_matters": "These changes could significantly impact Sri Lankans and the diaspora seeking to immigrate to or live in the United States, affecting pathways to permanent residency and citizenship."
+        "why_it_matters": "Escalations in the Middle East can lead to global economic instability, impacting fuel prices and international trade routes, which can affect Sri Lanka's import costs."
       },
       {
-        "headline": "At least 20 women killed in Nigeria food distribution stampede on Boxing Day",
+        "headline": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
         "source": "Daily Mirror",
-        "summary": "At least 20 women were killed in a stampede at a food distribution center in Nigeria on Boxing Day. This incident follows a similar deadly event in the West African country on the previous day.",
-        "link": "https://www.dailymirror.lk/international/At-least-20-women-killed-in-Nigeria-food-distribution-stampede-on-Boxing-Day/107-358067",
-        "language": "en",
+        "summary": "At least 21 people have been killed and several injured in a crowd crush at the state government house in Nigeria’s northern Bauchi state. The incident occurred as people waited for food and Christmas gifts.",
+        "link": "https://www.dailymirror.lk/international/Crowd-crush-kills-21-people-waiting-for-food-and-Christmas-gifts-in-Nigeria/107-358074",
         "tags": [
           "disaster",
-          "stampede",
-          "humanitarian crisis",
+          "crowd crush",
+          "humanitarian",
           "Nigeria"
         ],
-        "why_it_matters": "While a tragedy in Nigeria, it serves as a stark reminder of the importance of safe and orderly distribution of essential goods, particularly in regions facing food insecurity, and highlights risks associated with large public gatherings."
+        "why_it_matters": "Such tragic events highlight global issues of inequality and resource distribution, reminding citizens of the importance of social welfare and aid."
       },
       {
-        "headline": "Maldives clarifies Christmas celebrations can continue at tourist resorts",
+        "headline": "Chinese hacker uses AI tools to breach nine South Korean banks",
         "source": "Newswire",
-        "summary": "The Maldives Government has reaffirmed that Christmas and New Year celebrations at tourist resorts can continue as usual. This clarification follows a period of controversy regarding religious observances.",
-        "link": "https://www.newswire.lk/2026/12/26/maldives-clarifies-christmas-celebrations-can-continue-at-tourist-resorts/",
-        "language": "en",
+        "summary": "A 26-year-old Chinese hacker reportedly used artificial intelligence (AI) tools to breach the security systems of up to nine major South Korean banks. The breach raises concerns about cybersecurity.",
+        "link": "https://www.newswire.lk/2026/12/27/chinese-hacker-uses-ai-tools-to-breach-nine-south-korean-banks/",
         "tags": [
-          "Maldives tourism",
-          "religious freedom",
-          "holiday celebrations",
-          "travel advisory"
+          "cybersecurity",
+          "hacking",
+          "AI",
+          "finance"
         ],
-        "why_it_matters": "For Sri Lankans who travel to the Maldives for holidays, this ensures that established festive traditions can be enjoyed, impacting the tourism experience and industry."
+        "why_it_matters": "Advanced cyber threats targeting financial institutions globally necessitate robust cybersecurity measures to protect personal and national financial data."
       },
       {
-        "headline": "Isle of Man introduces new digital asset regulations",
-        "source": "Sputnik",
-        "summary": "The Isle of Man has introduced new regulations for digital assets, aiming to provide clarity and consumer protection in the cryptocurrency market. The rules cover exchanges, custodians, and other service providers operating within the jurisdiction.",
-        "link": "https://sputniknews.com/2026/12/26/isle-of-man-introduces-new-digital-asset-regulations/",
-        "language": "en",
+        "headline": "India vs Sri Lanka 3rd T20I 2026: Live Score, Playing XI, Squads, Match Time And How To Watch",
+        "source": "Yahoo Sports",
+        "summary": "This article provides live score updates, team line-ups, squad details, match timings, and broadcast information for the 3rd T20I cricket match between India and Sri Lanka.",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQLVF0VG90SlF4WGR6dmNGV1VBU0h3SFhJam9FZFJadVNLNEhvRUJ0bi1WZmo4Y3NJRW5lb0NrN1Zta2lzOEdBVzhIUUxPYzhIR19yV1F0Rl9qcjExdHpESms5OUV5emVnYzNOd2VMYzNPUTRHNDJ3UzNjejFzQTd1MEdlU3V2Zw?oc=5",
         "tags": [
-          "cryptocurrency",
-          "digital assets",
-          "regulation",
-          "financial markets"
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka"
         ],
-        "why_it_matters": "These regulations could influence how Sri Lankan individuals and businesses engage with digital assets and cryptocurrencies globally, potentially impacting investment opportunities and regulatory compliance."
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international matches is a matter of national pride and entertainment for many citizens and the diaspora."
       },
       {
-        "headline": "China's C919 jet completes maiden commercial flight",
-        "source": "Reuters",
-        "summary": "China's domestically developed C919 jet completed its maiden commercial flight, marking a significant milestone for the country's aviation industry. The aircraft, operated by China Eastern Airlines, flew from Shanghai to Beijing.",
-        "link": "https://www.reuters.com/business/aerospace-defense/chinas-homemade-c919-jet-completes-maiden-commercial-flight-2026-12-26/",
-        "language": "en",
-        "tags": [
-          "aviation",
-          "C919",
-          "commercial flight",
-          "aerospace industry",
-          "China"
-        ],
-        "why_it_matters": "The success of China's C919 jet could influence global aviation markets and potentially offer new competition for established aircraft manufacturers, indirectly affecting international air travel costs and options."
-      },
-      {
-        "headline": "Thousands protest in Bangladesh as ousted PM Hasina plans Monday return",
+        "headline": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
         "source": "The Island",
-        "summary": "Thousands of supporters of Bangladesh’s ousted prime minister, Sheikh Hasina, are demonstrating ahead of her promised return from exile in India on Monday. Supporters gathered in Faridpur district, clashing with authorities.",
-        "link": "http://island.lk/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return/",
-        "language": "en",
+        "summary": "Lebanese aviation authorities announced a six-hour suspension of flights at Beirut’s international airport. This decision was made after Hezbollah supporters staged their longest sit-in, blocking access for passengers and staff.",
+        "link": "http://island.lk/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet/",
         "tags": [
-          "political protest",
-          "Bangladesh politics",
-          "Sheikh Hasina",
-          "election"
+          "geopolitics",
+          "transportation",
+          "Lebanon",
+          "Hezbollah"
         ],
-        "why_it_matters": "Political instability in a neighboring country like Bangladesh can have regional implications, potentially affecting trade relations, migration patterns, and regional security that could indirectly impact Sri Lanka."
+        "why_it_matters": "Disruptions to international travel hubs can cause cascading effects on global logistics and potentially impact air travel schedules and costs for Sri Lankans."
+      },
+      {
+        "headline": "Several spells of showers will occur in the Northern, North-central, Eastern and Uva provinces and in Nuwara-Eliya, Matale and Hambantota districts.",
+        "source": "The Island",
+        "summary": "The Department of Meteorology forecasts misty conditions in Western, Sabaragamuwa and Central provinces, and several spells of showers in Northern, North-central, Eastern and Uva provinces, and in Nuwara-Eliya, Matale and Hambantota districts for December 27, 2026. This is part of the prevailing adverse weather conditions.",
+        "link": "http://island.lk/several-spells-of-showers-will-occur-in-the-northern-north-central-eastern-and-uva-provinces-and-in-nuwara-eliya-matale-and-hambantota-districts/",
+        "tags": [
+          "weather",
+          "forecast",
+          "rain",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "Weather forecasts are essential for daily planning, affecting agricultural activities, travel, and preparedness for potential weather-related disruptions within Sri Lanka."
       }
     ]
   }

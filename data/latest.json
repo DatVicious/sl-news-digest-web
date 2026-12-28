@@ -1,189 +1,195 @@
 {
-  "date": "2026-12-28",
-  "edition": "evening",
-  "generated_at": "2026-12-28T08:44:52.291094+00:00",
+  "date": "2026-12-29",
+  "edition": "morning",
+  "generated_at": "2026-12-28T22:52:25.964668+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Sri Lanka surpasses all-time tourism record",
+        "headline": "Sri Lankan Airlines Flight Attendants Strike Cancels Flights",
+        "source": "Multiple",
+        "summary": "The SriLankan Airlines Flight Attendants' Union has launched a strike, leading to the cancellation of approximately 15 international flights. The airline denies claims of widespread disruption, asserting that most flights are operating as scheduled."
+      },
+      {
+        "headline": "Sri Lanka Urges Dialogue in US-Cuba Tensions",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka has achieved its highest-ever tourist arrivals, exceeding the 2025 record. The tourism sector anticipates further growth, with projections of reaching 3 million visitors next year if current trends continue."
+        "summary": "Sri Lanka has called for restraint and de-escalation between the United States and Cuba, advocating for the resolution of tensions through diplomatic engagement rather than military action. This statement comes amidst US airstrikes on Cuba."
       },
       {
-        "headline": "Warning issued for thunderstorms and severe lightning in 12 districts",
-        "source": "Newswire",
-        "summary": "The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers affecting 12 districts. Residents in these areas are advised to exercise caution due to the potential for hazardous weather conditions."
-      },
-      {
-        "headline": "US launches “precision strike” on Cuba, Trump says",
-        "source": "Newswire",
-        "summary": "President Donald Trump announced that the United States military has conducted a precision strike against Cuba. The operation targeted the country's offensive drone and missile program."
+        "headline": "Record Tourist Arrivals in Sri Lanka for 2026",
+        "source": "Daily Mirror, Divaina",
+        "summary": "Sri Lanka is celebrating a record-breaking year for tourism in 2026, with arrivals surpassing last year's figures and expected to reach 2.4 million. The country anticipates further growth, aiming for 3 million arrivals in the next year."
       }
     ],
     "local": [
       {
-        "headline": "Sri Lanka readies to welcome record-breaking tourist today",
-        "source": "Daily Mirror",
-        "summary": "Sri Lanka is set to welcome its record-breaking tourist, surpassing last year's all-time high. The country anticipates closing 2026 with 2.4 million arrivals and aims for 3 million next year.",
+        "headline": "Cabin Crew Strike Leads to SriLankan Airlines Flight Cancellations",
+        "source": "Daily Mirror, NEWSWIRE, Tamil Mirror",
+        "summary": "The Flight Attendants' Union of SriLankan Airlines has initiated industrial action, resulting in the cancellation of nearly 15 international flights. The airline has refuted claims of extensive disruptions, stating that most flights continue to operate.",
+        "link": "https://www.dailymirror.lk/breaking-news/Nearly-15-international-flights-cancelled-as-cabin-crew-launch-strike/108-358167",
+        "language": "en",
+        "tags": [
+          "srilankan airlines",
+          "strike",
+          "flight cancellations",
+          "aviation"
+        ],
+        "why_it_matters": "Disruptions to airline operations can affect travel plans for Sri Lankans, impacting both business and personal trips."
+      },
+      {
+        "headline": "Sri Lanka Welcomes Record-Breaking Tourist",
+        "source": "Daily Mirror, Divaina",
+        "summary": "Sri Lanka is set to welcome its record-breaking tourist of the year, pushing total arrivals past last year's all-time high. The tourism sector is experiencing significant growth, with projections for further increases in the coming year.",
         "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104",
         "language": "en",
         "tags": [
           "tourism",
           "arrivals",
-          "economy",
-          "record"
+          "economic growth",
+          "travel"
         ],
-        "why_it_matters": "Record tourist arrivals signify a positive economic trend that can lead to increased foreign exchange earnings and job creation for Sri Lankans."
+        "why_it_matters": "Increased tourist arrivals contribute to foreign exchange earnings, which can positively impact the Sri Lankan economy and the availability of goods and services."
       },
       {
-        "headline": "90% of hard drug users started with alcohol, tobacco: ADIC",
+        "headline": "Government Plans Disability Inclusion Units in State Institutions",
         "source": "Daily Mirror",
-        "summary": "The Alcohol and Drug Information Centre (ADIC) reports that approximately 90% of individuals using hard drugs like heroin and crystal methamphetamine initially consumed alcohol or tobacco. This highlights concerns about the normalization of substance use, particularly on social media.",
-        "link": "https://www.dailymirror.lk/breaking-news/90%-of-hard-drug-users-started-with-alcohol--tobacco:-ADIC/108-358146",
+        "summary": "The government plans to establish disability inclusion units across all state institutions to enhance programmes for persons with disabilities. This initiative aims to ensure the effective utilization of allocated funds and improve accessibility.",
+        "link": "https://www.dailymirror.lk/breaking-news/Disability-inclusion-units-planned-across-all-State-institutions/108-358165",
         "language": "en",
         "tags": [
-          "drug abuse",
-          "public health",
-          "addiction",
-          "social media"
-        ],
-        "why_it_matters": "This data points to a potential public health crisis impacting Sri Lankan communities, emphasizing the need for awareness and preventative measures regarding early substance use."
-      },
-      {
-        "headline": "Provincial hospitals falling into disrepair due to maintenance failures: Doctor",
-        "source": "Daily Mirror",
-        "summary": "A Consultant Physician has warned that many provincial hospitals are deteriorating due to insufficient maintenance and a lack of expansion for healthcare facilities. This situation particularly affects hospitals in districts like Hambantota.",
-        "link": "https://www.dailymirror.lk/breaking-news/Provincial-hospitals-falling-into-disrepair-due-to-maintenance-failures:-Doctor/108-358144",
-        "language": "en",
-        "tags": [
-          "healthcare",
+          "disability rights",
           "public services",
-          "hospital maintenance",
-          "infrastructure"
+          "government policy",
+          "inclusion"
         ],
-        "why_it_matters": "Deteriorating hospitals directly impact the quality of healthcare available to all Sri Lankans, potentially leading to poorer health outcomes."
+        "why_it_matters": "Improved disability inclusion in public institutions benefits Sri Lankan citizens with disabilities by ensuring better access to services and opportunities."
       },
       {
-        "headline": "Sri Lanka introduces 12 free banking services under new consumer protection guidelines",
+        "headline": "Sri Lanka's Exports to India Exceed US$ 1 Billion",
+        "source": "NEWSWIRE",
+        "summary": "Sri Lanka's merchandise exports to India have surpassed US$ 1 billion in the first eleven months of 2026. This significant achievement highlights growing trade relations between the two neighbouring countries.",
+        "link": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion/",
+        "language": "en",
+        "tags": [
+          "exports",
+          "india trade",
+          "economy",
+          "trade balance"
+        ],
+        "why_it_matters": "Strong export performance to a major market like India can contribute to Sri Lanka's foreign exchange reserves, positively impacting the national economy."
+      },
+      {
+        "headline": "Elephant and Human Deaths Reported Across Sri Lanka",
+        "source": "NEWSWIRE",
+        "summary": "Seven elephants and two people have died across Sri Lanka in the past week, indicating a concerning rise in human-wildlife conflict. These incidents highlight the ongoing challenges in managing the coexistence of humans and wildlife.",
+        "link": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka/",
+        "language": "en",
+        "tags": [
+          "human-wildlife conflict",
+          "conservation",
+          "public safety",
+          "elephants"
+        ],
+        "why_it_matters": "Increased human-wildlife conflict can lead to safety concerns and economic losses for communities living in affected areas."
+      },
+      {
+        "headline": "Central Bank Introduces Free Banking Services",
         "source": "Daily Mirror",
-        "summary": "The Central Bank of Sri Lanka has implemented new guidelines requiring licensed banks and finance companies to offer 12 specific banking services free of charge. This initiative aims to enhance consumer protection and promote greater transparency within the financial sector.",
+        "summary": "The Central Bank of Sri Lanka has mandated licensed banks and finance companies to offer 12 specified banking services free of charge. This move aims to enhance consumer protection and financial sector transparency.",
         "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-introduces-12-free-banking-services-under-new-consumer-protection-guidelines/108-358090",
         "language": "en",
         "tags": [
           "banking",
           "consumer protection",
-          "financial services",
-          "Central Bank"
+          "finance",
+          "central bank"
         ],
-        "why_it_matters": "These new regulations benefit Sri Lankan citizens by reducing banking costs and improving transparency in financial transactions."
-      },
-      {
-        "headline": "Government removes customs duty on vehicle batteries from January 1",
-        "source": "Daily Mirror",
-        "summary": "The government has decided to abolish customs duties on imported electric accumulators (batteries) for all types of vehicles, effective January 1, 2027. This move is expected to reduce costs associated with vehicle maintenance and ownership.",
-        "link": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
-        "language": "en",
-        "tags": [
-          "economy",
-          "customs duty",
-          "vehicle parts",
-          "government policy"
-        ],
-        "why_it_matters": "The removal of customs duty on vehicle batteries could lead to lower prices for car owners in Sri Lanka, easing the burden of vehicle upkeep."
-      },
-      {
-        "headline": "IGP urged to submit report on LTTE revival attempt",
-        "source": "Daily Mirror",
-        "summary": "Following reports of alleged attempts to revive the LTTE in southern India, the Public Security Ministry has requested a comprehensive report from the Inspector General of Police (IGP). This action is in response to emerging security concerns.",
-        "link": "https://www.dailymirror.lk/breaking-news/IGP-urged-to-submit-report-on-LTTE-revival-attempt/108-358120",
-        "language": "en",
-        "tags": [
-          "security",
-          "LTTE",
-          "intelligence",
-          "government"
-        ],
-        "why_it_matters": "Monitoring potential revival attempts of proscribed groups is crucial for maintaining national security and regional stability, which indirectly affects Sri Lankans."
+        "why_it_matters": "The introduction of free banking services can reduce financial burdens for Sri Lankan citizens and improve their access to essential financial tools."
       }
     ],
     "international": [
       {
-        "headline": "Japan govt. appeals ruling over Sri Lankan’s death",
-        "source": "Daily Mirror",
-        "summary": "The Japanese government is appealing a court decision that ordered it to pay damages concerning the treatment of a Sri Lankan woman who died while in immigration detention. This case highlights concerns about migrant welfare in Japan.",
-        "link": "https://www.dailymirror.lk/international/Japan-govt--appeals-ruling-over-Sri-Lankan’s-death/107-358145",
-        "tags": [
-          "human rights",
-          "legal",
-          "detention",
-          "Sri Lankan diaspora"
-        ],
-        "why_it_matters": "This case is of significant concern to the Sri Lankan diaspora in Japan and their families, as it relates to the treatment and rights of Sri Lankans abroad."
-      },
-      {
-        "headline": "IND vs SL T20 2026: Vaibhav Sooryavanshi sizzles as India beat Sri Lanka in third match to create new record",
-        "source": "Google News - Sri Lanka",
-        "summary": "India secured a victory over Sri Lanka in the third T20 match of 2026, with Vaibhav Sooryavanshi delivering a standout performance. This win helped India set a new record in the series.",
-        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNrckRlaXlvMnRJQmZONm9RdEtnOVBzdU5IbG9PbjRQbVlRNk14NmNGN1FLdXVPTTFMZlladUQ5SDdQUERrU1Q3RDkwbnBxS3dmeHE4WXJWUTdRUmZFSEdfOV8xb2dkQURQRnZwSlNsbzNHSDR1MTlvcXRPRF8wTEs1ZHp3U2VmTGhj?oc=5",
-        "tags": [
-          "sports",
-          "cricket",
-          "India",
-          "Sri Lanka"
-        ],
-        "why_it_matters": "Cricket matches between India and Sri Lanka are closely followed by fans in both countries, and these results contribute to the national pride and sporting rivalry experienced by Sri Lankans."
-      },
-      {
-        "headline": "'The character defines the team': Gambhir makes strong statement after India completes ODI and T20I series win vs SL",
-        "source": "Google News - Sri Lanka",
-        "summary": "Following India's series wins in both ODI and T20I formats against Sri Lanka, former player Gautam Gambhir emphasized the team's character. His statement reflects on the team's performance and spirit throughout the matches.",
-        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2p1ZWVmUG9CVzBkMGNtT21UMWdEdzd4TWRPZ0dnZG1mVDJncFhtemtYeWJXZFpzQmU4R01pbU4tSlJfQUxjTk1LUGdFb1ctQW9QWGlaWkdYbDFNdWNLZmliVHQ5TEdLUFlnbkVSTXVsWnNvVTRsY25zUlBOdmRfVTNUcjk4UXpYN1d5eFNkQ3NVaU1TWFVlQjRB?oc=5",
-        "tags": [
-          "sports",
-          "cricket",
-          "India",
-          "Sri Lanka"
-        ],
-        "why_it_matters": "The performance of the Sri Lankan cricket team in international series is a matter of significant interest and national importance to many Sri Lankans."
-      },
-      {
-        "headline": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-        "source": "The Island",
-        "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at India’s Petrapole border crossing, intending to enter Bangladesh. She had previously fled to India amid a student-led uprising in 2024 and faces potential arrest upon her return.",
-        "link": "http://island.lk/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border/",
-        "tags": [
-          "politics",
-          "Bangladesh",
-          "India",
-          "refugee"
-        ],
-        "why_it_matters": "The political developments in neighboring Bangladesh can have implications for regional stability, which may indirectly affect Sri Lanka's foreign relations and security."
-      },
-      {
-        "headline": "Explosions rock Beirut’s Dahiyeh",
-        "source": "The Island",
-        "summary": "Multiple air strikes have targeted Hezbollah's stronghold in Beirut's southern suburbs, causing loud explosions and visible smoke. Witnesses reported that at least three strikes hit a building in the Hay Madi neighbourhood.",
-        "link": "http://island.lk/explosions-rock-beiruts-dahiyeh/",
+        "headline": "US Strikes Cuba, Sparking International Condemnation",
+        "source": "Daily Mirror, Divaina, The Island",
+        "summary": "The United States has launched military strikes targeting facilities in Cuba, which President Trump stated were involved in drone and missile production. This action has drawn strong condemnation from Cuba and other international bodies, including the Communist Party of Sri Lanka.",
+        "link": "https://www.dailymirror.lk/breaking-news/Cuba-warns-U-S--it-’’will-respond-forcefully’’-to-further-attacks--calling-strikes-’’unjustified-and-unacceptable’’/107-358166",
+        "language": "en",
         "tags": [
           "geopolitics",
-          "conflict",
-          "Middle East",
-          "Lebanon"
+          "us-cuba relations",
+          "airstrikes",
+          "international law"
         ],
-        "why_it_matters": "Heightened conflict and instability in the Middle East can lead to disruptions in global energy markets and potential impacts on international trade routes, affecting Sri Lanka's economy."
+        "why_it_matters": "Escalating international tensions involving major powers can create global instability, potentially impacting economic conditions and trade for Sri Lanka."
       },
       {
-        "headline": "Proposed bridge: CPS contests Indian report, flags risks",
-        "source": "The Island",
-        "summary": "The Citizens of People’s Struggle (CPS) has raised objections to 42 recommendations in an Indian parliamentary report on bilateral relations with Sri Lanka. They warn that closer integration with India could jeopardize national sovereignty, data privacy, and military independence.",
-        "link": "http://island.lk/proposed-bridge-cps-contests-indian-report-flags-risks/",
+        "headline": "Sri Lanka Makes Diplomatic History with Uruguay",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has achieved a significant diplomatic milestone by establishing formal relations with Uruguay. The Sri Lankan Ambassador presented her Letters of Credence in Montevideo, marking a new chapter in bilateral ties.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-makes-diplomatic-history-with-Uruguay/108-358169",
+        "language": "en",
         "tags": [
+          "diplomacy",
           "international relations",
-          "India",
-          "sovereignty",
-          "economic integration"
+          "uruguay",
+          "bilateral ties"
         ],
-        "why_it_matters": "Concerns about national sovereignty and potential risks from deeper integration with India are directly relevant to how Sri Lanka conducts its foreign policy and manages its borders."
+        "why_it_matters": "Strengthened diplomatic ties can open avenues for trade, investment, and cooperation benefiting Sri Lanka and its diaspora."
+      },
+      {
+        "headline": "Former Bangladesh Cricket Captain Arrested",
+        "source": "NEWSWIRE",
+        "summary": "Mashrafe Mortaza, former captain of the Bangladesh cricket team and ex-Member of Parliament, has been arrested in Dhaka. Details surrounding the arrest are still emerging.",
+        "link": "https://www.newswire.lk/2026/12/28/former-bangladesh-cricket-captain-mashrafe-mortaza-arrested/",
+        "language": "en",
+        "tags": [
+          "cricket",
+          "bangladesh",
+          "arrest",
+          "politics"
+        ],
+        "why_it_matters": "While not directly involving Sri Lanka, significant political or legal developments in neighboring countries like Bangladesh can have regional implications."
+      },
+      {
+        "headline": "Doctors Report Potential Health Ministry Data Breach",
+        "source": "The Island",
+        "summary": "Specialist doctors have lodged a complaint with the Criminal Investigation Department (CID) regarding a potential data breach of the Health Ministry's system. Reports suggest approximately 15,000 data records may have been compromised by external hackers.",
+        "link": "http://island.lk/doctors-lodge-complaint-with-cid-over-hackers/",
+        "language": "en",
+        "tags": [
+          "cybersecurity",
+          "data breach",
+          "health ministry",
+          "crime"
+        ],
+        "why_it_matters": "A breach of health data could compromise the privacy and security of Sri Lankan citizens' personal information, potentially leading to identity theft or other malicious activities."
+      },
+      {
+        "headline": "IGP Asked to Report on Potential LTTE Revival",
+        "source": "Daily Mirror",
+        "summary": "Following reports of alleged attempts to revive the LTTE in southern India, the Public Security Ministry has requested a report from the Inspector General of Police. This action is in response to sensitive intelligence regarding possible separatist activities.",
+        "link": "https://www.dailymirror.lk/breaking-news/IGP-urged-to-submit-report-on-LTTE-revival-attempt/108-358120",
+        "language": "en",
+        "tags": [
+          "terrorism",
+          "national security",
+          "intelligence",
+          "ltte"
+        ],
+        "why_it_matters": "Any resurgence of separatist threats, even in neighboring regions, can have implications for Sri Lanka's national security and regional stability."
+      },
+      {
+        "headline": "Swimming Elephant Rescued at Sea",
+        "source": "Google News - Sri Lanka, Yahoo News",
+        "summary": "A swimming elephant has been successfully rescued from the sea by Sri Lankan sailors. This remarkable rescue highlights the efforts to protect wildlife in the region.",
+        "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzB1eFk3dDhUZjgxRWZJTHNPei1CU1JsXzBEenFLOE01MFpCbzJBUTNkNE1BZG5saDVGd0d2aHhiTDVxRHNyOFBZd3JyVmJybjFYYmNEUUtIeUgwYm9Hc01xWldzRElad0dKdkVZQTJaRXJpbXJkamlTcFIxbzZpMWNEQ05QTlkwaUJPSTkxR2JGZkZ3cm5z?oc=5",
+        "language": "en",
+        "tags": [
+          "wildlife rescue",
+          "elephants",
+          "conservation",
+          "sri lanka"
+        ],
+        "why_it_matters": "The successful rescue of wildlife in Sri Lankan waters demonstrates the country's commitment to conservation, which can positively influence its international environmental image."
       }
     ]
   }

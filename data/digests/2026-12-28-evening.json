@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-28",
+  "edition": "evening",
+  "generated_at": "2026-12-28T08:44:52.291094+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Sri Lanka surpasses all-time tourism record",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has achieved its highest-ever tourist arrivals, exceeding the 2025 record. The tourism sector anticipates further growth, with projections of reaching 3 million visitors next year if current trends continue."
+      },
+      {
+        "headline": "Warning issued for thunderstorms and severe lightning in 12 districts",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers affecting 12 districts. Residents in these areas are advised to exercise caution due to the potential for hazardous weather conditions."
+      },
+      {
+        "headline": "US launches “precision strike” on Cuba, Trump says",
+        "source": "Newswire",
+        "summary": "President Donald Trump announced that the United States military has conducted a precision strike against Cuba. The operation targeted the country's offensive drone and missile program."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Sri Lanka readies to welcome record-breaking tourist today",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is set to welcome its record-breaking tourist, surpassing last year's all-time high. The country anticipates closing 2026 with 2.4 million arrivals and aims for 3 million next year.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104",
+        "language": "en",
+        "tags": [
+          "tourism",
+          "arrivals",
+          "economy",
+          "record"
+        ],
+        "why_it_matters": "Record tourist arrivals signify a positive economic trend that can lead to increased foreign exchange earnings and job creation for Sri Lankans."
+      },
+      {
+        "headline": "90% of hard drug users started with alcohol, tobacco: ADIC",
+        "source": "Daily Mirror",
+        "summary": "The Alcohol and Drug Information Centre (ADIC) reports that approximately 90% of individuals using hard drugs like heroin and crystal methamphetamine initially consumed alcohol or tobacco. This highlights concerns about the normalization of substance use, particularly on social media.",
+        "link": "https://www.dailymirror.lk/breaking-news/90%-of-hard-drug-users-started-with-alcohol--tobacco:-ADIC/108-358146",
+        "language": "en",
+        "tags": [
+          "drug abuse",
+          "public health",
+          "addiction",
+          "social media"
+        ],
+        "why_it_matters": "This data points to a potential public health crisis impacting Sri Lankan communities, emphasizing the need for awareness and preventative measures regarding early substance use."
+      },
+      {
+        "headline": "Provincial hospitals falling into disrepair due to maintenance failures: Doctor",
+        "source": "Daily Mirror",
+        "summary": "A Consultant Physician has warned that many provincial hospitals are deteriorating due to insufficient maintenance and a lack of expansion for healthcare facilities. This situation particularly affects hospitals in districts like Hambantota.",
+        "link": "https://www.dailymirror.lk/breaking-news/Provincial-hospitals-falling-into-disrepair-due-to-maintenance-failures:-Doctor/108-358144",
+        "language": "en",
+        "tags": [
+          "healthcare",
+          "public services",
+          "hospital maintenance",
+          "infrastructure"
+        ],
+        "why_it_matters": "Deteriorating hospitals directly impact the quality of healthcare available to all Sri Lankans, potentially leading to poorer health outcomes."
+      },
+      {
+        "headline": "Sri Lanka introduces 12 free banking services under new consumer protection guidelines",
+        "source": "Daily Mirror",
+        "summary": "The Central Bank of Sri Lanka has implemented new guidelines requiring licensed banks and finance companies to offer 12 specific banking services free of charge. This initiative aims to enhance consumer protection and promote greater transparency within the financial sector.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-introduces-12-free-banking-services-under-new-consumer-protection-guidelines/108-358090",
+        "language": "en",
+        "tags": [
+          "banking",
+          "consumer protection",
+          "financial services",
+          "Central Bank"
+        ],
+        "why_it_matters": "These new regulations benefit Sri Lankan citizens by reducing banking costs and improving transparency in financial transactions."
+      },
+      {
+        "headline": "Government removes customs duty on vehicle batteries from January 1",
+        "source": "Daily Mirror",
+        "summary": "The government has decided to abolish customs duties on imported electric accumulators (batteries) for all types of vehicles, effective January 1, 2027. This move is expected to reduce costs associated with vehicle maintenance and ownership.",
+        "link": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
+        "language": "en",
+        "tags": [
+          "economy",
+          "customs duty",
+          "vehicle parts",
+          "government policy"
+        ],
+        "why_it_matters": "The removal of customs duty on vehicle batteries could lead to lower prices for car owners in Sri Lanka, easing the burden of vehicle upkeep."
+      },
+      {
+        "headline": "IGP urged to submit report on LTTE revival attempt",
+        "source": "Daily Mirror",
+        "summary": "Following reports of alleged attempts to revive the LTTE in southern India, the Public Security Ministry has requested a comprehensive report from the Inspector General of Police (IGP). This action is in response to emerging security concerns.",
+        "link": "https://www.dailymirror.lk/breaking-news/IGP-urged-to-submit-report-on-LTTE-revival-attempt/108-358120",
+        "language": "en",
+        "tags": [
+          "security",
+          "LTTE",
+          "intelligence",
+          "government"
+        ],
+        "why_it_matters": "Monitoring potential revival attempts of proscribed groups is crucial for maintaining national security and regional stability, which indirectly affects Sri Lankans."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Japan govt. appeals ruling over Sri Lankan’s death",
+        "source": "Daily Mirror",
+        "summary": "The Japanese government is appealing a court decision that ordered it to pay damages concerning the treatment of a Sri Lankan woman who died while in immigration detention. This case highlights concerns about migrant welfare in Japan.",
+        "link": "https://www.dailymirror.lk/international/Japan-govt--appeals-ruling-over-Sri-Lankan’s-death/107-358145",
+        "tags": [
+          "human rights",
+          "legal",
+          "detention",
+          "Sri Lankan diaspora"
+        ],
+        "why_it_matters": "This case is of significant concern to the Sri Lankan diaspora in Japan and their families, as it relates to the treatment and rights of Sri Lankans abroad."
+      },
+      {
+        "headline": "IND vs SL T20 2026: Vaibhav Sooryavanshi sizzles as India beat Sri Lanka in third match to create new record",
+        "source": "Google News - Sri Lanka",
+        "summary": "India secured a victory over Sri Lanka in the third T20 match of 2026, with Vaibhav Sooryavanshi delivering a standout performance. This win helped India set a new record in the series.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNrckRlaXlvMnRJQmZONm9RdEtnOVBzdU5IbG9PbjRQbVlRNk14NmNGN1FLdXVPTTFMZlladUQ5SDdQUERrU1Q3RDkwbnBxS3dmeHE4WXJWUTdRUmZFSEdfOV8xb2dkQURQRnZwSlNsbzNHSDR1MTlvcXRPRF8wTEs1ZHp3U2VmTGhj?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "Cricket matches between India and Sri Lanka are closely followed by fans in both countries, and these results contribute to the national pride and sporting rivalry experienced by Sri Lankans."
+      },
+      {
+        "headline": "'The character defines the team': Gambhir makes strong statement after India completes ODI and T20I series win vs SL",
+        "source": "Google News - Sri Lanka",
+        "summary": "Following India's series wins in both ODI and T20I formats against Sri Lanka, former player Gautam Gambhir emphasized the team's character. His statement reflects on the team's performance and spirit throughout the matches.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2p1ZWVmUG9CVzBkMGNtT21UMWdEdzd4TWRPZ0dnZG1mVDJncFhtemtYeWJXZFpzQmU4R01pbU4tSlJfQUxjTk1LUGdFb1ctQW9QWGlaWkdYbDFNdWNLZmliVHQ5TEdLUFlnbkVSTXVsWnNvVTRsY25zUlBOdmRfVTNUcjk4UXpYN1d5eFNkQ3NVaU1TWFVlQjRB?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international series is a matter of significant interest and national importance to many Sri Lankans."
+      },
+      {
+        "headline": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+        "source": "The Island",
+        "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at India’s Petrapole border crossing, intending to enter Bangladesh. She had previously fled to India amid a student-led uprising in 2024 and faces potential arrest upon her return.",
+        "link": "http://island.lk/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border/",
+        "tags": [
+          "politics",
+          "Bangladesh",
+          "India",
+          "refugee"
+        ],
+        "why_it_matters": "The political developments in neighboring Bangladesh can have implications for regional stability, which may indirectly affect Sri Lanka's foreign relations and security."
+      },
+      {
+        "headline": "Explosions rock Beirut’s Dahiyeh",
+        "source": "The Island",
+        "summary": "Multiple air strikes have targeted Hezbollah's stronghold in Beirut's southern suburbs, causing loud explosions and visible smoke. Witnesses reported that at least three strikes hit a building in the Hay Madi neighbourhood.",
+        "link": "http://island.lk/explosions-rock-beiruts-dahiyeh/",
+        "tags": [
+          "geopolitics",
+          "conflict",
+          "Middle East",
+          "Lebanon"
+        ],
+        "why_it_matters": "Heightened conflict and instability in the Middle East can lead to disruptions in global energy markets and potential impacts on international trade routes, affecting Sri Lanka's economy."
+      },
+      {
+        "headline": "Proposed bridge: CPS contests Indian report, flags risks",
+        "source": "The Island",
+        "summary": "The Citizens of People’s Struggle (CPS) has raised objections to 42 recommendations in an Indian parliamentary report on bilateral relations with Sri Lanka. They warn that closer integration with India could jeopardize national sovereignty, data privacy, and military independence.",
+        "link": "http://island.lk/proposed-bridge-cps-contests-indian-report-flags-risks/",
+        "tags": [
+          "international relations",
+          "India",
+          "sovereignty",
+          "economic integration"
+        ],
+        "why_it_matters": "Concerns about national sovereignty and potential risks from deeper integration with India are directly relevant to how Sri Lanka conducts its foreign policy and manages its borders."
+      }
+    ]
+  }
+}

@@ -1,199 +1,189 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "edition": "evening",
-  "generated_at": "2026-12-27T18:11:36.944379+00:00",
+  "generated_at": "2026-12-28T08:44:52.291094+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Woman killed in Dehiwala shooting",
+        "headline": "Sri Lanka surpasses all-time tourism record",
         "source": "Daily Mirror",
-        "summary": "A 49-year-old woman has died following a shooting incident on Malwatta Road in Dehiwala. Another outlet reported the woman succumbed to her injuries after being initially injured in the incident."
+        "summary": "Sri Lanka has achieved its highest-ever tourist arrivals, exceeding the 2025 record. The tourism sector anticipates further growth, with projections of reaching 3 million visitors next year if current trends continue."
       },
       {
-        "headline": "US Presidential candidate who tried to enter Sri Lanka arrested in India",
-        "source": "Daily Mirror",
-        "summary": "An American national, reportedly a former presidential candidate, has been arrested in Tamil Nadu, India, after attempting to enter Sri Lanka. He was apprehended following an extensive search operation."
+        "headline": "Warning issued for thunderstorms and severe lightning in 12 districts",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers affecting 12 districts. Residents in these areas are advised to exercise caution due to the potential for hazardous weather conditions."
       },
       {
-        "headline": "India completes 3-0 series sweep against Sri Lanka in T20Is",
-        "source": "Daily Mirror",
-        "summary": "India secured a 3-0 clean sweep in the T20 International series against Sri Lanka with a 17-run victory in the third and final match. Sri Lanka's efforts were commendable but ultimately fell short of chasing India's target."
+        "headline": "US launches “precision strike” on Cuba, Trump says",
+        "source": "Newswire",
+        "summary": "President Donald Trump announced that the United States military has conducted a precision strike against Cuba. The operation targeted the country's offensive drone and missile program."
       }
     ],
     "local": [
       {
-        "headline": "Woman killed in Dehiwala shooting",
+        "headline": "Sri Lanka readies to welcome record-breaking tourist today",
         "source": "Daily Mirror",
-        "summary": "A 49-year-old woman has died following a shooting incident on Malwatta Road in Dehiwala. Another outlet reported the woman succumbed to her injuries after being initially injured in the incident.",
-        "link": "https://www.dailymirror.lk/breaking-news/Woman-killed-in-Dehiwala-shooting/108-358095",
+        "summary": "Sri Lanka is set to welcome its record-breaking tourist, surpassing last year's all-time high. The country anticipates closing 2026 with 2.4 million arrivals and aims for 3 million next year.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-readies-to-welcome-record-breaking-tourist-today/108-358104",
         "language": "en",
         "tags": [
-          "crime",
-          "shooting",
-          "Dehiwala",
-          "homicide"
-        ],
-        "why_it_matters": "This incident highlights ongoing public safety concerns within the Dehiwala area."
-      },
-      {
-        "headline": "US Presidential candidate who tried to enter Sri Lanka arrested in India",
-        "source": "Daily Mirror",
-        "summary": "An American national, reportedly a former presidential candidate, has been arrested in Tamil Nadu, India, after attempting to enter Sri Lanka. He was apprehended following an extensive search operation.",
-        "link": "https://www.dailymirror.lk/breaking-news/US-Presidential-candidate-who-tried-to-enter-Sri-Lanka-arrested-in-India/108-358094",
-        "language": "en",
-        "tags": [
-          "international relations",
-          "arrest",
-          "India",
-          "travel",
-          "US politics"
-        ],
-        "why_it_matters": "This arrest has implications for Sri Lanka's border security and international cooperation."
-      },
-      {
-        "headline": "President appoints ten senior attorneys as President’s Counsels",
-        "source": "Daily Mirror",
-        "summary": "President Anura Kumara Dissanayake has appointed ten senior attorneys as President’s Counsels (PCs). The appointments were made in accordance with constitutional provisions.",
-        "link": "https://www.dailymirror.lk/breaking-news/President-appoints-ten-senior-attorneys-as-President’s-Counsels/108-358093",
-        "language": "en",
-        "tags": [
-          "governance",
-          "judiciary",
-          "appointments",
-          "legal system"
-        ],
-        "why_it_matters": "These appointments signify advancements within the Sri Lankan legal fraternity."
-      },
-      {
-        "headline": "PM Harini warns drug traffickers: Surrender or face arrest, no political protection",
-        "source": "Newswire",
-        "summary": "Prime Minister Harini Amarasuriya has issued a stern warning to drug traffickers and organized crime figures, stating they will face arrest and receive no political protection. This signals a government crackdown on illicit activities.",
-        "link": "https://www.newswire.lk/2026/12/27/pm-harini-warns-drug-traffickers-surrender-or-face-arrest-no-political-protection/",
-        "language": "en",
-        "tags": [
-          "governance",
-          "law enforcement",
-          "drugs",
-          "organized crime",
-          "policy"
-        ],
-        "why_it_matters": "This policy shift by the Prime Minister aims to improve public safety by combating drug-related crime."
-      },
-      {
-        "headline": "No more charges for 12 banking services under new CBSL rules",
-        "source": "Newswire",
-        "summary": "The Central Bank of Sri Lanka (CBSL) has introduced new guidelines requiring licensed banks and finance companies to provide 12 specified banking services free of charge. This move aims to enhance consumer protection and financial sector transparency.",
-        "link": "https://www.newswire.lk/2026/12/27/no-more-charges-for-12-banking-services-under-new-cbsl-rules/",
-        "language": "en",
-        "tags": [
+          "tourism",
+          "arrivals",
           "economy",
+          "record"
+        ],
+        "why_it_matters": "Record tourist arrivals signify a positive economic trend that can lead to increased foreign exchange earnings and job creation for Sri Lankans."
+      },
+      {
+        "headline": "90% of hard drug users started with alcohol, tobacco: ADIC",
+        "source": "Daily Mirror",
+        "summary": "The Alcohol and Drug Information Centre (ADIC) reports that approximately 90% of individuals using hard drugs like heroin and crystal methamphetamine initially consumed alcohol or tobacco. This highlights concerns about the normalization of substance use, particularly on social media.",
+        "link": "https://www.dailymirror.lk/breaking-news/90%-of-hard-drug-users-started-with-alcohol--tobacco:-ADIC/108-358146",
+        "language": "en",
+        "tags": [
+          "drug abuse",
+          "public health",
+          "addiction",
+          "social media"
+        ],
+        "why_it_matters": "This data points to a potential public health crisis impacting Sri Lankan communities, emphasizing the need for awareness and preventative measures regarding early substance use."
+      },
+      {
+        "headline": "Provincial hospitals falling into disrepair due to maintenance failures: Doctor",
+        "source": "Daily Mirror",
+        "summary": "A Consultant Physician has warned that many provincial hospitals are deteriorating due to insufficient maintenance and a lack of expansion for healthcare facilities. This situation particularly affects hospitals in districts like Hambantota.",
+        "link": "https://www.dailymirror.lk/breaking-news/Provincial-hospitals-falling-into-disrepair-due-to-maintenance-failures:-Doctor/108-358144",
+        "language": "en",
+        "tags": [
+          "healthcare",
+          "public services",
+          "hospital maintenance",
+          "infrastructure"
+        ],
+        "why_it_matters": "Deteriorating hospitals directly impact the quality of healthcare available to all Sri Lankans, potentially leading to poorer health outcomes."
+      },
+      {
+        "headline": "Sri Lanka introduces 12 free banking services under new consumer protection guidelines",
+        "source": "Daily Mirror",
+        "summary": "The Central Bank of Sri Lanka has implemented new guidelines requiring licensed banks and finance companies to offer 12 specific banking services free of charge. This initiative aims to enhance consumer protection and promote greater transparency within the financial sector.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-introduces-12-free-banking-services-under-new-consumer-protection-guidelines/108-358090",
+        "language": "en",
+        "tags": [
           "banking",
           "consumer protection",
-          "CBSL",
-          "finance"
+          "financial services",
+          "Central Bank"
         ],
-        "why_it_matters": "This regulation will directly reduce costs for consumers using essential banking services."
+        "why_it_matters": "These new regulations benefit Sri Lankan citizens by reducing banking costs and improving transparency in financial transactions."
       },
       {
         "headline": "Government removes customs duty on vehicle batteries from January 1",
         "source": "Daily Mirror",
-        "summary": "The Government has decided to remove customs duties on electric accumulators (batteries) imported for all types of vehicles, effective January 1, 2027. This decision is expected to reduce the cost of vehicle maintenance.",
+        "summary": "The government has decided to abolish customs duties on imported electric accumulators (batteries) for all types of vehicles, effective January 1, 2027. This move is expected to reduce costs associated with vehicle maintenance and ownership.",
         "link": "https://www.dailymirror.lk/breaking-news/Government-removes-customs-duty-on-vehicle-batteries-from-January-1/108-358080",
         "language": "en",
         "tags": [
           "economy",
-          "tax",
-          "transport",
-          "vehicle maintenance",
+          "customs duty",
+          "vehicle parts",
           "government policy"
         ],
-        "why_it_matters": "This policy change is likely to lower the cost of replacing vehicle batteries for Sri Lankan residents."
+        "why_it_matters": "The removal of customs duty on vehicle batteries could lead to lower prices for car owners in Sri Lanka, easing the burden of vehicle upkeep."
+      },
+      {
+        "headline": "IGP urged to submit report on LTTE revival attempt",
+        "source": "Daily Mirror",
+        "summary": "Following reports of alleged attempts to revive the LTTE in southern India, the Public Security Ministry has requested a comprehensive report from the Inspector General of Police (IGP). This action is in response to emerging security concerns.",
+        "link": "https://www.dailymirror.lk/breaking-news/IGP-urged-to-submit-report-on-LTTE-revival-attempt/108-358120",
+        "language": "en",
+        "tags": [
+          "security",
+          "LTTE",
+          "intelligence",
+          "government"
+        ],
+        "why_it_matters": "Monitoring potential revival attempts of proscribed groups is crucial for maintaining national security and regional stability, which indirectly affects Sri Lankans."
       }
     ],
     "international": [
       {
-        "headline": "India completes 3-0 series sweep against Sri Lanka in T20Is",
+        "headline": "Japan govt. appeals ruling over Sri Lankan’s death",
         "source": "Daily Mirror",
-        "summary": "India secured a 3-0 clean sweep in the T20 International series against Sri Lanka with a 17-run victory in the third and final match. Sri Lanka's efforts were commendable but ultimately fell short of chasing India's target.",
-        "link": "https://www.dailymirror.lk/breaking-news/Shanaka’s-blitz-fails-to-prevent-India’s-3-0-series-sweep/108-358096",
+        "summary": "The Japanese government is appealing a court decision that ordered it to pay damages concerning the treatment of a Sri Lankan woman who died while in immigration detention. This case highlights concerns about migrant welfare in Japan.",
+        "link": "https://www.dailymirror.lk/international/Japan-govt--appeals-ruling-over-Sri-Lankan’s-death/107-358145",
+        "tags": [
+          "human rights",
+          "legal",
+          "detention",
+          "Sri Lankan diaspora"
+        ],
+        "why_it_matters": "This case is of significant concern to the Sri Lankan diaspora in Japan and their families, as it relates to the treatment and rights of Sri Lankans abroad."
+      },
+      {
+        "headline": "IND vs SL T20 2026: Vaibhav Sooryavanshi sizzles as India beat Sri Lanka in third match to create new record",
+        "source": "Google News - Sri Lanka",
+        "summary": "India secured a victory over Sri Lanka in the third T20 match of 2026, with Vaibhav Sooryavanshi delivering a standout performance. This win helped India set a new record in the series.",
+        "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkNrckRlaXlvMnRJQmZONm9RdEtnOVBzdU5IbG9PbjRQbVlRNk14NmNGN1FLdXVPTTFMZlladUQ5SDdQUERrU1Q3RDkwbnBxS3dmeHE4WXJWUTdRUmZFSEdfOV8xb2dkQURQRnZwSlNsbzNHSDR1MTlvcXRPRF8wTEs1ZHp3U2VmTGhj?oc=5",
         "tags": [
           "sports",
           "cricket",
           "India",
-          "Sri Lanka",
-          "T20 series"
+          "Sri Lanka"
         ],
-        "why_it_matters": "This sports result reflects ongoing competitive dynamics between Sri Lankan and Indian national teams."
+        "why_it_matters": "Cricket matches between India and Sri Lanka are closely followed by fans in both countries, and these results contribute to the national pride and sporting rivalry experienced by Sri Lankans."
       },
       {
-        "headline": "US Presidential candidate who tried to enter Sri Lanka arrested in India",
-        "source": "Daily Mirror",
-        "summary": "An American national, reportedly a former presidential candidate, has been arrested in Tamil Nadu, India, after attempting to enter Sri Lanka. He was apprehended following an extensive search operation.",
-        "link": "https://www.dailymirror.lk/breaking-news/US-Presidential-candidate-who-tried-to-enter-Sri-Lanka-arrested-in-India/108-358094",
+        "headline": "'The character defines the team': Gambhir makes strong statement after India completes ODI and T20I series win vs SL",
+        "source": "Google News - Sri Lanka",
+        "summary": "Following India's series wins in both ODI and T20I formats against Sri Lanka, former player Gautam Gambhir emphasized the team's character. His statement reflects on the team's performance and spirit throughout the matches.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPa2p1ZWVmUG9CVzBkMGNtT21UMWdEdzd4TWRPZ0dnZG1mVDJncFhtemtYeWJXZFpzQmU4R01pbU4tSlJfQUxjTk1LUGdFb1ctQW9QWGlaWkdYbDFNdWNLZmliVHQ5TEdLUFlnbkVSTXVsWnNvVTRsY25zUlBOdmRfVTNUcjk4UXpYN1d5eFNkQ3NVaU1TWFVlQjRB?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "India",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team in international series is a matter of significant interest and national importance to many Sri Lankans."
+      },
+      {
+        "headline": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
+        "source": "The Island",
+        "summary": "Former Bangladeshi Prime Minister Sheikh Hasina has arrived at India’s Petrapole border crossing, intending to enter Bangladesh. She had previously fled to India amid a student-led uprising in 2024 and faces potential arrest upon her return.",
+        "link": "http://island.lk/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border/",
+        "tags": [
+          "politics",
+          "Bangladesh",
+          "India",
+          "refugee"
+        ],
+        "why_it_matters": "The political developments in neighboring Bangladesh can have implications for regional stability, which may indirectly affect Sri Lanka's foreign relations and security."
+      },
+      {
+        "headline": "Explosions rock Beirut’s Dahiyeh",
+        "source": "The Island",
+        "summary": "Multiple air strikes have targeted Hezbollah's stronghold in Beirut's southern suburbs, causing loud explosions and visible smoke. Witnesses reported that at least three strikes hit a building in the Hay Madi neighbourhood.",
+        "link": "http://island.lk/explosions-rock-beiruts-dahiyeh/",
+        "tags": [
+          "geopolitics",
+          "conflict",
+          "Middle East",
+          "Lebanon"
+        ],
+        "why_it_matters": "Heightened conflict and instability in the Middle East can lead to disruptions in global energy markets and potential impacts on international trade routes, affecting Sri Lanka's economy."
+      },
+      {
+        "headline": "Proposed bridge: CPS contests Indian report, flags risks",
+        "source": "The Island",
+        "summary": "The Citizens of People’s Struggle (CPS) has raised objections to 42 recommendations in an Indian parliamentary report on bilateral relations with Sri Lanka. They warn that closer integration with India could jeopardize national sovereignty, data privacy, and military independence.",
+        "link": "http://island.lk/proposed-bridge-cps-contests-indian-report-flags-risks/",
         "tags": [
           "international relations",
-          "arrest",
           "India",
-          "travel",
-          "US politics"
+          "sovereignty",
+          "economic integration"
         ],
-        "why_it_matters": "This arrest has implications for Sri Lanka's border security and international cooperation."
-      },
-      {
-        "headline": "Mano Ganesan confident India-Sri Lanka bridge will become reality one day",
-        "source": "Daily Mirror",
-        "summary": "Tamil Progressive Alliance (TPA) Leader and MP Mano Ganesan has expressed confidence that a bridge connecting Rameswaram in India and Talaimannar in Sri Lanka will become a reality. He believes Sri Lanka will eventually seek such a project.",
-        "link": "https://www.dailymirror.lk/breaking-news/Mano-Ganesan-confident-India-Sri-Lanka-bridge-will-become-reality-one-day/108-358058",
-        "tags": [
-          "infrastructure",
-          "India",
-          "Sri Lanka",
-          "transport",
-          "connectivity"
-        ],
-        "why_it_matters": "The potential construction of this bridge could significantly impact trade and travel between India and Sri Lanka."
-      },
-      {
-        "headline": "Central Bank warns on inflation risks to banks",
-        "source": "The Island",
-        "summary": "Sri Lanka’s higher inflation could impact firms and households' ability to repay loans, the central bank has warned. The inflation rate has slightly exceeded the target, raising concerns about debt-servicing capacity.",
-        "link": "http://island.lk/central-bank-warns-on-inflation-risks-to-banks/",
-        "tags": [
-          "economy",
-          "inflation",
-          "banking",
-          "risk",
-          "CBSL"
-        ],
-        "why_it_matters": "Elevated inflation directly affects the purchasing power and financial stability of Sri Lankan residents."
-      },
-      {
-        "headline": "El Niño-linked heatwave in Bolivia kills 13, president says",
-        "source": "Daily Mirror",
-        "summary": "Thirteen people have died in southern Bolivia due to a heatwave linked to the intense El Niño phenomenon. The country's president confirmed the fatalities.",
-        "link": "https://www.dailymirror.lk/international/El-Niño-linked-heatwave-in-Bolivia-kills-13--president-says/107-358092",
-        "tags": [
-          "disaster",
-          "climate change",
-          "El Niño",
-          "heatwave",
-          "Bolivia"
-        ],
-        "why_it_matters": "The impacts of global climate phenomena like El Niño can contribute to adverse weather patterns affecting Sri Lanka."
-      },
-      {
-        "headline": "New IMF program needed, says Divaina",
-        "source": "Divaina",
-        "summary": "According to recent IMF reports, the current Extended Fund Facility program is set to conclude in March 2027. Given the country's ongoing external sector risks, there is a need for Sri Lanka to enter a new IMF program.",
-        "link": "https://www.divaina.lk/features/123383",
-        "tags": [
-          "economy",
-          "IMF",
-          "finance",
-          "debt",
-          "policy"
-        ],
-        "why_it_matters": "Discussions about a new IMF program are crucial for Sri Lanka's ongoing economic stability and access to international funding."
+        "why_it_matters": "Concerns about national sovereignty and potential risks from deeper integration with India are directly relevant to how Sri Lanka conducts its foreign policy and manages its borders."
       }
     ]
   }

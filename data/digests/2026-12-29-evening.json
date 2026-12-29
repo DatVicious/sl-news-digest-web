@@ -1,0 +1,157 @@
+{
+  "date": "2026-12-29",
+  "edition": "evening",
+  "generated_at": "2026-12-29T08:46:52.445416+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Weather alert: 19 districts warned of severe thunderstorms today",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued an Amber warning for severe thunderstorms and lightning in several districts. Residents are advised to be vigilant during this period."
+      },
+      {
+        "headline": "Sri Lanka urges US, Cuba to resolve tensions through dialogue",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has called for restraint and de-escalation between the United States and Cuba, advocating for diplomatic engagement to resolve differences. The nation emphasized adherence to peaceful conflict resolution."
+      },
+      {
+        "headline": "IGP urged to submit report on LTTE revival attempt",
+        "source": "Daily Mirror",
+        "summary": "The Public Security Ministry has requested a report from the Inspector General of Police regarding recent reports of attempts to revive the LTTE in southern India. This action comes as a precautionary measure."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Weather alert: 19 districts warned of severe thunderstorms today",
+        "source": "Newswire",
+        "summary": "The Department of Meteorology has issued an Amber warning for severe thunderstorms and lightning across 19 districts. Residents in affected areas are urged to exercise caution and stay updated on weather conditions.",
+        "link": "https://www.newswire.lk/2026/12/29/weather-alert-19-districts-warned-of-severe-thunderstorms-today/",
+        "language": "en",
+        "tags": [
+          "weather",
+          "thunderstorms",
+          "warning",
+          "meteorology"
+        ],
+        "why_it_matters": "These severe weather conditions could lead to disruptions in daily life, potential property damage, and affect travel plans for residents across the warned districts."
+      },
+      {
+        "headline": "Governor orders prompt action to demolish illegal constructions in Akurana blamed for record floods",
+        "source": "The Island",
+        "summary": "The Central Province Governor has directed the Akurana Pradeshiya Sabha Chairman to take legal action against owners of 100 unauthorized constructions contributing to severe flooding. This move aims to mitigate future flood risks in the area.",
+        "link": "http://island.lk/governor-orders-prompt-action-to-demolish-illegal-constructions-in-akurana-blamed-for-record-floods/",
+        "language": "en",
+        "tags": [
+          "flooding",
+          "illegal construction",
+          "urban planning",
+          "disaster mitigation"
+        ],
+        "why_it_matters": "Addressing the root causes of flooding, such as illegal constructions, can improve public safety and reduce economic losses for residents affected by future inundation."
+      },
+      {
+        "headline": "CID urged to probe alleged hacking of Health Ministry data",
+        "source": "Daily Mirror",
+        "summary": "A complaint has been lodged with the Criminal Investigation Department (CID) seeking an investigation into allegations that nearly 15,000 records from the Ministry of Health's data system were stolen. This incident raises concerns about data security.",
+        "link": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
+        "language": "en",
+        "tags": [
+          "cybersecurity",
+          "health data",
+          "ministry of health",
+          "CID investigation"
+        ],
+        "why_it_matters": "A breach of health data can compromise sensitive personal information of citizens, potentially leading to identity theft or other malicious uses."
+      },
+      {
+        "headline": "Sri Lankan Fintech LinearSix Earns Global Recognition in Forbes India Presents DGEMS 2026 – Select 200",
+        "source": "Newswire",
+        "summary": "Sri Lankan fintech company LinearSix has been recognized globally in Forbes India's DGEMS 2026 – Select 200 list. This achievement highlights the company's growing international presence and innovation.",
+        "link": "https://www.newswire.lk/business/sri-lankan-fintech-linearsix-earns-global-recognition-in-forbes-india-presents-dgems-2026-select-200/",
+        "language": "en",
+        "tags": [
+          "fintech",
+          "innovation",
+          "global recognition",
+          "business",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "The success of Sri Lankan companies like LinearSix in the global fintech arena can attract foreign investment and create high-skilled job opportunities for Sri Lankans."
+      },
+      {
+        "headline": "Sri Lanka moves towards granting voting rights to 1.5 million expatriates",
+        "source": "Daily Mirror",
+        "summary": "A formal mechanism is being developed to allow Sri Lankan citizens living abroad to vote in national elections. This initiative aims to provide representation to the estimated 1.5 million expatriates.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-moves-towards-granting-voting-rights-to-1-5-million-expatriates/108-358238",
+        "language": "en",
+        "tags": [
+          "voting rights",
+          "expatriates",
+          "elections",
+          "governance",
+          "diaspora"
+        ],
+        "why_it_matters": "Granting voting rights to expatriates will enable them to have a say in their country's governance and can strengthen the diaspora's connection to national decision-making."
+      },
+      {
+        "headline": "CBSL rates today: Rupee depreciates further against US Dollar",
+        "source": "Newswire",
+        "summary": "The Sri Lankan Rupee has depreciated further against the US Dollar today compared to Monday, according to Central Bank of Sri Lanka (CBSL) rates. This indicates continued pressure on the local currency.",
+        "link": "https://www.newswire.lk/2026/12/29/cbsl-rates-today-rupee-depreciates-further-against-us-dollar-3/",
+        "language": "en",
+        "tags": [
+          "currency",
+          "rupee",
+          "US dollar",
+          "economy",
+          "CBSL"
+        ],
+        "why_it_matters": "A depreciating rupee increases the cost of imports, potentially leading to higher prices for essential goods and impacting the cost of living for all Sri Lankans."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Sri Lanka urges US, Cuba to resolve tensions through dialogue",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has urged the United States and Cuba to exercise restraint and de-escalate tensions, promoting diplomatic engagement over force. The country emphasized resolving differences through dialogue.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-urges-US--Cuba-to-resolve-tensions-through-dialogue/108-358160",
+        "tags": [
+          "geopolitics",
+          "diplomacy",
+          "US",
+          "Cuba",
+          "international relations"
+        ],
+        "why_it_matters": "De-escalation of international tensions can contribute to global stability, which indirectly benefits Sri Lanka by reducing risks to international trade and travel."
+      },
+      {
+        "headline": "Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs",
+        "source": "Deccan Herald",
+        "summary": "India secured a 3-0 series victory over Sri Lanka by winning the third T20I by 17 runs. Key performances from Sooryavanshi and Siraj were instrumental in India's dominant sweep.",
+        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUEdaQWxnT1l0aWFPZ2hhak5SR2RXaS1RVFRrWFZHSjAxRUFvelNXd1JEVFFFM2l1enI1b1VFQ2lLQTd6ZFVHcFZsUUZEYU5DS2p4Zl9QdDJTekpMLUZtLXRKLVZBRGRCMDJQcWEtRHFsb3JjZFZIemtSNWNLWVFrRkdrRUZaOXlDc3BIcjdYbndhZUJxUWZpTTZpMDdxazVrN1N4ckY4NGRidVFrNF9RaXpmbkM5NXo0TXhfN0gxLTJMQmd1YXhaQkJqblJvdm45LVd0OE1XVQ?oc=5",
+        "tags": [
+          "cricket",
+          "sports",
+          "India",
+          "Sri Lanka",
+          "T20I"
+        ],
+        "why_it_matters": "While a sporting event, consistent losses in international competitions can affect national morale and perceptions of Sri Lankan sporting prowess globally."
+      },
+      {
+        "headline": "Sri Lankan sailors rescue elephant at sea",
+        "source": "Israel National News",
+        "summary": "Sri Lankan sailors have successfully rescued an elephant found at sea. The rescue operation highlights the bravery and resourcefulness of the maritime personnel.",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM0VtTUo0YUVBWFpfZHFwbWcyT3VSQzhkdFlrbllXWlFpSjl6ZVlKSFNyYUtDek1sQVpEajIxb3RWSGJyejEyMkd1Nm5YZlZkV0xJTVE3U3o0Zw?oc=5",
+        "tags": [
+          "rescue",
+          "animal welfare",
+          "maritime",
+          "Sri Lankan sailors",
+          "elephant"
+        ],
+        "why_it_matters": "This incident showcases the positive contributions and humanitarian efforts of Sri Lankans on the international stage, reflecting well on the nation's image."
+      }
+    ]
+  }
+}

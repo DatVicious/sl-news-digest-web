@@ -1,156 +1,199 @@
 {
-  "date": "2026-12-29",
-  "edition": "evening",
-  "generated_at": "2026-12-29T08:46:52.445416+00:00",
+  "date": "2026-12-30",
+  "edition": "morning",
+  "generated_at": "2026-12-29T20:17:46.817588+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Weather alert: 19 districts warned of severe thunderstorms today",
-        "source": "Newswire",
-        "summary": "The Department of Meteorology has issued an Amber warning for severe thunderstorms and lightning in several districts. Residents are advised to be vigilant during this period."
+        "headline": "Heavy showers above 100 mm are likely at some places in the Western, Sabaragamuwa and Central provinces and in Galle and Matara districts",
+        "source": "The Island",
+        "summary": "The Department of Meteorology forecasts heavy showers exceeding 100 mm in parts of the Western, Sabaragamuwa, and Central provinces, as well as in Galle and Matara districts. Misty conditions may also prevail in Sabaragamuwa, Central, and Uva provinces in the early morning hours."
       },
       {
         "headline": "Sri Lanka urges US, Cuba to resolve tensions through dialogue",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka has called for restraint and de-escalation between the United States and Cuba, advocating for diplomatic engagement to resolve differences. The nation emphasized adherence to peaceful conflict resolution."
-      },
-      {
-        "headline": "IGP urged to submit report on LTTE revival attempt",
-        "source": "Daily Mirror",
-        "summary": "The Public Security Ministry has requested a report from the Inspector General of Police regarding recent reports of attempts to revive the LTTE in southern India. This action comes as a precautionary measure."
-      }
-    ],
-    "local": [
-      {
-        "headline": "Weather alert: 19 districts warned of severe thunderstorms today",
-        "source": "Newswire",
-        "summary": "The Department of Meteorology has issued an Amber warning for severe thunderstorms and lightning across 19 districts. Residents in affected areas are urged to exercise caution and stay updated on weather conditions.",
-        "link": "https://www.newswire.lk/2026/12/29/weather-alert-19-districts-warned-of-severe-thunderstorms-today/",
-        "language": "en",
-        "tags": [
-          "weather",
-          "thunderstorms",
-          "warning",
-          "meteorology"
-        ],
-        "why_it_matters": "These severe weather conditions could lead to disruptions in daily life, potential property damage, and affect travel plans for residents across the warned districts."
-      },
-      {
-        "headline": "Governor orders prompt action to demolish illegal constructions in Akurana blamed for record floods",
-        "source": "The Island",
-        "summary": "The Central Province Governor has directed the Akurana Pradeshiya Sabha Chairman to take legal action against owners of 100 unauthorized constructions contributing to severe flooding. This move aims to mitigate future flood risks in the area.",
-        "link": "http://island.lk/governor-orders-prompt-action-to-demolish-illegal-constructions-in-akurana-blamed-for-record-floods/",
-        "language": "en",
-        "tags": [
-          "flooding",
-          "illegal construction",
-          "urban planning",
-          "disaster mitigation"
-        ],
-        "why_it_matters": "Addressing the root causes of flooding, such as illegal constructions, can improve public safety and reduce economic losses for residents affected by future inundation."
+        "summary": "Sri Lanka has called for restraint and de-escalation between the United States and Cuba, advocating for diplomatic engagement over the use of force. The nation emphasizes the importance of resolving international differences through dialogue."
       },
       {
         "headline": "CID urged to probe alleged hacking of Health Ministry data",
         "source": "Daily Mirror",
-        "summary": "A complaint has been lodged with the Criminal Investigation Department (CID) seeking an investigation into allegations that nearly 15,000 records from the Ministry of Health's data system were stolen. This incident raises concerns about data security.",
-        "link": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
-        "language": "en",
-        "tags": [
-          "cybersecurity",
-          "health data",
-          "ministry of health",
-          "CID investigation"
-        ],
-        "why_it_matters": "A breach of health data can compromise sensitive personal information of citizens, potentially leading to identity theft or other malicious uses."
-      },
+        "summary": "A Consultant Physician has requested the Criminal Investigation Department (CID) to investigate allegations of a data breach at the Ministry of Health, where approximately 15,000 records may have been compromised by an external party. This incident raises concerns about the security of sensitive health information."
+      }
+    ],
+    "local": [
       {
-        "headline": "Sri Lankan Fintech LinearSix Earns Global Recognition in Forbes India Presents DGEMS 2026 – Select 200",
-        "source": "Newswire",
-        "summary": "Sri Lankan fintech company LinearSix has been recognized globally in Forbes India's DGEMS 2026 – Select 200 list. This achievement highlights the company's growing international presence and innovation.",
-        "link": "https://www.newswire.lk/business/sri-lankan-fintech-linearsix-earns-global-recognition-in-forbes-india-presents-dgems-2026-select-200/",
-        "language": "en",
-        "tags": [
-          "fintech",
-          "innovation",
-          "global recognition",
-          "business",
-          "Sri Lanka"
-        ],
-        "why_it_matters": "The success of Sri Lankan companies like LinearSix in the global fintech arena can attract foreign investment and create high-skilled job opportunities for Sri Lankans."
-      },
-      {
-        "headline": "Sri Lanka moves towards granting voting rights to 1.5 million expatriates",
+        "headline": "Three youths, including two brothers, drown in Wey Ganga",
         "source": "Daily Mirror",
-        "summary": "A formal mechanism is being developed to allow Sri Lankan citizens living abroad to vote in national elections. This initiative aims to provide representation to the estimated 1.5 million expatriates.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-moves-towards-granting-voting-rights-to-1-5-million-expatriates/108-358238",
+        "summary": "Tragically, three young individuals, including two brothers, lost their lives after drowning while bathing in the Wey Ganga river in Nivithigala. This incident highlights the dangers of recreational water activities in unattended areas.",
+        "link": "https://www.dailymirror.lk/breaking-news/Three-youths--including-two-brothers--drown-in-Wey-Ganga/108-358268",
         "language": "en",
         "tags": [
-          "voting rights",
-          "expatriates",
-          "elections",
-          "governance",
-          "diaspora"
+          "drowning",
+          "accident",
+          "Wey Ganga",
+          "tragedy"
         ],
-        "why_it_matters": "Granting voting rights to expatriates will enable them to have a say in their country's governance and can strengthen the diaspora's connection to national decision-making."
+        "why_it_matters": "Such incidents underscore the need for public awareness regarding water safety and the potential dangers of rivers and other water bodies."
       },
       {
-        "headline": "CBSL rates today: Rupee depreciates further against US Dollar",
-        "source": "Newswire",
-        "summary": "The Sri Lankan Rupee has depreciated further against the US Dollar today compared to Monday, according to Central Bank of Sri Lanka (CBSL) rates. This indicates continued pressure on the local currency.",
-        "link": "https://www.newswire.lk/2026/12/29/cbsl-rates-today-rupee-depreciates-further-against-us-dollar-3/",
+        "headline": "8.5 million foreign cigarettes seized in Customs raid",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka Customs successfully intercepted a container at the Orugodawatta terminal, uncovering 8.5 million foreign cigarette sticks concealed behind cleaning products. This significant seizure indicates ongoing efforts to combat illicit trade.",
+        "link": "https://www.dailymirror.lk/breaking-news/8-5-million-foreign-cigarettes-seized-in-Customs-raid/108-358267",
         "language": "en",
         "tags": [
-          "currency",
-          "rupee",
-          "US dollar",
-          "economy",
-          "CBSL"
+          "customs",
+          "seizure",
+          "cigarettes",
+          "illicit trade",
+          "contraband"
         ],
-        "why_it_matters": "A depreciating rupee increases the cost of imports, potentially leading to higher prices for essential goods and impacting the cost of living for all Sri Lankans."
+        "why_it_matters": "The successful interdiction of contraband like these cigarettes contributes to public health and revenue collection, indirectly benefiting citizens through better resource allocation."
+      },
+      {
+        "headline": "No drug traffickers in police uniform, President warns",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has issued a stern warning against police officers involved in drug trafficking, emphasizing that swift and decisive action will be taken against any such individuals. The President stressed the importance of maintaining the integrity of the police service.",
+        "link": "https://www.dailymirror.lk/breaking-news/No-drug-traffickers-in-police-uniform--President-warns/108-358266",
+        "language": "en",
+        "tags": [
+          "president",
+          "police",
+          "drug trafficking",
+          "law enforcement",
+          "corruption"
+        ],
+        "why_it_matters": "This strong stance against corrupt elements within law enforcement aims to improve public safety and trust in institutions responsible for maintaining order and combating crime."
+      },
+      {
+        "headline": "Language education should reach every school, not just urban institutions: PM",
+        "source": "Daily Mirror",
+        "summary": "Prime Minister Dr. Harini Amarasuriya has articulated a vision for equitable access to foreign language education, stating that opportunities should be extended to all children, irrespective of their school or location. This initiative aims to broaden educational horizons for students nationwide.",
+        "link": "https://www.dailymirror.lk/breaking-news/Language-education-should-reach-every-school--not-just-urban-institutions:-PM/108-358265",
+        "language": "en",
+        "tags": [
+          "education",
+          "prime minister",
+          "language learning",
+          "equity",
+          "policy"
+        ],
+        "why_it_matters": "Expanding language education can enhance career prospects for Sri Lankans, improving their competitiveness in the global job market and fostering greater cultural understanding."
+      },
+      {
+        "headline": "SriLankan Airlines probes strike-hit flight delays",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has initiated an inquiry into the financial implications of flight delays caused by a recent cabin crew strike. The airline is assessing additional expenses incurred due to these disruptions.",
+        "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-probes-strike-hit-flight-delays/108-358241",
+        "language": "en",
+        "tags": [
+          "airline",
+          "strike",
+          "flight delays",
+          "investigation",
+          "operations"
+        ],
+        "why_it_matters": "The airline's operational efficiency and financial health directly impact air travel accessibility and costs for Sri Lankan citizens and tourists."
+      },
+      {
+        "headline": "Sri Lanka Navy enlists 388 young men and women under 269th Recruit Intake",
+        "source": "The Island",
+        "summary": "The Sri Lanka Navy has welcomed 388 new recruits as part of its 269th Recruit Intake, marking the beginning of their naval service. This recruitment drive aims to maintain the service's operational strength.",
+        "link": "http://island.lk/sri-lanka-navy-enlists-388-young-men-and-women-under-269th-recruit-intake/",
+        "language": "en",
+        "tags": [
+          "navy",
+          "recruitment",
+          "defense",
+          "personnel"
+        ],
+        "why_it_matters": "A strong and well-staffed navy is crucial for protecting Sri Lanka's maritime interests, including trade routes and territorial waters, ensuring national security and economic stability."
       }
     ],
     "international": [
       {
-        "headline": "Sri Lanka urges US, Cuba to resolve tensions through dialogue",
+        "headline": "US strikes on Cuba violated international law, UN secretary general tells emergency meeting",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka has urged the United States and Cuba to exercise restraint and de-escalate tensions, promoting diplomatic engagement over force. The country emphasized resolving differences through dialogue.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-urges-US--Cuba-to-resolve-tensions-through-dialogue/108-358160",
+        "summary": "United Nations Secretary-General António Guterres declared the US military strikes on Cuba to be a breach of international law and the UN Charter during an emergency UN Security Council session. This condemnation highlights serious international legal and political concerns.",
+        "link": "https://www.dailymirror.lk/international/US-strikes-on-Cuba-violated-international-law--UN-secretary-general-tells-emergency-meeting/107-358268",
         "tags": [
-          "geopolitics",
-          "diplomacy",
-          "US",
+          "UN",
           "Cuba",
-          "international relations"
+          "United States",
+          "international law",
+          "geopolitics"
         ],
-        "why_it_matters": "De-escalation of international tensions can contribute to global stability, which indirectly benefits Sri Lanka by reducing risks to international trade and travel."
+        "why_it_matters": "Such international conflicts and their condemnation by global bodies can influence diplomatic relations and trade, potentially impacting Sri Lanka's foreign policy and economic partnerships."
       },
       {
-        "headline": "Sooryavanshi, Siraj star as India complete 3-0 sweep of Sri Lanka, win 3rd T20I by 17 runs",
-        "source": "Deccan Herald",
-        "summary": "India secured a 3-0 series victory over Sri Lanka by winning the third T20I by 17 runs. Key performances from Sooryavanshi and Siraj were instrumental in India's dominant sweep.",
-        "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOUEdaQWxnT1l0aWFPZ2hhak5SR2RXaS1RVFRrWFZHSjAxRUFvelNXd1JEVFFFM2l1enI1b1VFQ2lLQTd6ZFVHcFZsUUZEYU5DS2p4Zl9QdDJTekpMLUZtLXRKLVZBRGRCMDJQcWEtRHFsb3JjZFZIemtSNWNLWVFrRkdrRUZaOXlDc3BIcjdYbndhZUJxUWZpTTZpMDdxazVrN1N4ckY4NGRidVFrNF9RaXpmbkM5NXo0TXhfN0gxLTJMQmd1YXhaQkJqblJvdm45LVd0OE1XVQ?oc=5",
+        "headline": "Protests erupt worldwide in solidarity with Cuba against US strikes",
+        "source": "The Island",
+        "summary": "Global protests have emerged in support of Cuba and against US military actions, with demonstrations occurring outside US embassies and consulates in numerous cities. Participants have voiced their opposition through various forms of protest.",
+        "link": "http://island.lk/protests-erupt-worldwide-in-solidarity-with-cuba-against-us-strikes/",
         "tags": [
-          "cricket",
-          "sports",
-          "India",
-          "Sri Lanka",
-          "T20I"
+          "protests",
+          "Cuba",
+          "United States",
+          "international relations",
+          "solidarity"
         ],
-        "why_it_matters": "While a sporting event, consistent losses in international competitions can affect national morale and perceptions of Sri Lankan sporting prowess globally."
+        "why_it_matters": "Widespread international dissent regarding actions by major powers like the US can shape global opinion and influence international norms, indirectly affecting smaller nations' diplomatic leverage."
+      },
+      {
+        "headline": "South Korea immigration websites hacked: Nearly 400,000 foreigners’ personal records exposed",
+        "source": "NEWSWIRE",
+        "summary": "South Korea is grappling with a significant cybersecurity breach affecting its immigration websites, potentially exposing the personal data of almost 400,000 foreign nationals. This incident raises serious concerns about data privacy and security.",
+        "link": "https://www.newswire.lk/2026/12/29/south-korea-immigration-websites-hacked-nearly-400000-foreigners-personal-records-exposed/",
+        "tags": [
+          "cybersecurity",
+          "data breach",
+          "South Korea",
+          "privacy",
+          "hack"
+        ],
+        "why_it_matters": "Sri Lankan citizens traveling to or residing in South Korea could be at risk of identity theft or other security issues due to this data exposure."
       },
       {
         "headline": "Sri Lankan sailors rescue elephant at sea",
-        "source": "Israel National News",
-        "summary": "Sri Lankan sailors have successfully rescued an elephant found at sea. The rescue operation highlights the bravery and resourcefulness of the maritime personnel.",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lankan sailors have performed a remarkable rescue, saving an elephant found adrift at sea. This unusual event highlights the resourcefulness and bravery of the nation's maritime personnel.",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1BM0VtTUo0YUVBWFpfZHFwbWcyT3VSQzhkdFlrbllXWlFpSjl6ZVlKSFNyYUtDek1sQVpEajIxb3RWSGJyejEyMkd1Nm5YZlZkV0xJTVE3U3o0Zw?oc=5",
         "tags": [
-          "rescue",
-          "animal welfare",
-          "maritime",
+          "animal rescue",
           "Sri Lankan sailors",
-          "elephant"
+          "elephant",
+          "maritime",
+          "unusual"
         ],
-        "why_it_matters": "This incident showcases the positive contributions and humanitarian efforts of Sri Lankans on the international stage, reflecting well on the nation's image."
+        "why_it_matters": "Such acts of compassion and bravery by Sri Lankan nationals on international waters enhance the country's global image and foster goodwill."
+      },
+      {
+        "headline": "Inside the Sri Lankan ‘academy’ running Britain’s AI hate machine",
+        "source": "Google News - Sri Lanka",
+        "summary": "An investigation has revealed an 'academy' in Sri Lanka allegedly involved in operating a 'hate machine' powered by artificial intelligence in Britain. The report details sophisticated online disinformation campaigns originating from the island.",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdldIbjRXY29RbkZtZ0xBS3hSdG4tUW52bnpQY3pXX1RZZkFHV0ItN1RqMXZTczZSRWxHRGF0b0dBN3FXTzN3Q1hhREdVSEhKOTZGM3lVb3g1VUFRUjlOV0RsMTU4dFphRWNpclJuSVQzWTN5TXJkWlVKQ1AxTzVLZnJNN1Rua3RyQm0wTzdpeENleWU4RHhLeEFfcGw0anB2VlNB?oc=5",
+        "tags": [
+          "AI",
+          "disinformation",
+          "Sri Lanka",
+          "Britain",
+          "online hate"
+        ],
+        "why_it_matters": "This story raises concerns about the potential for Sri Lanka to be a source of harmful online content, which could negatively impact its international reputation and diplomatic relations."
+      },
+      {
+        "headline": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
+        "source": "Google News - Sri Lanka",
+        "summary": "The Sri Lankan navy has acknowledged the island's increasing role as a transit point for narcotics within the Indian Ocean. This confirmation highlights the escalating challenges in combating regional drug trafficking networks.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3FQN1FTel9pdVo4R0NSSU1sa1ZveVEwczBJTDJDVE96cjhobHRLZ2JzRkRPb2lRWUxaeUg4SFNEdDcyblU0S0VNVDBGSXJGXzNfY0F5RWpqRDBvc2VFLTlhMXg3THRBTWNpNGVDenRnc1pXUGJrbE9HNlpCd0c3TDRHVlc0R1Y0eWRieldjYWxlc0t1Y2dlcmJwM3NKY01oaWoyLTZDVE1mbXVDeWZYUw?oc=5",
+        "tags": [
+          "drug trafficking",
+          "Sri Lanka Navy",
+          "Indian Ocean",
+          "narcotics",
+          "regional security"
+        ],
+        "why_it_matters": "The island's involvement in drug trafficking routes poses security risks and could lead to international scrutiny, potentially impacting foreign investment and trade relationships."
       }
     ]
   }

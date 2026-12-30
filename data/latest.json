@@ -1,189 +1,183 @@
 {
-  "date": "2026-12-30",
-  "edition": "evening",
-  "generated_at": "2026-12-30T08:28:13.636091+00:00",
+  "date": "2026-12-31",
+  "edition": "morning",
+  "generated_at": "2026-12-30T23:42:36.755537+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Customs bust attempt to smuggle 8.5Mn cigarettes, Rs. 833Mn tax loss averted",
-        "source": "Daily Mirror",
-        "summary": "Sri Lanka Customs has foiled an attempt to smuggle 8.5 million cigarettes into the country. This action prevents a significant potential loss of Rs. 833 million in government tax revenue."
+        "headline": "Gunfire again in Dehiwala: Second shooting in 3 days",
+        "source": "NEWSWIRE",
+        "summary": "Two individuals on a motorcycle have opened fire at a residence on Waidya Road in Dehiwala. This is the second shooting incident in the area within three days."
       },
       {
-        "headline": "Gas supply crisis to be resolved from January 1: Minister",
+        "headline": "Kaduwela Mayor Ranjan Jayalal resigns",
         "source": "Daily Mirror",
-        "summary": "The ongoing gas supply crisis is expected to be fully resolved by January 1, according to Minister Wasantha Samarasinghe. The shortages were attributed to disruptions in the procurement process."
+        "summary": "Kaduwela Mayor Ranjan Jayalal has submitted his resignation from his post. The reasons for his resignation have not yet been disclosed."
       },
       {
-        "headline": "CID urged to probe alleged hacking of Health Ministry data",
-        "source": "Daily Mirror",
-        "summary": "A complaint has been lodged with the Criminal Investigation Department (CID) seeking an inquiry into alleged theft of nearly 15,000 records from the Ministry of Health's data system. A consultant physician initiated the complaint."
+        "headline": "Sri Lankan Government MPs join protest against US attack on Cuba",
+        "source": "NEWSWIRE",
+        "summary": "Two Sri Lankan Government MPs, holding deputy ministerial portfolios, participated in a protest in Colombo condemning the US attack on Cuba. They expressed solidarity with the Cuban people."
       }
     ],
     "local": [
       {
-        "headline": "EHang wins historic drone flight approval",
+        "headline": "Second shooting incident in Dehiwala within three days",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka has become the first country in South Asia to authorize passenger-carrying drone operations. Chinese company EHang has received an Air Operator Certificate (AOC) from the Civil Aviation Authority of Sri Lanka (CAASL) for these services.",
-        "link": "https://www.dailymirror.lk/breaking-news/EHang-wins-historic-drone-flight-approval/108-358311",
+        "summary": "A house on Waidya Road in Dehiwala was targeted by gunfire on the night of December 30th. Fortunately, no injuries were reported in the incident, police confirmed.",
+        "link": "https://www.dailymirror.lk/breaking-news/Shooting-targets-house-in-Dehiwala/108-358371",
         "language": "en",
         "tags": [
-          "drone technology",
+          "crime",
+          "shooting",
+          "Dehiwala"
+        ],
+        "why_it_matters": "Increased crime in residential areas can impact the safety and security of all residents."
+      },
+      {
+        "headline": "Driver and getaway car seized over fatal shooting in Galle",
+        "source": "Daily Mirror",
+        "summary": "Police Special Task Force officers arrested the driver of a car suspected in the fatal shooting of a woman in Ambalanwatta, Galle. The vehicle was also seized during a roadblock operation.",
+        "link": "https://www.dailymirror.lk/breaking-news/Driver-and-suspected-getaway-car-seized-over-Galle-shooting/108-358369",
+        "language": "en",
+        "tags": [
+          "crime",
+          "shooting",
+          "Galle"
+        ],
+        "why_it_matters": "Law enforcement actions to apprehend those involved in violent crimes directly contribute to public safety."
+      },
+      {
+        "headline": "Air Vice Marshal Sumanaweera promoted and appointed Air Force Chief",
+        "source": "Daily Mirror",
+        "summary": "President Anura Kumara Dissanayake has appointed Air Vice Marshal L. H. Sumanaweera as the 21st Commander of the Sri Lanka Air Force. He has been promoted to the rank of Air Marshal.",
+        "link": "https://www.dailymirror.lk/breaking-news/Air-Vice-Marshal-Sumanaweera-promoted--appointed-Air-Force-Chief/108-358347",
+        "language": "en",
+        "tags": [
+          "governance",
+          "military",
+          "appointments"
+        ],
+        "why_it_matters": "Changes in military leadership can affect national security and defense strategies."
+      },
+      {
+        "headline": "Capital Airlines to resume direct flights between Beijing and Colombo",
+        "source": "Daily Mirror",
+        "summary": "Capital Airlines will reinstate direct flight services between Beijing Daxing International Airport and Colombo starting January 16, 2027. This move restores a vital air link between Sri Lanka and China.",
+        "link": "https://www.dailymirror.lk/breaking-news/Capital-Airlines-to-resume-direct-flights-between-Beijing-and-Colombo/108-358272",
+        "language": "en",
+        "tags": [
+          "economy",
           "aviation",
-          "regulation",
-          "innovation"
+          "tourism"
         ],
-        "why_it_matters": "This development signifies potential advancements in local transportation and logistics, possibly impacting future delivery services and personal travel options."
+        "why_it_matters": "Increased flight connectivity can boost tourism, trade, and cultural exchange between Sri Lanka and China."
       },
       {
-        "headline": "Customs bust attempt to smuggle 8.5Mn cigarettes, Rs. 833Mn tax loss averted",
+        "headline": "SriLankan Airlines investigates strike-related flight delays",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka Customs has foiled an attempt to smuggle 8.5 million cigarettes into the country. This action prevents a significant potential loss of Rs. 833 million in government tax revenue.",
-        "link": "https://www.dailymirror.lk/breaking-news/Customs-bust-attempt-to-smuggle-8-5Mn-cigarettes--Rs--833Mn-tax-loss-averted/108-358307",
+        "summary": "SriLankan Airlines is investigating additional expenses incurred due to three flights experiencing delays during a cabin crew strike. Minister Anura Karunathilaka stated the airline is assessing the financial impact.",
+        "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-probes-strike-hit-flight-delays/108-358241",
         "language": "en",
         "tags": [
-          "customs",
-          "smuggling",
-          "tax evasion",
-          "revenue protection"
+          "economy",
+          "transport",
+          "strikes"
         ],
-        "why_it_matters": "Successful prevention of smuggling helps maintain fair competition for legitimate businesses and ensures government revenue, which can be allocated to public services."
+        "why_it_matters": "Flight delays and operational issues at the national carrier can affect traveler plans and the country's reputation."
       },
       {
-        "headline": "Gas supply crisis to be resolved from January 1: Minister",
-        "source": "Daily Mirror",
-        "summary": "The ongoing gas supply crisis is expected to be fully resolved by January 1, according to Minister Wasantha Samarasinghe. The shortages were attributed to disruptions in the procurement process.",
-        "link": "https://www.dailymirror.lk/breaking-news/Gas-supply-crisis-to-be-resolved-from-January-1:-Minister/108-358294",
-        "language": "en",
-        "tags": [
-          "gas supply",
-          "consumer goods",
-          "government assurance",
-          "economic stability"
-        ],
-        "why_it_matters": "The resolution of the gas shortage will directly alleviate household and business burdens, ensuring access to essential cooking fuel."
-      },
-      {
-        "headline": "From banks to hospitals: Senior researcher warns Govt of major cyberattack risk in Sri Lanka",
+        "headline": "Drug crackdown is a national responsibility, not just a police duty: President",
         "source": "NEWSWIRE",
-        "summary": "Senior researcher Dr. Sanjana Hattotuwa has alerted President Anura Kumara Dissanayake and Prime Minister Harini Amarasuriya to the significant risk of major cyberattacks targeting critical sectors in Sri Lanka. The warning encompasses institutions such as banks and hospitals.",
-        "link": "https://www.newswire.lk/2026/12/30/from-banks-to-hospitals-senior-researcher-warns-govt-of-major-cyberattack-risk-in-sri-lanka/",
+        "summary": "President stated that freeing Sri Lanka from narcotics is an inescapable social responsibility for all citizens, not solely a police duty. He emphasized a collective approach to combatting the drug menace.",
+        "link": "https://www.newswire.lk/2026/12/30/drug-crackdown-is-a-national-responsibility-not-just-a-police-duty-president/",
         "language": "en",
         "tags": [
-          "cybersecurity",
-          "data protection",
-          "government warning",
-          "critical infrastructure"
+          "crime",
+          "governance",
+          "public services"
         ],
-        "why_it_matters": "This warning highlights the vulnerability of essential services like banking and healthcare to cyber threats, emphasizing the need for robust digital security measures that protect personal data and service continuity."
-      },
-      {
-        "headline": "Navy seizes Indian fishing trawler, apprehends 10 fishermen off Jaffna",
-        "source": "NEWSWIRE",
-        "summary": "The Sri Lanka Navy has seized an Indian fishing trawler and apprehended 10 Indian fishermen. The individuals were apprehended for allegedly engaging in illegal fishing activities off the coast of Jaffna.",
-        "link": "https://www.newswire.lk/2026/12/30/navy-seizes-indian-fishing-trawler-apprehends-10-fishermen-off-jaffna/",
-        "language": "en",
-        "tags": [
-          "maritime security",
-          "fisheries dispute",
-          "navy operation",
-          "border control"
-        ],
-        "why_it_matters": "Such incidents can affect bilateral relations and highlight the importance of clear maritime boundaries and fishing rights for local fishermen."
-      },
-      {
-        "headline": "CID urged to probe alleged hacking of Health Ministry data",
-        "source": "Daily Mirror",
-        "summary": "A complaint has been lodged with the Criminal Investigation Department (CID) seeking an inquiry into alleged theft of nearly 15,000 records from the Ministry of Health's data system. A consultant physician initiated the complaint.",
-        "link": "https://www.dailymirror.lk/breaking-news/CID-urged-to-probe-alleged-hacking-of-Health-Ministry-data/108-358188",
-        "language": "en",
-        "tags": [
-          "data breach",
-          "health ministry",
-          "cybercrime",
-          "investigation"
-        ],
-        "why_it_matters": "This potential data breach raises concerns about the privacy and security of citizens' health information, necessitating strong data protection measures."
+        "why_it_matters": "A comprehensive national strategy against drugs can lead to improved public health and safety."
       }
     ],
     "international": [
       {
-        "headline": "Inside the Sri Lankan ‘academy’ running Britain’s AI hate machine",
-        "source": "The Times",
-        "summary": "An 'academy' based in Sri Lanka is reportedly orchestrating a significant portion of online hate speech campaigns targeting Britain. The operation allegedly utilizes AI to generate and spread divisive content.",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdldIbjRXY29RbkZtZ0xBS3hSdG4tUW52bnpQY3BXX1RZZkFHV0ItN1RqMXZTczZSRWxHRGF0b0dBN3FXTzN3Q1hhREdVSEhKOTZGM3lVb3g1VUFRUjlOV0RsMTU4dFphRWNpclJuSVQzWTN5TXJkWlVKQ1AxTzVLZnJNN1Rua3RyQm0wTzdpeENleWU4RHhLeEFfcGw0anB2VlNB?oc=5",
+        "headline": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences",
+        "source": "Daily Mirror",
+        "summary": "A Sri Lankan academy is reportedly training thousands of individuals to generate AI-driven videos intended to spread hate and misinformation towards British and American audiences. These videos are increasingly appearing on social media platforms.",
+        "link": "https://www.dailymirror.lk/international/Thousands-in-Sri-Lanka-trained-to-create-AI-videos-targeting-British--US-audiences:-Report/107-358368",
+        "language": "en",
         "tags": [
-          "disinformation",
+          "international",
           "AI",
-          "online hate speech",
-          "international relations"
+          "misinformation"
         ],
-        "why_it_matters": "This report highlights the complex global nature of online disinformation, suggesting that individuals and entities connected to Sri Lanka may be involved in activities impacting international discourse and potentially influencing public opinion abroad."
+        "why_it_matters": "Sri Lanka's involvement in generating AI-driven misinformation campaigns can have diplomatic repercussions and impact international perceptions of the country."
       },
       {
-        "headline": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub",
-        "source": "Nikkei Asia",
-        "summary": "The Sri Lankan navy has confirmed that the island nation is increasingly becoming a significant hub for drug trafficking in the Indian Ocean. This development underscores growing concerns about regional security and transnational crime.",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3FQN1FTel9pdVo4R0NSSU1sa1ZveVEwczBJTDJDVE96cjhobHRLZ2JzRkRPb2lRWUxaeUg4SFNEdDcyblU0S0VNVDBGSXJGXzNfY0F5RWpqRDBvc2VFLTlhMXg3THRBTWNpNGVDenRnc1pXUGJrbE9HNlpCd0c3TDRHVlc0R1Y0eWRieldjYWxlc0t1Y2dlcmJwM3NKY01oaWoyLTZDVE1mbXVDeWZYUw?oc=5",
-        "tags": [
-          "drug trafficking",
-          "maritime security",
-          "organized crime",
-          "Indian Ocean"
-        ],
-        "why_it_matters": "The confirmation of Sri Lanka as a drug hub has implications for regional stability and international law enforcement efforts, potentially affecting trade routes and safety within the Indian Ocean."
-      },
-      {
-        "headline": "Trump vows ’free Cuba’ as he defends attack",
-        "source": "Daily Mirror",
-        "summary": "US President Donald Trump defended his administration's actions in Cuba, vowing to eliminate communism from the region. He made these remarks at a gathering with supportive Caribbean and Latin American allies.",
-        "link": "https://www.dailymirror.lk/breaking-news/Trump-vows-’free-Cuba’-as-he-defends-attack/108-358309",
-        "tags": [
-          "international relations",
-          "US foreign policy",
-          "Cuba",
-          "geopolitics"
-        ],
-        "why_it_matters": "While focused on US-Cuba relations, shifts in US foreign policy and geopolitical strategies can indirectly influence regional stability and international economic dynamics, which may eventually impact Sri Lanka's trade and diplomatic engagements."
-      },
-      {
-        "headline": "Cristiano Ronaldo makes plea for world peace: ‘Stop the wars’",
+        "headline": "US President Trump says Rubio holding talks with Cuban leaders",
         "source": "The Island",
-        "summary": "Following recent US military strikes, football superstar Cristiano Ronaldo has publicly appealed for an end to global conflicts. He urged world leaders to cease hostilities.",
-        "link": "http://island.lk/cristiano-ronaldo-makes-plea-for-world-peace-stop-the-wars/",
+        "summary": "US President Donald Trump stated that Secretary of State Marco Rubio has been dispatched to Cuba to deliver terms and is in constant communication with Cuban leaders. Cuba's UN envoy has refuted these claims, stating no talks have occurred since recent attacks.",
+        "link": "http://island.lk/trump-says-rubio-holding-talks-with-cuban-leaders/",
+        "language": "en",
         "tags": [
-          "world peace",
-          "advocacy",
-          "celebrity influence",
-          "conflict resolution"
-        ],
-        "why_it_matters": "Public calls for peace from influential global figures, though not directly impacting Sri Lanka, contribute to a broader international dialogue on conflict resolution and humanitarian concerns."
-      },
-      {
-        "headline": "Iran warns Seoul over expanding naval operations near Strait of Hormuz",
-        "source": "The Island",
-        "summary": "Iran has issued a warning to South Korea regarding its expanded naval operations near the Strait of Hormuz. Tehran stated that Seoul would be held responsible for any consequences arising from this move, which follows US pressure.",
-        "link": "http://island.lk/iran-warns-seoul-over-expanding-naval-operations-near-strait-of-hormuz/",
-        "tags": [
+          "international",
           "geopolitics",
-          "maritime security",
-          "Strait of Hormuz",
-          "international tensions"
+          "Cuba"
         ],
-        "why_it_matters": "Escalating tensions in strategic waterways like the Strait of Hormuz can disrupt global oil supply routes, potentially impacting fuel prices worldwide, including for Sri Lanka."
+        "why_it_matters": "Escalating tensions between the US and Cuba can lead to global instability which may affect international trade and travel routes."
       },
       {
-        "headline": "Eleven-year-old becomes Mongolia’s top Buddhist leader",
-        "source": "Daily Mirror",
-        "summary": "An 11-year-old American-born boy has been appointed as Mongolia's highest-ranking Buddhist leader. The ceremony took place at a monastery in the capital, Ulaanbaatar.",
-        "link": "https://www.dailymirror.lk/international/Eleven-year-old-becomes-Mongolia’s-top-Buddhist-leader/107-358297",
+        "headline": "Sri Lankan Government MPs join protest against US attack on Cuba",
+        "source": "NEWSWIRE",
+        "summary": "Two Sri Lankan Government MPs, holding deputy ministerial portfolios, joined a protest in Colombo condemning the US attack on Cuba. The demonstration voiced solidarity with the Cuban people against perceived US aggression.",
+        "link": "https://www.newswire.lk/2026/12/30/sri-lankan-government-mps-join-protest-against-us-attack-on-cuba/",
+        "language": "en",
         "tags": [
-          "religion",
-          "Buddhism",
-          "Mongolia",
-          "cultural appointment"
+          "international",
+          "diplomacy",
+          "Cuba"
         ],
-        "why_it_matters": "This cultural and religious development in Mongolia, while distant, reflects the global reach and diverse traditions within Buddhism, a religion significant to Sri Lanka's cultural heritage."
+        "why_it_matters": "Sri Lanka's official participation in protests against US actions can influence diplomatic relations and trade partnerships."
+      },
+      {
+        "headline": "Navy seizes Indian fishing trawler with 10 fishermen for illegal fishing in Sri Lankan waters",
+        "source": "The Island",
+        "summary": "The Sri Lanka Navy apprehended an Indian fishing trawler along with 10 fishermen for illegal fishing activities within Sri Lankan territorial waters off Vettalakerni, Jaffna. The trawler had crossed the International Maritime Boundary Line.",
+        "link": "http://island.lk/navy-seizes-indian-fishing-trawler-with-10-fishermen-for-illegal-fishing-in-sri-lankan-waters/",
+        "language": "en",
+        "tags": [
+          "international",
+          "maritime",
+          "fisheries"
+        ],
+        "why_it_matters": "Maritime incidents involving foreign vessels can impact bilateral relations and the livelihoods of local fishermen."
+      },
+      {
+        "headline": "The AI Brief: 2026, the year AI was everything at once",
+        "source": "Daily Mirror",
+        "summary": "This report recaps the significant impact of Artificial Intelligence in 2026, noting its rapid advancements and challenges, from breakthroughs in mathematics to the widespread use of chatbots. It also considers the implications of AI for Sri Lanka.",
+        "link": "https://www.dailymirror.lk/breaking-news/The-AI-Brief:-2026--the-year-AI-was-everything-at-once/108-358370",
+        "language": "en",
+        "tags": [
+          "international",
+          "AI",
+          "technology"
+        ],
+        "why_it_matters": "Global advancements in AI can influence job markets, economic development, and the need for digital skills training in Sri Lanka."
+      },
+      {
+        "headline": "Sea turtle tagged off India swims over 4,300 miles on a journey toward Sri Lanka and back",
+        "source": "Yahoo",
+        "summary": "A sea turtle, initially tagged off the coast of India, has completed an extensive migration of over 4,300 miles. Its journey included a significant route towards Sri Lanka before returning.",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbFo0N1JUVUVaZTYwRkdvdUVtNnZWOHpIb1dJeWF1U2FTQnhyNWo2SWlpQUZSYzR1S0l6Q3RvVm42WkdKb2JiVHFvbElDOFgxV3docllZdTJ6WnB4aV8xU2YtUzA0MnlaU0NjaFBTdXhRam9QVFZRVXNwLVllN2t5XzRQOHpVS2lkVm5va2NHWQ?oc=5",
+        "language": "en",
+        "tags": [
+          "international",
+          "environment",
+          "wildlife"
+        ],
+        "why_it_matters": "Understanding marine wildlife migration patterns is crucial for international conservation efforts that benefit Sri Lanka's coastal ecosystems."
       }
     ]
   }

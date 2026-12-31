@@ -1,0 +1,191 @@
+{
+  "date": "2026-12-31",
+  "edition": "evening",
+  "generated_at": "2026-12-31T08:30:43.227727+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is facing a severe drinking water crisis and associated public health risks due to El Niño-driven droughts expected early next year. Experts are urging for immediate contingency plans to mitigate the potential impact on the population."
+      },
+      {
+        "headline": "Over 10,000 fall victim to online financial scams in Sri Lanka",
+        "source": "Newswire",
+        "summary": "A significant number of Sri Lankans, over 10,000 individuals, have fallen victim to online financial scams. The increasing prevalence of these scams highlights a growing cybersecurity challenge for the nation and its citizens."
+      },
+      {
+        "headline": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report",
+        "source": "Daily Mirror",
+        "summary": "A Sri Lankan academy is reportedly training individuals to produce AI-generated videos intended to spread misinformation and hate speech among British and American audiences. This raises concerns about the nation's role in international disinformation campaigns."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is facing a severe drinking water crisis and associated public health risks due to El Niño-driven droughts expected early next year. Experts are urging for immediate contingency plans to mitigate the potential impact on the population.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-braces-for-‘worst-case’-water-crisis-ahead-of-prolonged-drought/108-358391",
+        "language": "en",
+        "tags": [
+          "water crisis",
+          "drought",
+          "El Niño",
+          "public health",
+          "contingency planning"
+        ],
+        "why_it_matters": "This drought situation could lead to water rationing and increased health risks for Sri Lankans, impacting daily life and potentially causing shortages of essential goods dependent on water."
+      },
+      {
+        "headline": "Over 10,000 fall victim to online financial scams in Sri Lanka",
+        "source": "Newswire",
+        "summary": "A significant number of Sri Lankans, over 10,000 individuals, have fallen victim to online financial scams. The increasing prevalence of these scams highlights a growing cybersecurity challenge for the nation and its citizens.",
+        "link": "https://www.newswire.lk/2026/12/31/over-10000-fall-victim-to-online-financial-scams-in-sri-lanka/",
+        "language": "en",
+        "tags": [
+          "online scams",
+          "financial fraud",
+          "cybersecurity",
+          "consumer protection"
+        ],
+        "why_it_matters": "This indicates a substantial financial loss for many Sri Lankans and underscores the need for increased awareness and protective measures against digital financial threats."
+      },
+      {
+        "headline": "Fuel prices to remain unchanged in January",
+        "source": "Daily Mirror",
+        "summary": "The Ceylon Petroleum Corporation (CPC) will maintain current fuel prices for January, with no revisions planned. This decision will provide stability for consumers and businesses relying on fuel for transportation and operations.",
+        "link": "https://www.dailymirror.lk/breaking-news/Fuel-prices-to-remain-unchanged-in-January/108-358427",
+        "language": "en",
+        "tags": [
+          "fuel prices",
+          "CPC",
+          "economic stability",
+          "transportation costs"
+        ],
+        "why_it_matters": "Stable fuel prices will help control inflation and transportation costs for Sri Lankans, impacting household budgets and the price of goods and services."
+      },
+      {
+        "headline": "Air Vice Marshal Sumanaweera promoted, appointed Air Force Chief",
+        "source": "Daily Mirror",
+        "summary": "Air Vice Marshal L. H. Sumanaweera has been appointed as the 21st Commander of the Sri Lanka Air Force and promoted to the rank of Air Marshal. This marks a significant leadership transition within the nation's defense forces.",
+        "link": "https://www.dailymirror.lk/breaking-news/Air-Vice-Marshal-Sumanaweera-promoted--appointed-Air-Force-Chief/108-358347",
+        "language": "en",
+        "tags": [
+          "Air Force",
+          "leadership",
+          "defense",
+          "appointments"
+        ],
+        "why_it_matters": "Changes in military leadership can influence national security strategies and operational readiness, indirectly affecting the country's stability and international relations."
+      },
+      {
+        "headline": "Man dies after being assaulted over alleged theft of limes in Anuradhapura",
+        "source": "Daily Mirror",
+        "summary": "A 49-year-old man has died from injuries sustained after an alleged assault over the theft of limes in Anuradhapura. The incident highlights vigilantism and potential law and order issues in rural areas.",
+        "link": "https://www.dailymirror.lk/breaking-news/Man-dies-after-being-assaulted-over-alleged-theft-of-limes-in-Anuradhapura/108-358397",
+        "language": "en",
+        "tags": [
+          "crime",
+          "assault",
+          "vigilantism",
+          "law and order"
+        ],
+        "why_it_matters": "This incident reflects potential breakdowns in law enforcement and community safety, highlighting the importance of established legal processes over violent retribution."
+      },
+      {
+        "headline": "Ratama Ekata: Over 19,000 kg of narcotics seized, 353,040 suspects arrested",
+        "source": "Newswire",
+        "summary": "The 'Ratama Ekata' national operation has resulted in the seizure of over 19,000 kilograms of narcotics and the arrest of 353,040 suspects. This extensive drug bust signifies a major effort to combat illicit substance trade within the country.",
+        "link": "https://www.newswire.lk/2026/12/31/ratama-ekata-over-19000-kg-of-narcotics-seized-353040-suspects-arrested/",
+        "language": "en",
+        "tags": [
+          "narcotics",
+          "drug trafficking",
+          "law enforcement",
+          "crime prevention"
+        ],
+        "why_it_matters": "A reduction in narcotics availability can lead to improved public health and reduced crime rates, benefiting all Sri Lankan communities."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report",
+        "source": "Daily Mirror",
+        "summary": "A Sri Lankan academy is reportedly training individuals to produce AI-generated videos intended to spread misinformation and hate speech among British and American audiences. This raises concerns about the nation's role in international disinformation campaigns.",
+        "link": "https://www.dailymirror.lk/international/Thousands-in-Sri-Lanka-trained-to-create-AI-videos-targeting-British--US-audiences:-Report/107-358368",
+        "tags": [
+          "AI",
+          "disinformation",
+          "international relations",
+          "propaganda"
+        ],
+        "why_it_matters": "This report could impact Sri Lanka's international reputation and its relationships with Western countries, potentially affecting trade, tourism, and diplomatic ties."
+      },
+      {
+        "headline": "Sri Lanka clears pilotless air taxis, regulator’s chairman buys first ticket",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lanka has approved pilotless air taxis, with the regulator's chairman purchasing the first ticket. This signifies the country's advancement in adopting new aviation technologies.",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkt3cElOcnhQZmx4YTZQUWFES2doYW9QTVozWnJXc0FlaWprRF9oaVhJX0NDdUg1Ylp4enVyVDN0ZTctZmxnRHFQSWFXLW45SDl5NnVib0Zsbk11NU1MR3dDeEFWQ215b3hId1ltMFZwZ29ZRGNLc2U4LWVvZ0E2bG0tQzdZM3l3TlRLNE5yUTFRUkHSAZgBQVVfeXFMTUx3SzkteGdzaC1VUjR4Ylo0b1JaamZ5SG1iWGhmM3hUQlg1Yk8wS0tia01CZGpINXVMN0tvNFMzTEpNSHdCNFJIWC03NzZmT1lBZTNGVGl0blg2UXNHU3dFUTJzYm5WdmdLN0RLaDJrUnhjZk85aUZyRVJSMUt2aXY1SGZPMmZfY0FrLXJtZ2c4NFA4VXpHc0s?oc=5",
+        "tags": [
+          "air taxis",
+          "aviation",
+          "technology",
+          "innovation"
+        ],
+        "why_it_matters": "The adoption of air taxis could signal future advancements in transportation infrastructure and connectivity for Sri Lanka, potentially attracting investment and modernizing travel."
+      },
+      {
+        "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "source": "The Island",
+        "summary": "Snap Inc., the parent company of Snapchat, has agreed to a settlement of up to $500 million in the US concerning allegations that its platform was designed to be addictive for young users. This settlement addresses concerns about the mental health and online exploitation risks faced by children on the platform.",
+        "link": "http://island.lk/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
+        "tags": [
+          "social media",
+          "child safety",
+          "mental health",
+          "US settlement"
+        ],
+        "why_it_matters": "This settlement highlights global concerns about the impact of social media on youth, which can influence regulatory approaches and online safety awareness for Sri Lankan parents and children."
+      },
+      {
+        "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
+        "source": "The Island",
+        "summary": "Australian retail giant Woolworths has reported a loss of A$1 billion ($647 million) due to a cyber-attack that disrupted its online operations. The breach affected the data of 14 million customers.",
+        "link": "http://island.lk/australian-supermarket-giant-woolworths-says-cyber-attack-cost-it-647m/",
+        "tags": [
+          "cyber-attack",
+          "data breach",
+          "retail industry",
+          "financial loss"
+        ],
+        "why_it_matters": "This incident serves as a stark reminder of the global threat of cyber-attacks and their significant financial implications, underscoring the need for robust cybersecurity measures for Sri Lankan businesses."
+      },
+      {
+        "headline": "This tiny Asian country is set to be the first to fly tourists in air taxis",
+        "source": "Google News - Sri Lanka",
+        "summary": "A small Asian nation is poised to become the first country to offer tourist flights using air taxis. This pioneering move could set a precedent for future urban air mobility services globally.",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw?oc=5",
+        "tags": [
+          "air taxis",
+          "tourism",
+          "Asia",
+          "innovation"
+        ],
+        "why_it_matters": "The success of this initiative in a neighboring region could inspire similar developments in Sri Lanka, potentially boosting tourism and technological advancement in the country."
+      },
+      {
+        "headline": "US Attorney General investigating major tech firms over potential antitrust violations",
+        "source": "Reuters",
+        "summary": "The U.S. Department of Justice is reportedly intensifying its antitrust investigations into several major technology companies. This probe focuses on potential monopolistic practices that could stifle competition.",
+        "link": "https://www.reuters.com/legal/us-justice-dept-widening-antitrust-investigation-into-tech-firms-bloomberg-2026-12-29/",
+        "tags": [
+          "antitrust",
+          "tech companies",
+          "competition law",
+          "US investigation"
+        ],
+        "why_it_matters": "Global antitrust actions against major tech firms can influence the digital services and platforms available to Sri Lankans, potentially affecting prices, innovation, and access to information."
+      }
+    ]
+  }
+}

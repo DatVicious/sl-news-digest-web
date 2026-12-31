@@ -1,0 +1,202 @@
+{
+  "date": "2027-01-01",
+  "edition": "morning",
+  "generated_at": "2026-12-31T20:04:52.930957+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is facing a severe drinking water crisis due to anticipated El Niño-driven droughts. Experts are urging the government to implement urgent contingency plans to mitigate the risks to public health and water supply."
+      },
+      {
+        "headline": "Over 200 Chinese nationals arrested in Sri Lanka: US women targeted in sex blackmail scheme",
+        "source": "Newswire",
+        "summary": "An international cybercrime operation has been busted in Sri Lanka with the arrest of over 200 Chinese nationals. Investigations revealed a scheme that targeted US women for sex blackmail."
+      },
+      {
+        "headline": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "Tamil Nadu Chief Minister C. Joseph Vijay has formally requested the release of 26 Indian fishermen detained by the Sri Lankan Navy. The fishermen and their boats were arrested for alleged illegal fishing."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka is facing a severe drinking water crisis due to anticipated El Niño-driven droughts. Experts are urging the government to implement urgent contingency plans to mitigate the risks to public health and water supply.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-braces-for-‘worst-case’-water-crisis-ahead-of-prolonged-drought/108-358391",
+        "language": "en",
+        "tags": [
+          "water crisis",
+          "drought",
+          "El Niño",
+          "public health",
+          "contingency planning"
+        ],
+        "why_it_matters": "This crisis directly impacts residents through potential shortages of drinking water and increased public health risks."
+      },
+      {
+        "headline": "Over 200 Chinese nationals arrested in Sri Lanka: US women targeted in sex blackmail scheme",
+        "source": "Newswire",
+        "summary": "An international cybercrime operation has been busted in Sri Lanka with the arrest of over 200 Chinese nationals. Investigations revealed a scheme that targeted US women for sex blackmail.",
+        "link": "https://www.newswire.lk/2027/01/01/sri-lanka-china-joint-cybercrime-raid-fresh-details-emerge-on-arrests-of-213-chinese-nationals/",
+        "language": "en",
+        "tags": [
+          "cybercrime",
+          "arrests",
+          "Chinese nationals",
+          "sex blackmail",
+          "CID"
+        ],
+        "why_it_matters": "This highlights the country's role in combating international criminal networks, which could involve protection of citizens online and offline."
+      },
+      {
+        "headline": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
+        "source": "Daily Mirror",
+        "summary": "Tamil Nadu Chief Minister C. Joseph Vijay has formally requested the release of 26 Indian fishermen detained by the Sri Lankan Navy. The fishermen and their boats were arrested for alleged illegal fishing.",
+        "link": "https://www.dailymirror.lk/breaking-news/CM-Vijay-writes-to-S-Jaishankar-seeking-release-of-26-fishermen-held-by-Sri-Lanka/108-358448",
+        "language": "en",
+        "tags": [
+          "fishermen",
+          "detention",
+          "S Jaishankar",
+          "Tamil Nadu",
+          "maritime dispute"
+        ],
+        "why_it_matters": "This issue directly affects the livelihoods of fishermen in both Sri Lanka and India and impacts bilateral relations."
+      },
+      {
+        "headline": "10% additional charge imposed on vehicle excise duties from January 1",
+        "source": "Daily Mirror",
+        "summary": "A 10 per cent additional charge will be imposed on vehicle excise duties for several categories of vehicles from January 1, 2027. This is part of a revised tariff structure implemented by the Finance Ministry.",
+        "link": "https://www.dailymirror.lk/breaking-news/10%-additional-charge-imposed-on-vehicle-excise-duties-from-January-1/108-358442",
+        "language": "en",
+        "tags": [
+          "vehicle tax",
+          "excise duty",
+          "import duties",
+          "government finance",
+          "tariff revision"
+        ],
+        "why_it_matters": "This tax increase will directly affect the cost of purchasing and potentially owning vehicles for Sri Lankan consumers."
+      },
+      {
+        "headline": "Sri Lanka rupee closes weaker at 334.15/35 to US dollar spot, bond yields steady",
+        "source": "Economy Next",
+        "summary": "The Sri Lankan Rupee has closed weaker against the US Dollar at 334.15/35 in spot trading. Meanwhile, bond yields remained steady.",
+        "link": "https://economynext.com/sri-lanka-rupee-closes-weaker-at-334-15-35-to-us-dollar-spot-bond-yields-steady-294286/",
+        "language": "en",
+        "tags": [
+          "currency",
+          "rupee",
+          "US dollar",
+          "bond yields",
+          "forex"
+        ],
+        "why_it_matters": "A weaker rupee increases the cost of imports and can impact the prices of goods and services for Sri Lankan residents."
+      },
+      {
+        "headline": "Navy seize two Indian fishing trawlers with 16 Indian fishermen for illegal fishing in Sri Lankan waters off Delft Island",
+        "source": "The Island",
+        "summary": "The Sri Lanka Navy has apprehended two Indian fishing trawlers and 16 fishermen for engaging in illegal fishing activities in Sri Lankan territorial waters near Delft Island. The incident occurred during a naval patrol.",
+        "link": "http://island.lk/navy-seizes-02-indian-fishing-trawlers-with-16-indian-fishermen-for-illegal-fishing-in-sri-lankan-waters-off-delft-island/",
+        "language": "en",
+        "tags": [
+          "navy",
+          "illegal fishing",
+          "Indian fishermen",
+          "maritime security",
+          "Delft Island"
+        ],
+        "why_it_matters": "This incident highlights ongoing tensions related to maritime boundaries and fishing rights, affecting the livelihoods of fishermen in the region."
+      }
+    ],
+    "international": [
+      {
+        "headline": "EHang granted air operator certificate for passenger flights in Sri Lanka (EH)",
+        "source": "Seeking Alpha",
+        "summary": "EHang, a Chinese autonomous aerial vehicle company, has received an air operator certificate for passenger flights in Sri Lanka. This makes Sri Lanka potentially the first country to operate such services.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW02b000MXhQbFpxbUlOVXlHWUZjUEl2TGRvS1hYa1RyS2VqNDJHMUZaa2FseDBTdVdNb1gzcmdVdndoRVJIX3N6SURZRjB6YkFKVUdhemp6anpScW9ZeFg4c1hEX0hzd3FpRkhVd1ZxQkNXYkdKUm84c0VnRkpRSllXZW1vOGc4azduQnY2Ull3MFZKZ3EwY1h5T1NYNmNNaXlaTmlJUnh3blBXMHpvYw?oc=5",
+        "tags": [
+          "air taxi",
+          "EHang",
+          "Sri Lanka",
+          "passenger flights",
+          "autonomous vehicles"
+        ],
+        "why_it_matters": "This could introduce new, faster transportation options for tourists and potentially residents, impacting the tourism sector and travel infrastructure."
+      },
+      {
+        "headline": "At least 28 people dead as avalanche hits India-administered Kashmir",
+        "source": "The Island",
+        "summary": "An avalanche has struck a remote village in India-administered Kashmir, resulting in at least 28 confirmed deaths and numerous others trapped. Rescue operations are underway amidst challenging conditions.",
+        "link": "http://island.lk/at-least-28-people-dead-as-avalanche-hits-india-administered-kashmir/",
+        "tags": [
+          "avalanche",
+          "Kashmir",
+          "disaster",
+          "deaths",
+          "rescue operations"
+        ],
+        "why_it_matters": "While a regional disaster, it serves as a reminder of the potential impact of natural disasters on vulnerable populations, relevant to preparedness in Sri Lanka."
+      },
+      {
+        "headline": "Sekhukhune, Wolvaardt and Luus lead South Africa to victory in decider against India",
+        "source": "The Island",
+        "summary": "South Africa secured a victory against India in a crucial T20I series decider, with strong performances from Tumi Sekhukhune, Laura Wolvaardt, and Chloe Tryon. This match concluded the international year for both teams.",
+        "link": "http://island.lk/sekhukhune-wolvaardt-and-luus-lead-south-africa-to-victory-in-decider-against-india/",
+        "tags": [
+          "cricket",
+          "South Africa",
+          "India",
+          "T20I",
+          "sports victory"
+        ],
+        "why_it_matters": "This international cricket result is of interest to Sri Lankan cricket fans and the broader sports community, reflecting global sporting trends."
+      },
+      {
+        "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+        "source": "The Island",
+        "summary": "Snap Inc., the parent company of Snapchat, has agreed to a settlement of up to $500 million in the US to address allegations of designing its platform to be addictive for young users. The settlement follows an investigation into the impact of social media on children.",
+        "link": "http://island.lk/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
+        "tags": [
+          "Snapchat",
+          "child safety",
+          "settlement",
+          "US",
+          "social media"
+        ],
+        "why_it_matters": "This case highlights concerns about the impact of social media on youth mental health, a relevant issue for Sri Lankan parents and educators."
+      },
+      {
+        "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "source": "Daily Mirror",
+        "summary": "A tour bus traveling to Georgia has crashed in eastern Turkey, resulting in at least 23 fatalities and 25 injuries. The vehicle veered off an icy mountainous road and fell a significant distance.",
+        "link": "https://www.dailymirror.lk/international/Tour-bus-crashes-in-Turkey--killing-23-and-injuring-25/107-358452",
+        "tags": [
+          "accident",
+          "Turkey",
+          "bus crash",
+          "fatalities",
+          "tourism safety"
+        ],
+        "why_it_matters": "This tragic event serves as a stark reminder of the potential dangers of travel and the importance of safety measures in transportation, particularly relevant for Sri Lankans travelling abroad."
+      },
+      {
+        "headline": "Five men’s teams confirm qualification for LA28",
+        "source": "Daily Mirror",
+        "summary": "Five men's cricket teams have automatically qualified for the LA28 Olympics, marking cricket's return to the Games after 128 years. The International Cricket Council (ICC) and IOC announced the qualified nations.",
+        "link": "https://www.dailymirror.lk/breaking-news/Five-men’s-teams-confirm-qualification-for-LA28/108-358453",
+        "tags": [
+          "Olympics",
+          "cricket",
+          "LA28",
+          "qualification",
+          "ICC"
+        ],
+        "why_it_matters": "This news is relevant to Sri Lankan sports enthusiasts and indicates a growing international profile for cricket, potentially involving Sri Lankan athletes in the future."
+      }
+    ]
+  }
+}

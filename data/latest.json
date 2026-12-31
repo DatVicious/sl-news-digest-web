@@ -1,30 +1,30 @@
 {
-  "date": "2026-12-31",
-  "edition": "evening",
-  "generated_at": "2026-12-31T08:30:43.227727+00:00",
+  "date": "2027-01-01",
+  "edition": "morning",
+  "generated_at": "2026-12-31T20:04:52.930957+00:00",
   "content": {
     "top_stories": [
       {
         "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka is facing a severe drinking water crisis and associated public health risks due to El Niño-driven droughts expected early next year. Experts are urging for immediate contingency plans to mitigate the potential impact on the population."
+        "summary": "Sri Lanka is facing a severe drinking water crisis due to anticipated El Niño-driven droughts. Experts are urging the government to implement urgent contingency plans to mitigate the risks to public health and water supply."
       },
       {
-        "headline": "Over 10,000 fall victim to online financial scams in Sri Lanka",
+        "headline": "Over 200 Chinese nationals arrested in Sri Lanka: US women targeted in sex blackmail scheme",
         "source": "Newswire",
-        "summary": "A significant number of Sri Lankans, over 10,000 individuals, have fallen victim to online financial scams. The increasing prevalence of these scams highlights a growing cybersecurity challenge for the nation and its citizens."
+        "summary": "An international cybercrime operation has been busted in Sri Lanka with the arrest of over 200 Chinese nationals. Investigations revealed a scheme that targeted US women for sex blackmail."
       },
       {
-        "headline": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report",
+        "headline": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
         "source": "Daily Mirror",
-        "summary": "A Sri Lankan academy is reportedly training individuals to produce AI-generated videos intended to spread misinformation and hate speech among British and American audiences. This raises concerns about the nation's role in international disinformation campaigns."
+        "summary": "Tamil Nadu Chief Minister C. Joseph Vijay has formally requested the release of 26 Indian fishermen detained by the Sri Lankan Navy. The fishermen and their boats were arrested for alleged illegal fishing."
       }
     ],
     "local": [
       {
         "headline": "Sri Lanka braces for ‘worst-case’ water crisis ahead of prolonged drought",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka is facing a severe drinking water crisis and associated public health risks due to El Niño-driven droughts expected early next year. Experts are urging for immediate contingency plans to mitigate the potential impact on the population.",
+        "summary": "Sri Lanka is facing a severe drinking water crisis due to anticipated El Niño-driven droughts. Experts are urging the government to implement urgent contingency plans to mitigate the risks to public health and water supply.",
         "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-braces-for-‘worst-case’-water-crisis-ahead-of-prolonged-drought/108-358391",
         "language": "en",
         "tags": [
@@ -34,157 +34,168 @@
           "public health",
           "contingency planning"
         ],
-        "why_it_matters": "This drought situation could lead to water rationing and increased health risks for Sri Lankans, impacting daily life and potentially causing shortages of essential goods dependent on water."
+        "why_it_matters": "This crisis directly impacts residents through potential shortages of drinking water and increased public health risks."
       },
       {
-        "headline": "Over 10,000 fall victim to online financial scams in Sri Lanka",
+        "headline": "Over 200 Chinese nationals arrested in Sri Lanka: US women targeted in sex blackmail scheme",
         "source": "Newswire",
-        "summary": "A significant number of Sri Lankans, over 10,000 individuals, have fallen victim to online financial scams. The increasing prevalence of these scams highlights a growing cybersecurity challenge for the nation and its citizens.",
-        "link": "https://www.newswire.lk/2026/12/31/over-10000-fall-victim-to-online-financial-scams-in-sri-lanka/",
+        "summary": "An international cybercrime operation has been busted in Sri Lanka with the arrest of over 200 Chinese nationals. Investigations revealed a scheme that targeted US women for sex blackmail.",
+        "link": "https://www.newswire.lk/2027/01/01/sri-lanka-china-joint-cybercrime-raid-fresh-details-emerge-on-arrests-of-213-chinese-nationals/",
         "language": "en",
         "tags": [
-          "online scams",
-          "financial fraud",
-          "cybersecurity",
-          "consumer protection"
+          "cybercrime",
+          "arrests",
+          "Chinese nationals",
+          "sex blackmail",
+          "CID"
         ],
-        "why_it_matters": "This indicates a substantial financial loss for many Sri Lankans and underscores the need for increased awareness and protective measures against digital financial threats."
+        "why_it_matters": "This highlights the country's role in combating international criminal networks, which could involve protection of citizens online and offline."
       },
       {
-        "headline": "Fuel prices to remain unchanged in January",
+        "headline": "CM Vijay writes to S Jaishankar seeking release of 26 fishermen held by Sri Lanka",
         "source": "Daily Mirror",
-        "summary": "The Ceylon Petroleum Corporation (CPC) will maintain current fuel prices for January, with no revisions planned. This decision will provide stability for consumers and businesses relying on fuel for transportation and operations.",
-        "link": "https://www.dailymirror.lk/breaking-news/Fuel-prices-to-remain-unchanged-in-January/108-358427",
+        "summary": "Tamil Nadu Chief Minister C. Joseph Vijay has formally requested the release of 26 Indian fishermen detained by the Sri Lankan Navy. The fishermen and their boats were arrested for alleged illegal fishing.",
+        "link": "https://www.dailymirror.lk/breaking-news/CM-Vijay-writes-to-S-Jaishankar-seeking-release-of-26-fishermen-held-by-Sri-Lanka/108-358448",
         "language": "en",
         "tags": [
-          "fuel prices",
-          "CPC",
-          "economic stability",
-          "transportation costs"
+          "fishermen",
+          "detention",
+          "S Jaishankar",
+          "Tamil Nadu",
+          "maritime dispute"
         ],
-        "why_it_matters": "Stable fuel prices will help control inflation and transportation costs for Sri Lankans, impacting household budgets and the price of goods and services."
+        "why_it_matters": "This issue directly affects the livelihoods of fishermen in both Sri Lanka and India and impacts bilateral relations."
       },
       {
-        "headline": "Air Vice Marshal Sumanaweera promoted, appointed Air Force Chief",
+        "headline": "10% additional charge imposed on vehicle excise duties from January 1",
         "source": "Daily Mirror",
-        "summary": "Air Vice Marshal L. H. Sumanaweera has been appointed as the 21st Commander of the Sri Lanka Air Force and promoted to the rank of Air Marshal. This marks a significant leadership transition within the nation's defense forces.",
-        "link": "https://www.dailymirror.lk/breaking-news/Air-Vice-Marshal-Sumanaweera-promoted--appointed-Air-Force-Chief/108-358347",
+        "summary": "A 10 per cent additional charge will be imposed on vehicle excise duties for several categories of vehicles from January 1, 2027. This is part of a revised tariff structure implemented by the Finance Ministry.",
+        "link": "https://www.dailymirror.lk/breaking-news/10%-additional-charge-imposed-on-vehicle-excise-duties-from-January-1/108-358442",
         "language": "en",
         "tags": [
-          "Air Force",
-          "leadership",
-          "defense",
-          "appointments"
+          "vehicle tax",
+          "excise duty",
+          "import duties",
+          "government finance",
+          "tariff revision"
         ],
-        "why_it_matters": "Changes in military leadership can influence national security strategies and operational readiness, indirectly affecting the country's stability and international relations."
+        "why_it_matters": "This tax increase will directly affect the cost of purchasing and potentially owning vehicles for Sri Lankan consumers."
       },
       {
-        "headline": "Man dies after being assaulted over alleged theft of limes in Anuradhapura",
-        "source": "Daily Mirror",
-        "summary": "A 49-year-old man has died from injuries sustained after an alleged assault over the theft of limes in Anuradhapura. The incident highlights vigilantism and potential law and order issues in rural areas.",
-        "link": "https://www.dailymirror.lk/breaking-news/Man-dies-after-being-assaulted-over-alleged-theft-of-limes-in-Anuradhapura/108-358397",
+        "headline": "Sri Lanka rupee closes weaker at 334.15/35 to US dollar spot, bond yields steady",
+        "source": "Economy Next",
+        "summary": "The Sri Lankan Rupee has closed weaker against the US Dollar at 334.15/35 in spot trading. Meanwhile, bond yields remained steady.",
+        "link": "https://economynext.com/sri-lanka-rupee-closes-weaker-at-334-15-35-to-us-dollar-spot-bond-yields-steady-294286/",
         "language": "en",
         "tags": [
-          "crime",
-          "assault",
-          "vigilantism",
-          "law and order"
+          "currency",
+          "rupee",
+          "US dollar",
+          "bond yields",
+          "forex"
         ],
-        "why_it_matters": "This incident reflects potential breakdowns in law enforcement and community safety, highlighting the importance of established legal processes over violent retribution."
+        "why_it_matters": "A weaker rupee increases the cost of imports and can impact the prices of goods and services for Sri Lankan residents."
       },
       {
-        "headline": "Ratama Ekata: Over 19,000 kg of narcotics seized, 353,040 suspects arrested",
-        "source": "Newswire",
-        "summary": "The 'Ratama Ekata' national operation has resulted in the seizure of over 19,000 kilograms of narcotics and the arrest of 353,040 suspects. This extensive drug bust signifies a major effort to combat illicit substance trade within the country.",
-        "link": "https://www.newswire.lk/2026/12/31/ratama-ekata-over-19000-kg-of-narcotics-seized-353040-suspects-arrested/",
+        "headline": "Navy seize two Indian fishing trawlers with 16 Indian fishermen for illegal fishing in Sri Lankan waters off Delft Island",
+        "source": "The Island",
+        "summary": "The Sri Lanka Navy has apprehended two Indian fishing trawlers and 16 fishermen for engaging in illegal fishing activities in Sri Lankan territorial waters near Delft Island. The incident occurred during a naval patrol.",
+        "link": "http://island.lk/navy-seizes-02-indian-fishing-trawlers-with-16-indian-fishermen-for-illegal-fishing-in-sri-lankan-waters-off-delft-island/",
         "language": "en",
         "tags": [
-          "narcotics",
-          "drug trafficking",
-          "law enforcement",
-          "crime prevention"
+          "navy",
+          "illegal fishing",
+          "Indian fishermen",
+          "maritime security",
+          "Delft Island"
         ],
-        "why_it_matters": "A reduction in narcotics availability can lead to improved public health and reduced crime rates, benefiting all Sri Lankan communities."
+        "why_it_matters": "This incident highlights ongoing tensions related to maritime boundaries and fishing rights, affecting the livelihoods of fishermen in the region."
       }
     ],
     "international": [
       {
-        "headline": "Thousands in Sri Lanka trained to create AI videos targeting British, US audiences: Report",
-        "source": "Daily Mirror",
-        "summary": "A Sri Lankan academy is reportedly training individuals to produce AI-generated videos intended to spread misinformation and hate speech among British and American audiences. This raises concerns about the nation's role in international disinformation campaigns.",
-        "link": "https://www.dailymirror.lk/international/Thousands-in-Sri-Lanka-trained-to-create-AI-videos-targeting-British--US-audiences:-Report/107-358368",
+        "headline": "EHang granted air operator certificate for passenger flights in Sri Lanka (EH)",
+        "source": "Seeking Alpha",
+        "summary": "EHang, a Chinese autonomous aerial vehicle company, has received an air operator certificate for passenger flights in Sri Lanka. This makes Sri Lanka potentially the first country to operate such services.",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOW02b000MXhQbFpxbUlOVXlHWUZjUEl2TGRvS1hYa1RyS2VqNDJHMUZaa2FseDBTdVdNb1gzcmdVdndoRVJIX3N6SURZRjB6YkFKVUdhemp6anpScW9ZeFg4c1hEX0hzd3FpRkhVd1ZxQkNXYkdKUm84c0VnRkpRSllXZW1vOGc4azduQnY2Ull3MFZKZ3EwY1h5T1NYNmNNaXlaTmlJUnh3blBXMHpvYw?oc=5",
         "tags": [
-          "AI",
-          "disinformation",
-          "international relations",
-          "propaganda"
+          "air taxi",
+          "EHang",
+          "Sri Lanka",
+          "passenger flights",
+          "autonomous vehicles"
         ],
-        "why_it_matters": "This report could impact Sri Lanka's international reputation and its relationships with Western countries, potentially affecting trade, tourism, and diplomatic ties."
+        "why_it_matters": "This could introduce new, faster transportation options for tourists and potentially residents, impacting the tourism sector and travel infrastructure."
       },
       {
-        "headline": "Sri Lanka clears pilotless air taxis, regulator’s chairman buys first ticket",
-        "source": "Google News - Sri Lanka",
-        "summary": "Sri Lanka has approved pilotless air taxis, with the regulator's chairman purchasing the first ticket. This signifies the country's advancement in adopting new aviation technologies.",
-        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVkt3cElOcnhQZmx4YTZQUWFES2doYW9QTVozWnJXc0FlaWprRF9oaVhJX0NDdUg1Ylp4enVyVDN0ZTctZmxnRHFQSWFXLW45SDl5NnVib0Zsbk11NU1MR3dDeEFWQ215b3hId1ltMFZwZ29ZRGNLc2U4LWVvZ0E2bG0tQzdZM3l3TlRLNE5yUTFRUkHSAZgBQVVfeXFMTUx3SzkteGdzaC1VUjR4Ylo0b1JaamZ5SG1iWGhmM3hUQlg1Yk8wS0tia01CZGpINXVMN0tvNFMzTEpNSHdCNFJIWC03NzZmT1lBZTNGVGl0blg2UXNHU3dFUTJzYm5WdmdLN0RLaDJrUnhjZk85aUZyRVJSMUt2aXY1SGZPMmZfY0FrLXJtZ2c4NFA4VXpHc0s?oc=5",
+        "headline": "At least 28 people dead as avalanche hits India-administered Kashmir",
+        "source": "The Island",
+        "summary": "An avalanche has struck a remote village in India-administered Kashmir, resulting in at least 28 confirmed deaths and numerous others trapped. Rescue operations are underway amidst challenging conditions.",
+        "link": "http://island.lk/at-least-28-people-dead-as-avalanche-hits-india-administered-kashmir/",
         "tags": [
-          "air taxis",
-          "aviation",
-          "technology",
-          "innovation"
+          "avalanche",
+          "Kashmir",
+          "disaster",
+          "deaths",
+          "rescue operations"
         ],
-        "why_it_matters": "The adoption of air taxis could signal future advancements in transportation infrastructure and connectivity for Sri Lanka, potentially attracting investment and modernizing travel."
+        "why_it_matters": "While a regional disaster, it serves as a reminder of the potential impact of natural disasters on vulnerable populations, relevant to preparedness in Sri Lanka."
+      },
+      {
+        "headline": "Sekhukhune, Wolvaardt and Luus lead South Africa to victory in decider against India",
+        "source": "The Island",
+        "summary": "South Africa secured a victory against India in a crucial T20I series decider, with strong performances from Tumi Sekhukhune, Laura Wolvaardt, and Chloe Tryon. This match concluded the international year for both teams.",
+        "link": "http://island.lk/sekhukhune-wolvaardt-and-luus-lead-south-africa-to-victory-in-decider-against-india/",
+        "tags": [
+          "cricket",
+          "South Africa",
+          "India",
+          "T20I",
+          "sports victory"
+        ],
+        "why_it_matters": "This international cricket result is of interest to Sri Lankan cricket fans and the broader sports community, reflecting global sporting trends."
       },
       {
         "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
         "source": "The Island",
-        "summary": "Snap Inc., the parent company of Snapchat, has agreed to a settlement of up to $500 million in the US concerning allegations that its platform was designed to be addictive for young users. This settlement addresses concerns about the mental health and online exploitation risks faced by children on the platform.",
+        "summary": "Snap Inc., the parent company of Snapchat, has agreed to a settlement of up to $500 million in the US to address allegations of designing its platform to be addictive for young users. The settlement follows an investigation into the impact of social media on children.",
         "link": "http://island.lk/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
         "tags": [
-          "social media",
+          "Snapchat",
           "child safety",
-          "mental health",
-          "US settlement"
+          "settlement",
+          "US",
+          "social media"
         ],
-        "why_it_matters": "This settlement highlights global concerns about the impact of social media on youth, which can influence regulatory approaches and online safety awareness for Sri Lankan parents and children."
+        "why_it_matters": "This case highlights concerns about the impact of social media on youth mental health, a relevant issue for Sri Lankan parents and educators."
       },
       {
-        "headline": "Australian supermarket giant Woolworths says cyber-attack cost it $647m",
-        "source": "The Island",
-        "summary": "Australian retail giant Woolworths has reported a loss of A$1 billion ($647 million) due to a cyber-attack that disrupted its online operations. The breach affected the data of 14 million customers.",
-        "link": "http://island.lk/australian-supermarket-giant-woolworths-says-cyber-attack-cost-it-647m/",
+        "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+        "source": "Daily Mirror",
+        "summary": "A tour bus traveling to Georgia has crashed in eastern Turkey, resulting in at least 23 fatalities and 25 injuries. The vehicle veered off an icy mountainous road and fell a significant distance.",
+        "link": "https://www.dailymirror.lk/international/Tour-bus-crashes-in-Turkey--killing-23-and-injuring-25/107-358452",
         "tags": [
-          "cyber-attack",
-          "data breach",
-          "retail industry",
-          "financial loss"
+          "accident",
+          "Turkey",
+          "bus crash",
+          "fatalities",
+          "tourism safety"
         ],
-        "why_it_matters": "This incident serves as a stark reminder of the global threat of cyber-attacks and their significant financial implications, underscoring the need for robust cybersecurity measures for Sri Lankan businesses."
+        "why_it_matters": "This tragic event serves as a stark reminder of the potential dangers of travel and the importance of safety measures in transportation, particularly relevant for Sri Lankans travelling abroad."
       },
       {
-        "headline": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-        "source": "Google News - Sri Lanka",
-        "summary": "A small Asian nation is poised to become the first country to offer tourist flights using air taxis. This pioneering move could set a precedent for future urban air mobility services globally.",
-        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnlnYlNERWZXM2lzMEtEeGRwVDlYUkRqb2xjb2xpRmUyaG96OFRvUEV0YTdsYjkyRVJsbW1zb0NuMXNCWHp3MW1RS3RCOWJUcVZUWFI1VHZQUmFGcDJjOTdZcWpIREZRSE01aGxNVXp0LTR3dlFfWHF2V2JxdGVlUTZ30gGHAUFVX3lxTE5ZanNxR2pqUVE5LXVfRkRqTndXMlZlRE5YWThVaU0zdWQxUXFTVWFGMExKa3A4b0NCcmxsbHYxS0NJSDVNUHFQY0dCdHUtS3RWZ1cycm5YdWdGdXY4NUhXeUZFSmtJVE5mdjI1SnFmbmh1WU9pWFhkS0M0QndodFJad192ZU1mdw?oc=5",
+        "headline": "Five men’s teams confirm qualification for LA28",
+        "source": "Daily Mirror",
+        "summary": "Five men's cricket teams have automatically qualified for the LA28 Olympics, marking cricket's return to the Games after 128 years. The International Cricket Council (ICC) and IOC announced the qualified nations.",
+        "link": "https://www.dailymirror.lk/breaking-news/Five-men’s-teams-confirm-qualification-for-LA28/108-358453",
         "tags": [
-          "air taxis",
-          "tourism",
-          "Asia",
-          "innovation"
+          "Olympics",
+          "cricket",
+          "LA28",
+          "qualification",
+          "ICC"
         ],
-        "why_it_matters": "The success of this initiative in a neighboring region could inspire similar developments in Sri Lanka, potentially boosting tourism and technological advancement in the country."
-      },
-      {
-        "headline": "US Attorney General investigating major tech firms over potential antitrust violations",
-        "source": "Reuters",
-        "summary": "The U.S. Department of Justice is reportedly intensifying its antitrust investigations into several major technology companies. This probe focuses on potential monopolistic practices that could stifle competition.",
-        "link": "https://www.reuters.com/legal/us-justice-dept-widening-antitrust-investigation-into-tech-firms-bloomberg-2026-12-29/",
-        "tags": [
-          "antitrust",
-          "tech companies",
-          "competition law",
-          "US investigation"
-        ],
-        "why_it_matters": "Global antitrust actions against major tech firms can influence the digital services and platforms available to Sri Lankans, potentially affecting prices, innovation, and access to information."
+        "why_it_matters": "This news is relevant to Sri Lankan sports enthusiasts and indicates a growing international profile for cricket, potentially involving Sri Lankan athletes in the future."
       }
     ]
   }

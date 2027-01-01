@@ -1,204 +1,191 @@
 {
-  "date": "2027-01-01",
-  "edition": "evening",
-  "generated_at": "2027-01-01T08:52:34.259104+00:00",
+  "date": "2027-01-02",
+  "edition": "morning",
+  "generated_at": "2027-01-01T20:16:02.256426+00:00",
   "content": {
     "top_stories": [
       {
-        "headline": "Sri Lanka Braces for 'Worst-Case' Water Crisis Ahead of Prolonged Drought",
+        "headline": "Drug traffickers using children as young as five, Police reveal",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka faces a critical water shortage and associated public health risks due to anticipated El Niño-driven droughts. Experts are urging immediate implementation of contingency plans to mitigate the crisis."
+        "summary": "More than 13,800 individuals below the age of 21, including 13 children aged between five and 14, have been arrested in connection with drug-related offences. Deputy Inspector General of Police Ashoka Dharmasena stated this, highlighting a disturbing trend in narcotic operations."
       },
       {
-        "headline": "Drug Traffickers Using Children as Young as Five, Police Reveal",
+        "headline": "Badulla-Mahiyanganaya road closed at Thaldena",
         "source": "Daily Mirror",
-        "summary": "Police report that over 13,800 individuals under 21, including 13 children aged 5-14, have been arrested for drug-related offenses. This highlights a disturbing trend of child exploitation in narcotics operations."
+        "summary": "The Badulla-Mahiyanganaya road has been completely closed at Thaldena due to ongoing landslide risks. This closure is in effect until further notice, impacting local transportation and potentially disrupting supply chains."
       },
       {
-        "headline": "Cyber Threats Spur Financial Sector Security Drive",
-        "source": "The Island",
-        "summary": "Sri Lanka is accelerating measures to bolster cybersecurity within its banking and financial sector due to escalating cyberattack threats. A high-level meeting discussed immediate actions to counter risks to financial institutions and digital infrastructure."
+        "headline": "125-year-old railway bridge in Colombo to be replaced by Rs. 729 mn project",
+        "source": "Daily Mirror",
+        "summary": "A new railway bridge, costing Rs. 729.3 million, is under construction in Colombo to replace a dilapidated 125-year-old iron bridge. This infrastructure upgrade aims to improve safety and capacity on the railway network."
       }
     ],
     "local": [
       {
-        "headline": "Sri Lanka Braces for ‘Worst-Case’ Water Crisis Ahead of Prolonged Drought",
+        "headline": "Badulla-Mahiyanganaya road closed at Thaldena",
         "source": "Daily Mirror",
-        "summary": "Sri Lanka is facing a worst-case scenario for its drinking water supply and associated public health risks due to El Niño-driven droughts expected early next year. Experts are calling for urgent contingency plans.",
-        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-braces-for-‘worst-case’-water-crisis-ahead-of-prolonged-drought/108-358391",
+        "summary": "The Badulla-Mahiyanganaya road has been completely closed at Thaldena until further notice owing to the continuing risk following a landslide. This closure will impact local traffic and potentially disrupt the movement of goods.",
+        "link": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
         "language": "en",
         "tags": [
-          "water crisis",
-          "drought",
-          "El Niño",
-          "public health",
-          "contingency planning"
+          "infrastructure",
+          "disaster",
+          "transportation",
+          "landslide"
         ],
-        "why_it_matters": "Potential scarcity of drinking water will directly impact daily life and sanitation for all residents."
+        "why_it_matters": "The closure of this key road may lead to longer travel times and increased costs for goods transported through this route."
       },
       {
-        "headline": "Drug Traffickers Using Children as Young as Five, Police Reveal",
+        "headline": "Drug traffickers using children as young as five, Police reveal",
         "source": "Daily Mirror",
-        "summary": "More than 13,800 individuals below the age of 21, including 13 children aged between five and 14, have been arrested in connection with drug-related offences during anti-narcotics operations. This indicates a severe exploitation of minors in criminal activities.",
+        "summary": "Over 13,800 individuals under 21, including 13 children aged five to 14, have been arrested for drug offenses since October 2025. Police are highlighting a critical issue of child exploitation in the drug trade.",
         "link": "https://www.dailymirror.lk/breaking-news/Drug-traffickers-using-children-as-young-as-five--Police-reveal/108-358459",
         "language": "en",
         "tags": [
-          "drug trafficking",
+          "crime",
+          "drugs",
           "child exploitation",
-          "narcotics",
-          "police operations",
-          "youth crime"
+          "law enforcement"
         ],
-        "why_it_matters": "The involvement of children in drug offenses raises serious concerns about societal safety and the future well-being of young people."
+        "why_it_matters": "This report signals a concerning rise in the exploitation of vulnerable children, potentially impacting families and communities across the country."
       },
       {
-        "headline": "10% Additional Charge Imposed on Vehicle Excise Duties from January 1",
+        "headline": "10% additional charge imposed on vehicle excise duties from January 1",
         "source": "Daily Mirror",
-        "summary": "A 10 percent additional charge is now imposed on vehicle excise duties for several vehicle categories, effective January 1, 2027. This change stems from a revised tariff structure issued by the Finance Ministry.",
+        "summary": "A 10% additional charge on vehicle excise duties for various vehicle categories took effect on January 1, 2027. This revision, detailed in an Extraordinary Gazette notification, will increase the cost of purchasing certain vehicles.",
         "link": "https://www.dailymirror.lk/breaking-news/10%-additional-charge-imposed-on-vehicle-excise-duties-from-January-1/108-358442",
         "language": "en",
         "tags": [
-          "vehicle tax",
-          "excise duty",
-          "government policy",
-          "finance ministry",
-          "transport costs"
+          "taxation",
+          "economy",
+          "vehicles",
+          "government policy"
         ],
-        "why_it_matters": "Vehicle owners will experience increased costs for purchasing and possibly registering vehicles."
+        "why_it_matters": "Vehicle owners and potential buyers will face higher costs due to this increased excise duty, affecting household budgets and the automotive market."
       },
       {
-        "headline": "CBSL Exposes 17 Illegal Finance Operators, Probes 20 Others",
+        "headline": "Colombo Municipal Council suspends revised parking fees",
         "source": "Daily Mirror",
-        "summary": "The Central Bank of Sri Lanka (CBSL) has identified 37 entities and individuals involved in unauthorized deposit-taking and finance business. Seventeen have violated the Finance Business Act, with 20 others facing passport restrictions.",
-        "link": "https://www.dailymirror.lk/breaking-news/CBSL-exposes-17-illegal-finance-operators--probes-20-others/108-358492",
+        "summary": "The Colombo Municipal Council has temporarily suspended the implementation of revised parking fees, which were scheduled to commence on January 1, 2027. This decision provides temporary relief to motorists in the city.",
+        "link": "https://www.dailymirror.lk/breaking-news/Colombo-Municipal-Council-suspends-revised-parking-fees/108-358502",
         "language": "en",
         "tags": [
-          "finance",
-          "central bank",
-          "illegal operations",
-          "consumer protection",
-          "regulation"
+          "public services",
+          "governance",
+          "parking",
+          "municipal policy"
         ],
-        "why_it_matters": "This action protects citizens from fraudulent financial schemes and illegal deposit-taking activities."
+        "why_it_matters": "Commuters in Colombo will not face immediate increases in parking costs, offering short-term financial flexibility."
       },
       {
-        "headline": "CMC Suspends Revised Parking Fees Following Complaints",
+        "headline": "Sri Lanka’s new personal data protection rules come into effect from January 1",
         "source": "Newswire",
-        "summary": "The Colombo Municipal Council (CMC) has temporarily suspended the implementation of revised vehicle parking fees. The decision was made following public complaints regarding the new charges.",
-        "link": "https://www.newswire.lk/2027/01/01/cmc-suspends-revised-parking-fees-following-complaints/",
+        "summary": "Sri Lanka's Personal Data Protection Act (PDPA) has come into effect, requiring businesses to update their privacy policies and data handling practices. This legislation aims to safeguard personal information collected and processed by organizations.",
+        "link": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1/",
         "language": "en",
         "tags": [
-          "parking fees",
-          "colombo",
-          "municipal council",
-          "public complaints",
-          "urban transport"
+          "legislation",
+          "data protection",
+          "privacy",
+          "technology"
         ],
-        "why_it_matters": "Residents and visitors to Colombo will continue to pay the old parking rates for the time being."
+        "why_it_matters": "These new rules will impact how personal data is handled by businesses, potentially offering greater privacy for individuals and requiring companies to adapt their data management strategies."
       },
       {
-        "headline": "Inmate Stabbed by Two Fellow Prisoners at Colombo Remand Prison",
+        "headline": "Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner",
         "source": "Daily Mirror",
-        "summary": "An inmate at the Colombo Remand Prison was hospitalized after being stabbed by two other inmates. The incident is reportedly linked to a dispute between two organised crime gangs.",
-        "link": "https://www.dailymirror.lk/breaking-news/Inmate-stabbed-by-two-fellow-prisoners-at-Colombo-Remand-Prison/108-358496",
+        "summary": "Retired High Court Judge T.J. Thennakoon assumed duties on January 1st as the third Commissioner of the Commission to Investigate Allegations of Bribery or Corruption (CIABOC). His appointment is a key step in strengthening anti-corruption efforts.",
+        "link": "https://www.dailymirror.lk/breaking-news/Retired-High-Court-Judge-Thennakoon-assumes-duties-as-CIABOC-Commissioner/108-358550",
         "language": "en",
         "tags": [
-          "crime",
-          "prison violence",
-          "gangs",
-          "colombo remand prison",
-          "assault"
+          "governance",
+          "anti-corruption",
+          "judiciary",
+          "appointments"
         ],
-        "why_it_matters": "This incident highlights ongoing security concerns within correctional facilities."
+        "why_it_matters": "The appointment of a new commissioner to the bribery and corruption commission signals a focus on accountability and may lead to increased scrutiny of public and private sector dealings."
       }
     ],
     "international": [
       {
-        "headline": "China Pledges Stronger Support for Sri Lanka in 2027 as Diplomatic Ties Mark 70 Years",
+        "headline": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+        "source": "The Island",
+        "summary": "At least four people have died and 13 are missing following flash floods and heavy rains on Indonesia’s Sulawesi island. Relief efforts are underway as villages were inundated.",
+        "link": "http://island.lk/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi/",
+        "tags": [
+          "disaster",
+          "flooding",
+          "Indonesia",
+          "weather"
+        ],
+        "why_it_matters": "While this is a regional disaster, it highlights the increasing vulnerability to climate-related events, which could impact Sri Lanka in similar ways and necessitate preparedness."
+      },
+      {
+        "headline": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+        "source": "Daily Mirror",
+        "summary": "The UK has implemented a new law making it illegal for anyone born after January 1, 2009, to buy cigarettes, aiming to create a smoke-free generation. This measure significantly restricts future access to tobacco products.",
+        "link": "https://www.dailymirror.lk/international/Turning-18-in-the-UK-this-year--You’ll-never-be-able-to-buy-cigarettes/107-358551",
+        "tags": [
+          "public health",
+          "smoking ban",
+          "UK policy",
+          "tobacco control"
+        ],
+        "why_it_matters": "This aggressive public health policy in a major destination for Sri Lankan expatriates could influence future health regulations and societal attitudes towards smoking globally."
+      },
+      {
+        "headline": "Trump signs law targeting Chinese vehicle technology over US security fears",
+        "source": "The Island",
+        "summary": "US President Donald Trump signed a bill banning Chinese vehicles and other connected foreign adversary technology from the US market. The Connected Vehicle Security Act aims to address national security concerns related to internet-connected vehicles.",
+        "link": "http://island.lk/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears/",
+        "tags": [
+          "geopolitics",
+          "technology",
+          "US China relations",
+          "security"
+        ],
+        "why_it_matters": "This US legislation could have ripple effects on global supply chains for vehicle technology, potentially impacting manufacturing and trade relationships that Sri Lanka engages with."
+      },
+      {
+        "headline": "Ukraine Sold Sri Lanka BMP-1s, BMP-2s, Mi-24s And Ten MiG-27s In The 1990s And 2000s Without Getting Proper Benefits - Defense Express",
+        "source": "Google News - Sri Lanka",
+        "summary": "Defense Express reports that Ukraine sold military equipment, including BMPs, Mi-24s, and MiG-27s, to Sri Lanka in the 1990s and 2000s without receiving adequate benefits. This historical transaction sheds light on past defense procurements.",
+        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVnNQdk1HT1pKTDZXaVFzc012N2Q0VnQ2LURnR2k4N2tjdVpwMnpTN1NibWVGT1V5RGJBMVRoOUhKRkFWWXE2RWtlZkRsV21nVEtSU09lYUh4NlUtZDJBM1FwTjk4RFVxLXM3SndDNW9kT0NEY0xvc1lXZkZPeWZsUzVGalFKN1liWFI5WncxRnhCdHdacXRubHNfa1hPVUlUaHd4dkpiSmZ5a1dzLU40dVBLVWJ0RnZNSnBBY2tZbUtCQVNFamhBV3BCX0xGUm5XektvMFZjNWlYYmNpTVlDaWpQdW1xZlFQMG1rMjU1OXhPaGU2?oc=5",
+        "tags": [
+          "defense",
+          "military equipment",
+          "Ukraine",
+          "Sri Lanka history"
+        ],
+        "why_it_matters": "This historical military procurement from Ukraine, even if dated, could be relevant to ongoing defense discussions or international relations impacting Sri Lanka's security partnerships."
+      },
+      {
+        "headline": "No OTP, 24 transactions: Rs. 300 million stolen from Indian bank accounts",
         "source": "Newswire",
-        "summary": "China has pledged continued support for Sri Lanka's sovereignty and economic development as the two nations celebrate 70 years of diplomatic relations. The Chinese Ambassador expressed commitment to strengthening bilateral cooperation.",
-        "link": "https://www.newswire.lk/2027/01/01/china-pledges-stronger-support-for-sri-lanka-in-2027-as-diplomatic-ties-mark-70-years/",
+        "summary": "Cybercriminals reportedly stole approximately LKR 300 million from Indian bank accounts through 24 unauthorized transactions, bypassing OTP verification. This incident highlights sophisticated new methods of financial fraud.",
+        "link": "https://www.newswire.lk/2027/01/01/no-otp-24-transactions-rs-300-million-stolen-from-indian-bank-accounts/",
         "tags": [
-          "diplomacy",
-          "china",
-          "sri lanka",
-          "economic cooperation",
-          "bilateral relations"
+          "cybercrime",
+          "fraud",
+          "finance",
+          "India"
         ],
-        "why_it_matters": "Increased Chinese support could provide crucial economic assistance and investment opportunities for Sri Lanka's development."
+        "why_it_matters": "The methods used in this large-scale Indian bank fraud could potentially be adapted or influence criminal activities targeting financial systems in Sri Lanka or affecting Sri Lankans abroad."
       },
       {
-        "headline": "Malaysia Arrests 93 Sri Lankans, Including Women and Suspected Gang Members",
-        "source": "Divaina",
-        "summary": "Malaysian police have arrested 93 Sri Lankans, including 15 women, in Kuala Lumpur. Sources indicate that some of those arrested are involved in organized crime and were found with firearms and drugs.",
-        "link": "https://www.divaina.lk/breaking-news/124487",
-        "language": "si",
-        "tags": [
-          "immigration",
-          "malaysia",
-          "arrests",
-          "organized crime",
-          "sri lankans"
-        ],
-        "why_it_matters": "This event could impact bilateral relations and potentially lead to discussions on immigration and repatriation policies."
-      },
-      {
-        "headline": "No Impact on Sri Lanka from Earthquake",
+        "headline": "Tamil Nadu police investigate potential LTTE resurgence",
         "source": "Tamil Mirror",
-        "summary": "There has been no impact on Sri Lanka following a recent earthquake. The announcement confirms the safety of the island nation from the seismic event.",
-        "link": "https://www.tamilmirror.lk/உலக-செய்திகள்/நிலநடுக்கத்தால்-இலங்கைக்கு-பாதிப்பு-இல்லை/50-387047",
-        "language": "ta",
-        "tags": [
-          "earthquake",
-          "natural disaster",
-          "sri lanka",
-          "safety",
-          "geology"
-        ],
-        "why_it_matters": "This news provides reassurance that the country is not facing any damage or threat from the earthquake."
-      },
-      {
-        "headline": "Tamil Nadu Police Downplay Reports of LTTE Resurgence",
-        "source": "Tamil Mirror",
-        "summary": "The Inspector General of Police in Tamil Nadu has stated that reports regarding the resurgence of the Liberation Tigers of Tamil Eelam (LTTE) are not at a level to be considered serious. He assured that the situation is under control.",
+        "summary": "The Inspector General of Police in Tamil Nadu stated that investigations are underway into alleged attempts to revive the Liberation Tigers of Tamil Eelam (LTTE). He downplayed immediate concerns, calling the situation not yet critical.",
         "link": "https://www.tamilmirror.lk/செய்திகள்/தமிழகத்தில்-விடுதலைப்-புலிகள்-மீள்உருவாக்க-முயற்சி/175-387049",
         "language": "ta",
         "tags": [
-          "tamil nadu",
-          "india",
-          "ltte",
           "security",
-          "police"
-        ],
-        "why_it_matters": "Developments in Tamil Nadu concerning LTTE can have indirect implications on Sri Lanka's regional security perceptions."
-      },
-      {
-        "headline": "Japan's Kishida Faces Stiff Opposition as Elections Loom",
-        "source": "Nikkei Asia",
-        "summary": "Prime Minister Fumio Kishida is facing significant challenges and low approval ratings as Japan approaches crucial elections. His party's recent scandals and policy criticisms are contributing to widespread discontent.",
-        "link": "https://asia.nikkei.com/Politics/International-relations/Japan-s-Kishida-faces-stiff-opposition-as-elections-loom",
-        "tags": [
-          "japan",
           "politics",
-          "elections",
-          "kishida",
-          "public opinion"
+          "India",
+          "Tamil diaspora",
+          "LTTE"
         ],
-        "why_it_matters": "Political stability in a major regional economy like Japan can influence global trade and investment flows, potentially impacting Sri Lanka."
-      },
-      {
-        "headline": "UN Security Council Discusses Intensified Conflict in Eastern Europe",
-        "source": "Reuters",
-        "summary": "The UN Security Council convened to address the escalating conflict in Eastern Europe, with members expressing grave concerns over the humanitarian situation and urging for de-escalation. Diplomatic efforts to find a resolution are ongoing.",
-        "link": "https://www.reuters.com/world/un-security-council-discusses-intensified-conflict-eastern-europe-2027-01-01/",
-        "tags": [
-          "un security council",
-          "eastern europe",
-          "conflict",
-          "humanitarian crisis",
-          "diplomacy"
-        ],
-        "why_it_matters": "Global geopolitical tensions and conflicts can affect international trade, energy prices, and the stability of global supply chains, indirectly impacting Sri Lanka's economy."
+        "why_it_matters": "Any activity related to former militant groups in a neighboring region can have implications for Sri Lanka's regional security and political stability, especially concerning the Tamil diaspora."
       }
     ]
   }

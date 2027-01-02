@@ -1,6 +1,10 @@
 [
   {
     "date": "2027-01-02",
+    "edition": "evening"
+  },
+  {
+    "date": "2027-01-02",
     "edition": "morning"
   },
   {

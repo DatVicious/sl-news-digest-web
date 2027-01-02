@@ -1,0 +1,190 @@
+{
+  "date": "2027-01-02",
+  "edition": "evening",
+  "generated_at": "2027-01-02T08:19:32.675202+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+        "source": "Daily Mirror",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran retaliated by firing missiles at Israel."
+      },
+      {
+        "headline": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has cancelled all flights to and from Middle East destinations due to escalating tensions in the region."
+      },
+      {
+        "headline": "Drug traffickers using children as young as five, Police reveal",
+        "source": "Daily Mirror",
+        "summary": "Police have revealed that over 13,800 individuals under 21, including young children, have been arrested for drug offenses since October 2025. The Deputy Inspector General of Police highlighted the alarming use of children in the drug trade."
+      }
+    ],
+    "local": [
+      {
+        "headline": "Drug traffickers using children as young as five, Police reveal",
+        "source": "Daily Mirror",
+        "summary": "More than 13,800 individuals below the age of 21, including 13 children aged between five and 14, have been arrested in connection with drug-related offences since October 30, 2025. The Police Narcotics Bureau highlighted the concerning trend of young children being involved in the drug trade.",
+        "link": "https://www.dailymirror.lk/breaking-news/Drug-traffickers-using-children-as-young-as-five--Police-reveal/108-358459",
+        "language": "en",
+        "tags": [
+          "drug trafficking",
+          "child exploitation",
+          "crime",
+          "police"
+        ],
+        "why_it_matters": "This highlights the pervasive threat of drug networks targeting vulnerable youth within Sri Lanka, necessitating increased vigilance and support for children."
+      },
+      {
+        "headline": "93 Sri Lankans arrested in Malaysia for drug and weapons offenses",
+        "source": "Divaina",
+        "summary": "Ninety-three Sri Lankans, including 15 women, have been arrested in Kuala Lumpur, Malaysia for various serious criminal offenses, including drug and weapons possession. The arrests were made during a raid on a party held during the New Year celebrations.",
+        "link": "https://www.divaina.lk/main-news/124608",
+        "language": "si",
+        "tags": [
+          "crime",
+          "international arrest",
+          "drug offenses",
+          "Sri Lankan diaspora"
+        ],
+        "why_it_matters": "This incident underscores the risks faced by Sri Lankans abroad and highlights the potential for criminal activities impacting the reputation of the diaspora."
+      },
+      {
+        "headline": "Colombo Municipal Council suspends revised parking fees",
+        "source": "Daily Mirror",
+        "summary": "The Colombo Municipal Council has temporarily suspended the implementation of revised parking fees. These new fees were scheduled to take effect from January 1, 2027.",
+        "link": "https://www.dailymirror.lk/breaking-news/Colombo-Municipal-Council-suspends-revised-parking-fees/108-358502",
+        "language": "en",
+        "tags": [
+          "public services",
+          "municipal fees",
+          "transport"
+        ],
+        "why_it_matters": "This suspension provides temporary relief to vehicle owners in Colombo from increased parking charges."
+      },
+      {
+        "headline": "Sri Lanka Cricket gets new acting CEO",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka Cricket (SLC) has appointed former first-class cricketer Chinthaka Edirimanne as its Acting Chief Executive Officer. His appointment is effective from January 1, 2027.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
+        "language": "en",
+        "tags": [
+          "sports",
+          "cricket",
+          "governance",
+          "administration"
+        ],
+        "why_it_matters": "Changes in leadership at Sri Lanka Cricket can influence the future direction and performance of the national team, impacting the sport's popularity and development."
+      },
+      {
+        "headline": "Sri Lanka plans ambitious expressway expansion to A’pura, Trinco amid rising bitumen costs",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has revealed plans for an ambitious expansion of its expressway network, with new routes projected towards Anuradhapura and Trincomalee branching off from Dambulla. This comes despite concerns over rising bitumen costs.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-plans-ambitious-expressway-expansion-to-A’pura--Trinco-amid-rising-bitumen-costs/108-358547",
+        "language": "en",
+        "tags": [
+          "infrastructure",
+          "transport",
+          "government policy",
+          "economy"
+        ],
+        "why_it_matters": "Proposed infrastructure developments may impact connectivity and economic opportunities in the northern and eastern regions of the country."
+      },
+      {
+        "headline": "Port City sea sand racket? Opposition alleges daily removal of 3,000 cubes",
+        "source": "Daily Mirror",
+        "summary": "The Joint Opposition has raised allegations of a significant sea sand racket at the Colombo Port City project, claiming that 2,000 to 3,000 cubes of untreated sand are being removed daily and sold locally. An organised operation is suspected.",
+        "link": "https://www.dailymirror.lk/breaking-news/Port-City-sea-sand-racket--Opposition-alleges-daily-removal-of-3-000-cubes/108-358563",
+        "language": "en",
+        "tags": [
+          "corruption",
+          "environment",
+          "governance",
+          "construction"
+        ],
+        "why_it_matters": "Allegations of illegal resource extraction at a major development project raise concerns about environmental damage and potential economic irregularities."
+      }
+    ],
+    "international": [
+      {
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+        "source": "Daily Mirror",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran retaliated by firing missiles at Israel, significantly escalating regional tensions.",
+        "link": "https://www.dailymirror.lk/international/US--Israel-launch-major-attack-on-Iran;-Tehran-fires-missiles-at-Israel/107-358552",
+        "tags": [
+          "geopolitics",
+          "conflict",
+          "middle east",
+          "iran",
+          "israel"
+        ],
+        "why_it_matters": "Escalating conflict in the Middle East could disrupt global energy supplies and impact international trade routes crucial for Sri Lanka's economy."
+      },
+      {
+        "headline": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has cancelled all flights to and from Middle East destinations for today (January 2, 2027), due to escalating tensions in the region. This action follows the US and Israel's attack on Iran.",
+        "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cancels-all-Middle-East-flights-amid-escalating-tensions/108-358559",
+        "tags": [
+          "aviation",
+          "geopolitics",
+          "travel",
+          "middle east"
+        ],
+        "why_it_matters": "The cancellation of flights directly affects Sri Lankans planning to travel to or from the Middle East, impacting both personal and business travel."
+      },
+      {
+        "headline": "Middle East conflict: Indian PM Modi warns of risks to global energy security",
+        "source": "Newswire",
+        "summary": "Indian Prime Minister Narendra Modi has expressed deep concern over renewed attacks in West Asia. He warned that the escalating conflict poses significant risks to global energy security.",
+        "link": "https://www.newswire.lk/2027/01/02/middle-east-conflict-modi-warns-of-risks-to-global-energy-security/",
+        "tags": [
+          "energy security",
+          "geopolitics",
+          "india",
+          "middle east"
+        ],
+        "why_it_matters": "Any threat to global energy security can lead to increased fuel prices, directly impacting Sri Lanka's economy and the cost of living for its citizens."
+      },
+      {
+        "headline": "US issues highest-level travel warnings for seven Middle Eastern countries",
+        "source": "Daily Mirror",
+        "summary": "The United States has issued its highest-level travel warnings for seven Middle Eastern countries, strongly advising citizens against travel to the region. This alert comes amid renewed military strikes and escalating regional tensions.",
+        "link": "https://www.dailymirror.lk/international/US-issues-highest-level-travel-warnings-for-seven-middle-Eastern-countries/107-358567",
+        "tags": [
+          "travel advisory",
+          "geopolitics",
+          "middle east",
+          "security"
+        ],
+        "why_it_matters": "Heightened travel warnings in the Middle East may affect travel plans for Sri Lankans, especially those with family or business connections in the region."
+      },
+      {
+        "headline": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+        "source": "The Island",
+        "summary": "Israeli attacks have resulted in the deaths of at least 20 Palestinians in the Gaza Strip, marking a particularly deadly start to the new year. This escalation follows increased assaults on the territory.",
+        "link": "http://island.lk/israeli-attacks-kill-20-palestinians-in-deadly-start-to-new-year-in-gaza/",
+        "tags": [
+          "israel",
+          "palestine",
+          "conflict",
+          "gaza"
+        ],
+        "why_it_matters": "The ongoing conflict in Gaza is a major humanitarian concern and can have broader regional implications that could indirectly affect international stability and Sri Lanka's foreign relations."
+      },
+      {
+        "headline": "Sri Lanka nabs 26 Indian fishermen in two-night trawler swoop",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lanka's navy has apprehended 26 Indian fishermen during a two-night operation involving trawlers. The exact location and circumstances of the arrests were not detailed.",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanlGTDZ5OWx3X3lnWEZWQXk0b010UTVwbEhmNVloLW1tSk1YNlJQMWo0LUhOdDBRUWZNU1pXcmllNVhhYkxxUFVIbDNoOFFyVHY3d1pvWGhWOWMyNFg0WXJYYWQ4QVZUOTJqTGZNVlBtM25ucXA5WFNNZTJwd3pLRTZMSm5fY3lL?oc=5",
+        "tags": [
+          "fisheries",
+          "maritime dispute",
+          "india",
+          "arrests"
+        ],
+        "why_it_matters": "This incident could strain diplomatic relations with India and impact the livelihoods of fishermen from both nations operating in shared waters."
+      }
+    ]
+  }
+}

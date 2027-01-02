@@ -1,191 +1,189 @@
 {
   "date": "2027-01-02",
-  "edition": "morning",
-  "generated_at": "2027-01-01T20:16:02.256426+00:00",
+  "edition": "evening",
+  "generated_at": "2027-01-02T08:19:32.675202+00:00",
   "content": {
     "top_stories": [
       {
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+        "source": "Daily Mirror",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran retaliated by firing missiles at Israel."
+      },
+      {
+        "headline": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has cancelled all flights to and from Middle East destinations due to escalating tensions in the region."
+      },
+      {
         "headline": "Drug traffickers using children as young as five, Police reveal",
         "source": "Daily Mirror",
-        "summary": "More than 13,800 individuals below the age of 21, including 13 children aged between five and 14, have been arrested in connection with drug-related offences. Deputy Inspector General of Police Ashoka Dharmasena stated this, highlighting a disturbing trend in narcotic operations."
-      },
-      {
-        "headline": "Badulla-Mahiyanganaya road closed at Thaldena",
-        "source": "Daily Mirror",
-        "summary": "The Badulla-Mahiyanganaya road has been completely closed at Thaldena due to ongoing landslide risks. This closure is in effect until further notice, impacting local transportation and potentially disrupting supply chains."
-      },
-      {
-        "headline": "125-year-old railway bridge in Colombo to be replaced by Rs. 729 mn project",
-        "source": "Daily Mirror",
-        "summary": "A new railway bridge, costing Rs. 729.3 million, is under construction in Colombo to replace a dilapidated 125-year-old iron bridge. This infrastructure upgrade aims to improve safety and capacity on the railway network."
+        "summary": "Police have revealed that over 13,800 individuals under 21, including young children, have been arrested for drug offenses since October 2025. The Deputy Inspector General of Police highlighted the alarming use of children in the drug trade."
       }
     ],
     "local": [
       {
-        "headline": "Badulla-Mahiyanganaya road closed at Thaldena",
-        "source": "Daily Mirror",
-        "summary": "The Badulla-Mahiyanganaya road has been completely closed at Thaldena until further notice owing to the continuing risk following a landslide. This closure will impact local traffic and potentially disrupt the movement of goods.",
-        "link": "https://www.dailymirror.lk/breaking-news/Badulla-Mahiyanganaya-road-closed-at-Thaldena/108-358545",
-        "language": "en",
-        "tags": [
-          "infrastructure",
-          "disaster",
-          "transportation",
-          "landslide"
-        ],
-        "why_it_matters": "The closure of this key road may lead to longer travel times and increased costs for goods transported through this route."
-      },
-      {
         "headline": "Drug traffickers using children as young as five, Police reveal",
         "source": "Daily Mirror",
-        "summary": "Over 13,800 individuals under 21, including 13 children aged five to 14, have been arrested for drug offenses since October 2025. Police are highlighting a critical issue of child exploitation in the drug trade.",
+        "summary": "More than 13,800 individuals below the age of 21, including 13 children aged between five and 14, have been arrested in connection with drug-related offences since October 30, 2025. The Police Narcotics Bureau highlighted the concerning trend of young children being involved in the drug trade.",
         "link": "https://www.dailymirror.lk/breaking-news/Drug-traffickers-using-children-as-young-as-five--Police-reveal/108-358459",
         "language": "en",
         "tags": [
-          "crime",
-          "drugs",
+          "drug trafficking",
           "child exploitation",
-          "law enforcement"
+          "crime",
+          "police"
         ],
-        "why_it_matters": "This report signals a concerning rise in the exploitation of vulnerable children, potentially impacting families and communities across the country."
+        "why_it_matters": "This highlights the pervasive threat of drug networks targeting vulnerable youth within Sri Lanka, necessitating increased vigilance and support for children."
       },
       {
-        "headline": "10% additional charge imposed on vehicle excise duties from January 1",
-        "source": "Daily Mirror",
-        "summary": "A 10% additional charge on vehicle excise duties for various vehicle categories took effect on January 1, 2027. This revision, detailed in an Extraordinary Gazette notification, will increase the cost of purchasing certain vehicles.",
-        "link": "https://www.dailymirror.lk/breaking-news/10%-additional-charge-imposed-on-vehicle-excise-duties-from-January-1/108-358442",
-        "language": "en",
+        "headline": "93 Sri Lankans arrested in Malaysia for drug and weapons offenses",
+        "source": "Divaina",
+        "summary": "Ninety-three Sri Lankans, including 15 women, have been arrested in Kuala Lumpur, Malaysia for various serious criminal offenses, including drug and weapons possession. The arrests were made during a raid on a party held during the New Year celebrations.",
+        "link": "https://www.divaina.lk/main-news/124608",
+        "language": "si",
         "tags": [
-          "taxation",
-          "economy",
-          "vehicles",
-          "government policy"
+          "crime",
+          "international arrest",
+          "drug offenses",
+          "Sri Lankan diaspora"
         ],
-        "why_it_matters": "Vehicle owners and potential buyers will face higher costs due to this increased excise duty, affecting household budgets and the automotive market."
+        "why_it_matters": "This incident underscores the risks faced by Sri Lankans abroad and highlights the potential for criminal activities impacting the reputation of the diaspora."
       },
       {
         "headline": "Colombo Municipal Council suspends revised parking fees",
         "source": "Daily Mirror",
-        "summary": "The Colombo Municipal Council has temporarily suspended the implementation of revised parking fees, which were scheduled to commence on January 1, 2027. This decision provides temporary relief to motorists in the city.",
+        "summary": "The Colombo Municipal Council has temporarily suspended the implementation of revised parking fees. These new fees were scheduled to take effect from January 1, 2027.",
         "link": "https://www.dailymirror.lk/breaking-news/Colombo-Municipal-Council-suspends-revised-parking-fees/108-358502",
         "language": "en",
         "tags": [
           "public services",
-          "governance",
-          "parking",
-          "municipal policy"
+          "municipal fees",
+          "transport"
         ],
-        "why_it_matters": "Commuters in Colombo will not face immediate increases in parking costs, offering short-term financial flexibility."
+        "why_it_matters": "This suspension provides temporary relief to vehicle owners in Colombo from increased parking charges."
       },
       {
-        "headline": "Sri Lanka’s new personal data protection rules come into effect from January 1",
-        "source": "Newswire",
-        "summary": "Sri Lanka's Personal Data Protection Act (PDPA) has come into effect, requiring businesses to update their privacy policies and data handling practices. This legislation aims to safeguard personal information collected and processed by organizations.",
-        "link": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1/",
-        "language": "en",
-        "tags": [
-          "legislation",
-          "data protection",
-          "privacy",
-          "technology"
-        ],
-        "why_it_matters": "These new rules will impact how personal data is handled by businesses, potentially offering greater privacy for individuals and requiring companies to adapt their data management strategies."
-      },
-      {
-        "headline": "Retired High Court Judge Thennakoon assumes duties as CIABOC Commissioner",
+        "headline": "Sri Lanka Cricket gets new acting CEO",
         "source": "Daily Mirror",
-        "summary": "Retired High Court Judge T.J. Thennakoon assumed duties on January 1st as the third Commissioner of the Commission to Investigate Allegations of Bribery or Corruption (CIABOC). His appointment is a key step in strengthening anti-corruption efforts.",
-        "link": "https://www.dailymirror.lk/breaking-news/Retired-High-Court-Judge-Thennakoon-assumes-duties-as-CIABOC-Commissioner/108-358550",
+        "summary": "Sri Lanka Cricket (SLC) has appointed former first-class cricketer Chinthaka Edirimanne as its Acting Chief Executive Officer. His appointment is effective from January 1, 2027.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-Cricket-gets-new-acting-CEO/108-358534",
         "language": "en",
         "tags": [
+          "sports",
+          "cricket",
           "governance",
-          "anti-corruption",
-          "judiciary",
-          "appointments"
+          "administration"
         ],
-        "why_it_matters": "The appointment of a new commissioner to the bribery and corruption commission signals a focus on accountability and may lead to increased scrutiny of public and private sector dealings."
+        "why_it_matters": "Changes in leadership at Sri Lanka Cricket can influence the future direction and performance of the national team, impacting the sport's popularity and development."
+      },
+      {
+        "headline": "Sri Lanka plans ambitious expressway expansion to A’pura, Trinco amid rising bitumen costs",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has revealed plans for an ambitious expansion of its expressway network, with new routes projected towards Anuradhapura and Trincomalee branching off from Dambulla. This comes despite concerns over rising bitumen costs.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-plans-ambitious-expressway-expansion-to-A’pura--Trinco-amid-rising-bitumen-costs/108-358547",
+        "language": "en",
+        "tags": [
+          "infrastructure",
+          "transport",
+          "government policy",
+          "economy"
+        ],
+        "why_it_matters": "Proposed infrastructure developments may impact connectivity and economic opportunities in the northern and eastern regions of the country."
+      },
+      {
+        "headline": "Port City sea sand racket? Opposition alleges daily removal of 3,000 cubes",
+        "source": "Daily Mirror",
+        "summary": "The Joint Opposition has raised allegations of a significant sea sand racket at the Colombo Port City project, claiming that 2,000 to 3,000 cubes of untreated sand are being removed daily and sold locally. An organised operation is suspected.",
+        "link": "https://www.dailymirror.lk/breaking-news/Port-City-sea-sand-racket--Opposition-alleges-daily-removal-of-3-000-cubes/108-358563",
+        "language": "en",
+        "tags": [
+          "corruption",
+          "environment",
+          "governance",
+          "construction"
+        ],
+        "why_it_matters": "Allegations of illegal resource extraction at a major development project raise concerns about environmental damage and potential economic irregularities."
       }
     ],
     "international": [
       {
-        "headline": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
-        "source": "The Island",
-        "summary": "At least four people have died and 13 are missing following flash floods and heavy rains on Indonesia’s Sulawesi island. Relief efforts are underway as villages were inundated.",
-        "link": "http://island.lk/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi/",
-        "tags": [
-          "disaster",
-          "flooding",
-          "Indonesia",
-          "weather"
-        ],
-        "why_it_matters": "While this is a regional disaster, it highlights the increasing vulnerability to climate-related events, which could impact Sri Lanka in similar ways and necessitate preparedness."
-      },
-      {
-        "headline": "Turning 18 in the UK this year? You’ll never be able to buy cigarettes",
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
         "source": "Daily Mirror",
-        "summary": "The UK has implemented a new law making it illegal for anyone born after January 1, 2009, to buy cigarettes, aiming to create a smoke-free generation. This measure significantly restricts future access to tobacco products.",
-        "link": "https://www.dailymirror.lk/international/Turning-18-in-the-UK-this-year--You’ll-never-be-able-to-buy-cigarettes/107-358551",
-        "tags": [
-          "public health",
-          "smoking ban",
-          "UK policy",
-          "tobacco control"
-        ],
-        "why_it_matters": "This aggressive public health policy in a major destination for Sri Lankan expatriates could influence future health regulations and societal attitudes towards smoking globally."
-      },
-      {
-        "headline": "Trump signs law targeting Chinese vehicle technology over US security fears",
-        "source": "The Island",
-        "summary": "US President Donald Trump signed a bill banning Chinese vehicles and other connected foreign adversary technology from the US market. The Connected Vehicle Security Act aims to address national security concerns related to internet-connected vehicles.",
-        "link": "http://island.lk/trump-signs-law-targeting-chinese-vehicle-technology-over-us-security-fears/",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran retaliated by firing missiles at Israel, significantly escalating regional tensions.",
+        "link": "https://www.dailymirror.lk/international/US--Israel-launch-major-attack-on-Iran;-Tehran-fires-missiles-at-Israel/107-358552",
         "tags": [
           "geopolitics",
-          "technology",
-          "US China relations",
+          "conflict",
+          "middle east",
+          "iran",
+          "israel"
+        ],
+        "why_it_matters": "Escalating conflict in the Middle East could disrupt global energy supplies and impact international trade routes crucial for Sri Lanka's economy."
+      },
+      {
+        "headline": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has cancelled all flights to and from Middle East destinations for today (January 2, 2027), due to escalating tensions in the region. This action follows the US and Israel's attack on Iran.",
+        "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cancels-all-Middle-East-flights-amid-escalating-tensions/108-358559",
+        "tags": [
+          "aviation",
+          "geopolitics",
+          "travel",
+          "middle east"
+        ],
+        "why_it_matters": "The cancellation of flights directly affects Sri Lankans planning to travel to or from the Middle East, impacting both personal and business travel."
+      },
+      {
+        "headline": "Middle East conflict: Indian PM Modi warns of risks to global energy security",
+        "source": "Newswire",
+        "summary": "Indian Prime Minister Narendra Modi has expressed deep concern over renewed attacks in West Asia. He warned that the escalating conflict poses significant risks to global energy security.",
+        "link": "https://www.newswire.lk/2027/01/02/middle-east-conflict-modi-warns-of-risks-to-global-energy-security/",
+        "tags": [
+          "energy security",
+          "geopolitics",
+          "india",
+          "middle east"
+        ],
+        "why_it_matters": "Any threat to global energy security can lead to increased fuel prices, directly impacting Sri Lanka's economy and the cost of living for its citizens."
+      },
+      {
+        "headline": "US issues highest-level travel warnings for seven Middle Eastern countries",
+        "source": "Daily Mirror",
+        "summary": "The United States has issued its highest-level travel warnings for seven Middle Eastern countries, strongly advising citizens against travel to the region. This alert comes amid renewed military strikes and escalating regional tensions.",
+        "link": "https://www.dailymirror.lk/international/US-issues-highest-level-travel-warnings-for-seven-middle-Eastern-countries/107-358567",
+        "tags": [
+          "travel advisory",
+          "geopolitics",
+          "middle east",
           "security"
         ],
-        "why_it_matters": "This US legislation could have ripple effects on global supply chains for vehicle technology, potentially impacting manufacturing and trade relationships that Sri Lanka engages with."
+        "why_it_matters": "Heightened travel warnings in the Middle East may affect travel plans for Sri Lankans, especially those with family or business connections in the region."
       },
       {
-        "headline": "Ukraine Sold Sri Lanka BMP-1s, BMP-2s, Mi-24s And Ten MiG-27s In The 1990s And 2000s Without Getting Proper Benefits - Defense Express",
+        "headline": "Israeli attacks kill 20 Palestinians in deadly start to new year in Gaza",
+        "source": "The Island",
+        "summary": "Israeli attacks have resulted in the deaths of at least 20 Palestinians in the Gaza Strip, marking a particularly deadly start to the new year. This escalation follows increased assaults on the territory.",
+        "link": "http://island.lk/israeli-attacks-kill-20-palestinians-in-deadly-start-to-new-year-in-gaza/",
+        "tags": [
+          "israel",
+          "palestine",
+          "conflict",
+          "gaza"
+        ],
+        "why_it_matters": "The ongoing conflict in Gaza is a major humanitarian concern and can have broader regional implications that could indirectly affect international stability and Sri Lanka's foreign relations."
+      },
+      {
+        "headline": "Sri Lanka nabs 26 Indian fishermen in two-night trawler swoop",
         "source": "Google News - Sri Lanka",
-        "summary": "Defense Express reports that Ukraine sold military equipment, including BMPs, Mi-24s, and MiG-27s, to Sri Lanka in the 1990s and 2000s without receiving adequate benefits. This historical transaction sheds light on past defense procurements.",
-        "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNVnNQdk1HT1pKTDZXaVFzc012N2Q0VnQ2LURnR2k4N2tjdVpwMnpTN1NibWVGT1V5RGJBMVRoOUhKRkFWWXE2RWtlZkRsV21nVEtSU09lYUh4NlUtZDJBM1FwTjk4RFVxLXM3SndDNW9kT0NEY0xvc1lXZkZPeWZsUzVGalFKN1liWFI5WncxRnhCdHdacXRubHNfa1hPVUlUaHd4dkpiSmZ5a1dzLU40dVBLVWJ0RnZNSnBBY2tZbUtCQVNFamhBV3BCX0xGUm5XektvMFZjNWlYYmNpTVlDaWpQdW1xZlFQMG1rMjU1OXhPaGU2?oc=5",
+        "summary": "Sri Lanka's navy has apprehended 26 Indian fishermen during a two-night operation involving trawlers. The exact location and circumstances of the arrests were not detailed.",
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanlGTDZ5OWx3X3lnWEZWQXk0b010UTVwbEhmNVloLW1tSk1YNlJQMWo0LUhOdDBRUWZNU1pXcmllNVhhYkxxUFVIbDNoOFFyVHY3d1pvWGhWOWMyNFg0WXJYYWQ4QVZUOTJqTGZNVlBtM25ucXA5WFNNZTJwd3pLRTZMSm5fY3lL?oc=5",
         "tags": [
-          "defense",
-          "military equipment",
-          "Ukraine",
-          "Sri Lanka history"
+          "fisheries",
+          "maritime dispute",
+          "india",
+          "arrests"
         ],
-        "why_it_matters": "This historical military procurement from Ukraine, even if dated, could be relevant to ongoing defense discussions or international relations impacting Sri Lanka's security partnerships."
-      },
-      {
-        "headline": "No OTP, 24 transactions: Rs. 300 million stolen from Indian bank accounts",
-        "source": "Newswire",
-        "summary": "Cybercriminals reportedly stole approximately LKR 300 million from Indian bank accounts through 24 unauthorized transactions, bypassing OTP verification. This incident highlights sophisticated new methods of financial fraud.",
-        "link": "https://www.newswire.lk/2027/01/01/no-otp-24-transactions-rs-300-million-stolen-from-indian-bank-accounts/",
-        "tags": [
-          "cybercrime",
-          "fraud",
-          "finance",
-          "India"
-        ],
-        "why_it_matters": "The methods used in this large-scale Indian bank fraud could potentially be adapted or influence criminal activities targeting financial systems in Sri Lanka or affecting Sri Lankans abroad."
-      },
-      {
-        "headline": "Tamil Nadu police investigate potential LTTE resurgence",
-        "source": "Tamil Mirror",
-        "summary": "The Inspector General of Police in Tamil Nadu stated that investigations are underway into alleged attempts to revive the Liberation Tigers of Tamil Eelam (LTTE). He downplayed immediate concerns, calling the situation not yet critical.",
-        "link": "https://www.tamilmirror.lk/செய்திகள்/தமிழகத்தில்-விடுதலைப்-புலிகள்-மீள்உருவாக்க-முயற்சி/175-387049",
-        "language": "ta",
-        "tags": [
-          "security",
-          "politics",
-          "India",
-          "Tamil diaspora",
-          "LTTE"
-        ],
-        "why_it_matters": "Any activity related to former militant groups in a neighboring region can have implications for Sri Lanka's regional security and political stability, especially concerning the Tamil diaspora."
+        "why_it_matters": "This incident could strain diplomatic relations with India and impact the livelihoods of fishermen from both nations operating in shared waters."
       }
     ]
   }

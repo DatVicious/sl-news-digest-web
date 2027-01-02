@@ -1,0 +1,186 @@
+{
+  "date": "2027-01-03",
+  "edition": "morning",
+  "generated_at": "2027-01-02T18:39:34.049002+00:00",
+  "content": {
+    "top_stories": [
+      {
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+        "source": "Daily Mirror",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran responded by firing missiles at Israel, escalating tensions in the region."
+      },
+      {
+        "headline": "Sri Lanka calls for restraint amid escalating Middle East tensions",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has expressed deep concern over the escalating Middle East tensions. The country is calling on all parties involved to exercise utmost restraint and avoid actions that could worsen the situation."
+      },
+      {
+        "headline": "72 year-old man shot dead in Kohuwala",
+        "source": "Daily Mirror",
+        "summary": "A 72-year-old man was fatally shot on Alwis Mawatha in Kohuwala. Police are investigating the incident, which marks a concerning rise in violent crime."
+      }
+    ],
+    "local": [
+      {
+        "headline": "72-year-old man shot dead in Kohuwala",
+        "source": "Daily Mirror",
+        "summary": "A 72-year-old man has been killed in a shooting incident on Alwis Mawatha in Kohuwala. Police have launched an investigation into the crime.",
+        "link": "https://www.dailymirror.lk/breaking-news/72-year-old-man-shot-dead-in-Kohuwala/108-358608",
+        "language": "en",
+        "tags": [
+          "crime",
+          "shooting",
+          "Kohuwala"
+        ],
+        "why_it_matters": "This highlights a concerning increase in violent crime within the local community."
+      },
+      {
+        "headline": "Sri Lanka calls for restraint amid escalating Middle East tensions",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has expressed deep concern over escalating tensions in the Middle East, calling on all parties to exercise utmost restraint and refrain from actions that could further aggravate the situation. This diplomatic stance reflects the island nation's commitment to regional stability.",
+        "link": "https://www.dailymirror.lk/breaking-news/Sri-Lanka-calls-for-restraint-amid-escalating-Middle-East-tensions/108-358606",
+        "language": "en",
+        "tags": [
+          "foreign policy",
+          "Middle East",
+          "diplomacy"
+        ],
+        "why_it_matters": "Sri Lanka's call for restraint demonstrates its engagement with international affairs, potentially influencing regional stability which could impact trade and travel."
+      },
+      {
+        "headline": "SriLankan Airlines cancels all Middle East flights amid escalating tensions",
+        "source": "Daily Mirror",
+        "summary": "SriLankan Airlines has cancelled all flights to and from Middle East destinations for today, January 2, 2027, due to escalating tensions in the region. This measure is a direct response to the volatile geopolitical situation impacting air travel safety.",
+        "link": "https://www.dailymirror.lk/breaking-news/SriLankan-Airlines-cancels-all-Middle-East-flights-amid-escalating-tensions/108-358559",
+        "language": "en",
+        "tags": [
+          "travel",
+          "SriLankan Airlines",
+          "Middle East",
+          "flights"
+        ],
+        "why_it_matters": "This cancellation directly affects Sri Lankans travelling to or from the Middle East and may impact trade and tourism due to flight disruptions."
+      },
+      {
+        "headline": "Colombo Municipal Council suspends revised parking fees",
+        "source": "Daily Mirror",
+        "summary": "The Colombo Municipal Council has temporarily suspended the revised parking fees that were scheduled to come into effect from January 1, 2027. This suspension aims to allow for further review and public consultation on the new fee structure.",
+        "link": "https://www.dailymirror.lk/breaking-news/Colombo-Municipal-Council-suspends-revised-parking-fees/108-358502",
+        "language": "en",
+        "tags": [
+          "local governance",
+          "parking fees",
+          "Colombo"
+        ],
+        "why_it_matters": "This decision directly impacts vehicle owners in Colombo by delaying the implementation of new parking charges."
+      },
+      {
+        "headline": "ශ්‍රී ලංකාව සහ ඉන්දියාව අතර අත්සන් කිරීමට යෝජිතව තිබූ ආර්ථික හා තාක්ෂණික සහයෝගිතා ද්විපාර්ශ්වික ගිවිසුම (එට්කා) අත්සන් නොකිරීමට රජය තීරණය කර ඇත.",
+        "source": "Divaina",
+        "summary": "The government has decided not to sign the proposed Economic and Technical Cooperation Bilateral Agreement (ETCA) between Sri Lanka and India. This decision was made after several high-level discussions within the government.",
+        "link": "https://www.divaina.lk/main-news/124762",
+        "language": "si",
+        "tags": [
+          "trade agreement",
+          "India",
+          "government policy"
+        ],
+        "why_it_matters": "The cancellation of the ETCA agreement with India could have significant implications for Sri Lanka's trade relations and economic development strategy."
+      },
+      {
+        "headline": "2027 වසරේ ආරම්භයත් සමගම ප්‍රධාන පෙළේ මත්ද්‍රව්‍ය ජාවාරම්කරුවන්ගේ ධනය ඉලක්ක කරගත් මෙහෙයුම් ශ්‍රී ලංකා පොලිසියේ නීති විරෝධී වත්කම් විමර්ශන කොට්ඨාසය (IAID) විසින් තීව්‍ර කර ඇත.",
+        "source": "Divaina",
+        "summary": "As 2027 begins, the Sri Lanka Police's Illicit Asset Investigation Division (IAID) has intensified operations targeting the assets of major drug traffickers. This move aims to disrupt criminal networks by seizing illicitly obtained wealth.",
+        "link": "https://www.divaina.lk/provincial-news/124854",
+        "language": "si",
+        "tags": [
+          "crime",
+          "drug trafficking",
+          "asset seizure"
+        ],
+        "why_it_matters": "This crackdown on drug traffickers and their assets aims to improve public safety and reduce the influence of organized crime within Sri Lanka."
+      }
+    ],
+    "international": [
+      {
+        "headline": "Sri Lanka listed among new target countries in US intelligence report on Iranian plots",
+        "source": "Daily Mirror",
+        "summary": "Sri Lanka has been identified in a declassified US intelligence assessment as a country where Iranian-linked covert operations were reportedly disrupted. The report covers disruptions between 2024 and 2026.",
+        "link": "https://www.dailymirror.lk/international/Sri-Lanka-listed-among-new-target-countries-in-US-intelligence-report-on-Iranian-plots/107-358600",
+        "tags": [
+          "geopolitics",
+          "Iran",
+          "US intelligence",
+          "Sri Lanka"
+        ],
+        "why_it_matters": "This report indicates Sri Lanka's involvement, even if indirectly, in international covert activities, potentially affecting its foreign relations and security posture."
+      },
+      {
+        "headline": "US, Israel launch major attack on Iran; Tehran fires missiles at Israel",
+        "source": "Daily Mirror",
+        "summary": "The United States and Israel launched a major attack on Iran early Saturday, hitting targets across the country. Iran responded by firing missiles at Israel, escalating tensions in the region.",
+        "link": "https://www.dailymirror.lk/international/US--Israel-launch-major-attack-on-Iran;-Tehran-fires-missiles-at-Israel/107-358552",
+        "tags": [
+          "Middle East",
+          "conflict",
+          "Iran",
+          "Israel",
+          "US"
+        ],
+        "why_it_matters": "The escalating conflict in the Middle East could lead to global oil price volatility, impacting Sri Lanka's energy costs and economy."
+      },
+      {
+        "headline": "New wave of US-Iran strikes disrupts air travel across Middle East",
+        "source": "The Island",
+        "summary": "Flight disruptions have spread across the Middle East following renewed US-Israel hostilities against Iran. Several countries, including Iraq and Saudi Arabia, have reported airspace closures, cancellations, and delays.",
+        "link": "http://island.lk/new-wave-of-us-iran-strikes-disrupts-air-travel-across-middle-east/",
+        "tags": [
+          "Middle East",
+          "air travel",
+          "conflict",
+          "disruption"
+        ],
+        "why_it_matters": "Disruptions to air travel in the Middle East can directly impact Sri Lankans travelling through the region or lead to delays in international cargo shipments."
+      },
+      {
+        "headline": "161 killed, 765 injured in Iran as Foreign Minister addresses Supreme Leader’s safety",
+        "source": "NEWSWIRE",
+        "summary": "The death toll from renewed US-Israeli strikes on Iran has risen to 161, with another 765 people injured. This development comes as the Foreign Minister addresses concerns about the safety of the Supreme Leader.",
+        "link": "https://www.newswire.lk/2027/01/02/161-killed-765-injured-in-iran-as-foreign-minister-addresses-supreme-leaders-safety/",
+        "tags": [
+          "Iran",
+          "conflict",
+          "casualties",
+          "Middle East"
+        ],
+        "why_it_matters": "The severe casualties reported in Iran underscore the potential for wider regional instability, which could have ripple effects on global markets and Sri Lanka's economy."
+      },
+      {
+        "headline": "Tragic plight of Sri Lanka's waste mountain elephants left to roam through millions of tonnes of rubbish",
+        "source": "Google News - Sri Lanka",
+        "summary": "Sri Lanka's elephants are facing a tragic plight as they are forced to roam through mountains of rubbish. This environmental issue highlights the challenges of waste management and its impact on wildlife.",
+        "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQaE9MUklzVFN5WXN6U2RRM2JLSmFmc0JGemF6aE53R1RXallGVDBURS11U3Q4ZG1JbjdOQmhUdHc3ckEtelZkMDkyM1hpeTFwVXpDRnFHeEFDSGtMU2daYVRady1uLXNmdTd1NldHbFNpRXBfa2REZTVsNXoxV2dpaHVOUVdQald2Z0xnWWstczlVaDFvUXlYQzNfaWFKUzZIOG5UcU4zUFNPc25jU2VBYmlmdGdNTDlIUl80ckItWmlLb2NkRDNueGFGUDNUOW41M0E?oc=5",
+        "tags": [
+          "environment",
+          "wildlife",
+          "elephants",
+          "waste management"
+        ],
+        "why_it_matters": "This story highlights an ongoing environmental crisis in Sri Lanka that affects the nation's unique wildlife and natural heritage."
+      },
+      {
+        "headline": "Matheesha Pathirana returns to Sri Lanka T20I squad for New Zealand series, fitness clearance awaited",
+        "source": "Google News - Sri Lanka",
+        "summary": "Young fast bowler Matheesha Pathirana has been included in the Sri Lanka T20I squad for the upcoming series against New Zealand. His inclusion is pending fitness clearance.",
+        "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNNjFuNU5SbkZlOVV1cjBsV2dnNUtPdTUyWDVma2VqNVVzR0ZHeHRnLVpRQ1dFQnMwUHJPenc0TWs2WjF0VTFGbjZiVUFaYVdDTmx2Nzh4QTQzUkNULTZZSU1Dc1Mzd3B3RU04YTQ2VU5EXzIyOVRqSVRtc3BfUTA2SERpa3BfRUNyRjZCWlE5LTVKLUhoMm1RZ0Fn?oc=5",
+        "tags": [
+          "sports",
+          "cricket",
+          "Sri Lanka squad",
+          "Matheesha Pathirana"
+        ],
+        "why_it_matters": "The performance of the Sri Lankan cricket team is a source of national pride and interest for many Sri Lankans and the diaspora."
+      }
+    ]
+  }
+}
